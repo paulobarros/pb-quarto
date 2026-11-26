@@ -1,19 +1,5 @@
 [
   {
-    "objectID": "posts/pt.html",
-    "href": "posts/pt.html",
-    "title": "~/posts/pt-br",
-    "section": "",
-    "text": "pb@paulobarros:~/posts — tree -a --dirsfirst\n    1 pasta · 1 arquivo\n  \n\n  \n    \n      grep -i\n      \n    \n    \n      [+] expandir\n      [-] recolher\n    \n  \n\n  \n  \n    tags:\n    #all\n    \n      #ABNT\n    \n      #Rmarkdown\n    \n  \n  \n\n  \n    \n      \n        \n        \n        \n        \n        \n      \n      ~/posts/\n      # clique em uma pasta de ano para expandir ou recolher\n    \n\n    \n      \n      \n        \n          └──\n          \n\n          \n          \n            \n            \n            \n            \n          \n\n          \n          \n            \n            \n            \n            \n            \n          \n\n          2021/\n          1 arquivo\n        \n\n        \n          \n          \n            └──\n\n            \n            \n              \n              \n              \n              \n              \n              \n              \n              \n              \n              \n              \n            \n\n            \n              \n                \n                  [2021-07-15]\n                \n                Gerando manuscritos acadêmicos com referências utilizando Rmarkdown\n                .qmd\n              \n\n              \n              \n                \n                  Gerenciar referências não precisa ser uma dor de cabeça!\n\n                \n                \n                  ⏱ 16 min\n                \n                \n                  #Rmarkdown\n                \n                  #ABNT\n                \n              \n              \n            \n          \n          \n        \n      \n      \n    \n\n    \n      grep: nenhum post encontrado com esse filtro.\n    \n  \n\nNo matching items"
-  },
-  {
-    "objectID": "teaching/index.html",
-    "href": "teaching/index.html",
-    "title": "~/teaching",
-    "section": "",
-    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Subtitle\n      \n      \n        Author\n      \n      \n      \n      \n        Categories\n      \n    \n  \n    \n      \n      \n    \n\n\n\n  \n    \n\n      \n      \n        \n          ▲\n          HD 1.44M\n        \n        \n          \n        \n        \n      \n\n      \n      \n        \n          DISK // 3.5\"\n          Short Course\n        \n\n        \n          \n          \n            \n          \n          \n          \n            Introdução ao R com tidyverse\n            \n            Short Course: Introdução a Ciência de Dados com R e tidyverse\n            \n          \n        \n\n        \n          \n          \n        \n\n        \n          pb // Paulo Barros\n          &gt; MOUNT ↗\n        \n      \n\n      \n      \n        \n        PB-FOSS MEDIA\n        \n      \n\n    \n  \n\n\nNo matching items"
-  },
-  {
     "objectID": "teaching/intro-tidyverse/index.html",
     "href": "teaching/intro-tidyverse/index.html",
     "title": "Introdução ao R com tidyverse",
@@ -40,6 +26,13 @@
     "title": "Introdução ao R com tidyverse",
     "section": "",
     "text": "Curso rápido oferecido na disciplina Estatística Aplicada, no Programa de Pós-Graduação em Genética, Biodiversidade e Conservação (PPGGBC) da Universidade Estadual do Sudoeste da Bahia (UESB) no campus de Jequié.\n\n\n\nCurso rápido oferecido na disciplina Métodos Estatísticos Multivariados, no Programa de Pós-Graduação em Genética, Biodiversidade e Conservação (PPGGBC) da Universidade Estadual do Sudoeste da Bahia (UESB) no campus de Jequié."
+  },
+  {
+    "objectID": "posts/index.html",
+    "href": "posts/index.html",
+    "title": "Blog",
+    "section": "",
+    "text": "Blog · Arquivo de textos organizados por ano\n    1 pasta · 1 texto\n  \n\n  \n    \n      Buscar:\n      \n    \n    \n      [+] expandir pastas\n      [-] recolher pastas\n    \n  \n\n  \n  \n    Assuntos:\n    Todos\n    \n      ABNT\n    \n      Rmarkdown\n    \n  \n  \n\n  \n    \n      \n        \n        \n        \n        \n        \n      \n      Arquivos do Blog\n      Clique em uma pasta de ano para abrir ou fechar os textos\n    \n\n    \n      \n      \n        \n          └──\n          \n\n          \n          \n            \n            \n            \n            \n          \n\n          \n          \n            \n            \n            \n            \n            \n          \n\n          2021\n          1 texto\n        \n\n        \n          \n          \n            └──\n\n            \n            \n              \n              \n              \n              \n              \n              \n              \n              \n              \n              \n              \n            \n\n            \n              \n                \n                  15/07/2021\n                \n                Gerando manuscritos acadêmicos com referências utilizando Rmarkdown\n              \n\n              \n              \n                \n                  Gerenciar referências não precisa ser uma dor de cabeça!\n\n                \n                \n                  ⏱ 16Min\n                \n                \n                  Rmarkdown\n                \n                  ABNT\n                \n              \n              \n            \n          \n          \n        \n      \n      \n    \n\n    \n      Nenhum texto encontrado com esse filtro.\n    \n  \n\nSem itens correspondentes"
   },
   {
     "objectID": "posts/2021-07-15_manuscritos_cientificos_rmarkdown/pt/index.html",
@@ -91,10 +84,17 @@
     "text": "5. Considerações finais\nE então? Chega de sofrer com organização de bibliografia e copiar e colar tabelas de resultados e gráficos. Espero que o tutorial tenha sido útil, qualquer dúvida ou comentário vocês me encontram pelas redes sociais. E por favor se acharem este conteúdo útil compartilhem com os colegas, conhecimento se constrói em comunidade!"
   },
   {
-    "objectID": "posts/index.html",
-    "href": "posts/index.html",
-    "title": "~/posts",
+    "objectID": "posts/pt.html",
+    "href": "posts/pt.html",
+    "title": "Blog (Português)",
     "section": "",
-    "text": "pb@paulobarros:~/posts — tree -a --dirsfirst\n    1 pasta · 1 arquivo\n  \n\n  \n    \n      grep -i\n      \n    \n    \n      [+] expandir\n      [-] recolher\n    \n  \n\n  \n  \n    tags:\n    #all\n    \n      #ABNT\n    \n      #Rmarkdown\n    \n  \n  \n\n  \n    \n      \n        \n        \n        \n        \n        \n      \n      ~/posts/\n      # clique em uma pasta de ano para expandir ou recolher\n    \n\n    \n      \n      \n        \n          └──\n          \n\n          \n          \n            \n            \n            \n            \n          \n\n          \n          \n            \n            \n            \n            \n            \n          \n\n          2021/\n          1 arquivo\n        \n\n        \n          \n          \n            └──\n\n            \n            \n              \n              \n              \n              \n              \n              \n              \n              \n              \n              \n              \n            \n\n            \n              \n                \n                  [2021-07-15]\n                \n                Gerando manuscritos acadêmicos com referências utilizando Rmarkdown\n                .qmd\n              \n\n              \n              \n                \n                  Gerenciar referências não precisa ser uma dor de cabeça!\n\n                \n                \n                  ⏱ 16 min\n                \n                \n                  #Rmarkdown\n                \n                  #ABNT\n                \n              \n              \n            \n          \n          \n        \n      \n      \n    \n\n    \n      grep: nenhum post encontrado com esse filtro.\n    \n  \n\nNo matching items"
+    "text": "Blog · Arquivo de textos organizados por ano\n    1 pasta · 1 texto\n  \n\n  \n    \n      Buscar:\n      \n    \n    \n      [+] expandir pastas\n      [-] recolher pastas\n    \n  \n\n  \n  \n    Assuntos:\n    Todos\n    \n      ABNT\n    \n      Rmarkdown\n    \n  \n  \n\n  \n    \n      \n        \n        \n        \n        \n        \n      \n      Arquivos do Blog\n      Clique em uma pasta de ano para abrir ou fechar os textos\n    \n\n    \n      \n      \n        \n          └──\n          \n\n          \n          \n            \n            \n            \n            \n          \n\n          \n          \n            \n            \n            \n            \n            \n          \n\n          2021\n          1 texto\n        \n\n        \n          \n          \n            └──\n\n            \n            \n              \n              \n              \n              \n              \n              \n              \n              \n              \n              \n              \n            \n\n            \n              \n                \n                  15/07/2021\n                \n                Gerando manuscritos acadêmicos com referências utilizando Rmarkdown\n              \n\n              \n              \n                \n                  Gerenciar referências não precisa ser uma dor de cabeça!\n\n                \n                \n                  ⏱ 16Min\n                \n                \n                  Rmarkdown\n                \n                  ABNT\n                \n              \n              \n            \n          \n          \n        \n      \n      \n    \n\n    \n      Nenhum texto encontrado com esse filtro.\n    \n  \n\nSem itens correspondentes"
+  },
+  {
+    "objectID": "teaching/index.html",
+    "href": "teaching/index.html",
+    "title": "Ensino & Cursos",
+    "section": "",
+    "text": "Ordenar por\n      Padrão\n      \n        Título\n      \n      \n        Legenda\n      \n      \n        Autor\n      \n      \n      \n      \n        Categorias\n      \n    \n  \n    \n      \n      \n    \n\n\n\n  \n    \n\n      \n      \n        \n          ▲\n          HD 1.44M\n        \n        \n          \n        \n        \n      \n\n      \n      \n        \n          DISQUETE 3.5\"\n          Minicurso\n        \n\n        \n          \n          \n            \n          \n          \n          \n            Introdução ao R com tidyverse\n            \n            Minicurso: Introdução à Ciência de Dados com R e tidyverse\n            \n          \n        \n\n        \n          \n          \n        \n\n        \n          Paulo Barros\n          ABRIR CURSO ↗\n        \n      \n\n      \n      \n        \n        MATERIAL ABERTO\n        \n      \n\n    \n  \n\n\nSem itens correspondentes"
   }
 ]

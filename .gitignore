@@ -6,4 +6,6 @@
 
 /.quarto/
 
+feedback.md
+
 **/*.quarto_ipynb

@@ -1,5 +1,5 @@
 ---
-pagetitle: "pb@paulobarros:~ — Terminal & Ciência de Dados"
+pagetitle: "Paulo Barros — Ciência de Dados, Consultoria Estatística & Pesquisa"
 toc: false
 page-layout: custom
 ---
@@ -8,17 +8,17 @@ page-layout: custom
 <div class="pb-container">
 
   <!-- ===================================================================== -->
-  <!-- 1. MAIN TERMINAL WINDOW: FASTFETCH HERO                               -->
+  <!-- 1. JANELA DE BOAS-VINDAS (HERO HUMANO EM PT-BR)                       -->
   <!-- ===================================================================== -->
-  <section class="term-window term-window--accent" aria-label="Apresentação fastfetch">
+  <section class="term-window term-window--accent" aria-label="Apresentação de Paulo Barros">
     <div class="term-titlebar">
       <div class="term-dots" aria-hidden="true">
         <span class="dot-purple"></span>
         <span class="dot-gold"></span>
         <span class="dot-green"></span>
       </div>
-      <div class="term-title">pb@paulobarros:~ — fastfetch --8bit</div>
-      <div class="term-meta">zsh · FOSS</div>
+      <div class="term-title">Paulo Barros · Ciência de Dados &amp; Pesquisa</div>
+      <div class="term-meta">Jequié-BA · Online</div>
     </div>
 
     <div class="term-body">
@@ -26,27 +26,30 @@ page-layout: custom
 
         <div class="fastfetch-avatar-col">
           <div class="pixel-avatar-frame">
-            <img src="images/avatarNovoRoxo-web.jpg" alt="Foto de Paulo Barros com fundo roxo">
+            <img src="images/avatarNovoRoxo-web.jpg" alt="Foto de Paulo Barros">
           </div>
           <div class="avatar-status-strip">
             <span class="status-led" aria-hidden="true"></span>
-            <span>ONLINE · JEQUIÉ-BA · LINUX</span>
+            <span>DISPONÍVEL PARA CONSULTORIA</span>
           </div>
         </div>
 
         <div class="fastfetch-info">
-          <h1 class="ff-header">pb<span class="ff-at">@</span><span class="ff-host">paulobarros</span></h1>
+          <h1 class="ff-header">Olá, eu sou <span class="ff-host">Paulo Barros</span></h1>
           <div class="ff-divider" aria-hidden="true">──────────────────────────────────────────</div>
 
+          <p class="hero-lead">
+            Sou biólogo, doutorando em Zootecnia (UESB) e cientista de dados. Ajudo pesquisadores, estudantes de pós-graduação e instituições a transformar dados complexos em <strong>análises estatísticas, mapas e projetos claros</strong> — sem complicação.
+          </p>
+
           <ul class="ff-spec-list">
-            <li><span class="ff-key">Role</span><span class="ff-val">Geneticista Quantitativo · Cientista de Dados · Pesquisador</span></li>
-            <li><span class="ff-key">Affiliation</span><span class="ff-val">Doutorando em Zootecnia — UESB (Melhoramento Genético Animal)</span></li>
-            <li><span class="ff-key">Shell/Stack</span><span class="ff-val">R · tidyverse · Quarto · Linux · Bash · GIS · Bioinformática</span></li>
-            <li><span class="ff-key">Focus</span><span class="ff-val">Ciência de Dados Cívicos, Genômica, Ecologia &amp; Software Livre</span></li>
-            <li><span class="ff-key">Channels</span><span class="ff-val"><a href="https://github.com/paulobarros" target="_blank" rel="noopener">GitHub</a> · <a href="https://www.instagram.com/pbarros.dados" target="_blank" rel="noopener">@pbarros.dados</a> · <a href="https://www.youtube.com/@paulobarrosbio" target="_blank" rel="noopener">YouTube</a></span></li>
+            <li><span class="ff-key">Atuação</span><span class="ff-val">Ciência de Dados · Consultoria Estatística · Genética Quantitativa</span></li>
+            <li><span class="ff-key">Formação</span><span class="ff-val">Doutorando em Zootecnia (UESB) · Mestre em Genética · Biólogo</span></li>
+            <li><span class="ff-key">Ferramentas</span><span class="ff-val">R, Mapas (GIS), Relatórios Reprodutíveis e Software Livre</span></li>
+            <li><span class="ff-key">Canais</span><span class="ff-val"><a href="https://www.instagram.com/pbarros.dados" target="_blank" rel="noopener">Instagram (@pbarros.dados)</a> · <a href="https://www.youtube.com/@paulobarrosbio" target="_blank" rel="noopener">YouTube</a> · <a href="https://github.com/paulobarros" target="_blank" rel="noopener">GitHub</a></span></li>
           </ul>
 
-          <div class="ff-palette" title="Paleta de identidade visual LogoPBLakeshow" aria-hidden="true">
+          <div class="ff-palette" title="Paleta visual" aria-hidden="true">
             <span style="background:#0f1019;"></span>
             <span style="background:#2b2d41;"></span>
             <span style="background:#49256c;"></span>
@@ -57,9 +60,9 @@ page-layout: custom
           </div>
 
           <div class="ff-actions">
-            <a href="projects/index.html" class="pixel-btn pixel-btn--green">&gt; ./projetos.sh</a>
-            <a href="research.html" class="pixel-btn pixel-btn--gold">&gt; git log artigos</a>
-            <a href="about.html" class="pixel-btn pixel-btn--purple">&gt; man paulo</a>
+            <a href="services.html" class="pixel-btn pixel-btn--green">Solicitar Orçamento</a>
+            <a href="projects/index.html" class="pixel-btn pixel-btn--gold">Ver Projetos</a>
+            <a href="about.html" class="pixel-btn pixel-btn--purple">Sobre mim</a>
           </div>
         </div>
 
@@ -68,60 +71,90 @@ page-layout: custom
   </section>
 
   <!-- ===================================================================== -->
-  <!-- 2. INTERACTIVE MINI-TERMINAL                                          -->
+  <!-- 2. SERVIÇOS & CONSULTORIA EM DESTAQUE                                 -->
   <!-- ===================================================================== -->
-  <section class="term-window" aria-label="Terminal interativo de navegação">
-    <div class="term-titlebar">
-      <div class="term-dots" aria-hidden="true">
-        <span class="dot-purple"></span>
-        <span class="dot-gold"></span>
-        <span class="dot-green"></span>
+  <div class="section-heading-retro">
+    <div class="section-title-group">
+      <span class="section-num">01</span>
+      <h2>Como posso ajudar você</h2>
+    </div>
+    <span class="section-sub">Apoio técnico e científico — você não precisa saber programar</span>
+  </div>
+
+  <section aria-label="Serviços e consultoria">
+    <div class="home-services-grid">
+      <div class="home-service-card">
+        <svg class="px-icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+          <rect x="1" y="13" width="14" height="2" fill="#b07aff"/>
+          <rect x="2" y="9" width="3" height="4" fill="#99ff55"/>
+          <rect x="6" y="6" width="3" height="7" fill="#f3b336"/>
+          <rect x="10" y="2" width="4" height="11" fill="#99ff55"/>
+        </svg>
+        <h3>Consultoria Estatística</h3>
+        <p>Análises de dados, gráficos prontos para publicação e organização de planilhas para TCC, mestrado, doutorado e artigos.</p>
       </div>
-      <div class="term-title">interactive-shell — digite "help" para navegar</div>
-      <div class="term-meta">TAB autocomplete</div>
+
+      <div class="home-service-card">
+        <svg class="px-icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+          <rect x="6" y="1" width="4" height="2" fill="#99ff55"/>
+          <rect x="4" y="3" width="8" height="4" fill="#99ff55"/>
+          <rect x="6" y="4" width="4" height="2" fill="#0f1019"/>
+          <rect x="5" y="7" width="6" height="2" fill="#f3b336"/>
+          <rect x="7" y="9" width="2" height="3" fill="#f3b336"/>
+          <rect x="2" y="12" width="12" height="3" fill="#b07aff"/>
+        </svg>
+        <h3>Mapas &amp; Dados Espaciais</h3>
+        <p>Criação de mapas georreferenciados (GIS) em alta resolução e análises espaciais para trabalhos ambientais e ecológicos.</p>
+      </div>
+
+      <div class="home-service-card">
+        <svg class="px-icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+          <rect x="2" y="1" width="10" height="14" fill="#49256c"/>
+          <rect x="3" y="2" width="8" height="12" fill="#181929"/>
+          <rect x="4" y="4" width="6" height="1" fill="#99ff55"/>
+          <rect x="4" y="7" width="6" height="1" fill="#eef0fa"/>
+          <rect x="4" y="10" width="4" height="1" fill="#f3b336"/>
+          <rect x="11" y="9" width="3" height="5" fill="#f3b336"/>
+        </svg>
+        <h3>Redação &amp; Revisão Científica</h3>
+        <p>Revisão de projetos e relatórios, tradução de artigos e apoio na preparação de propostas para seleções de pós-graduação.</p>
+      </div>
+
+      <div class="home-service-card">
+        <svg class="px-icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+          <rect x="2" y="2" width="12" height="9" fill="#49256c"/>
+          <rect x="3" y="3" width="10" height="7" fill="#0f1019"/>
+          <rect x="4" y="5" width="3" height="1" fill="#99ff55"/>
+          <rect x="8" y="5" width="4" height="1" fill="#f3b336"/>
+          <rect x="4" y="7" width="7" height="1" fill="#b07aff"/>
+          <rect x="6" y="11" width="4" height="2" fill="#f3b336"/>
+          <rect x="4" y="13" width="8" height="2" fill="#b07aff"/>
+        </svg>
+        <h3>Cursos &amp; Oficinas</h3>
+        <p>Aulas e treinamentos práticos em R, ciência de dados, mapas (GIS) e ferramentas digitais para grupos e instituições.</p>
+      </div>
     </div>
 
-    <div class="cli-body">
-      <div id="pb-cli-output" class="cli-output" role="log" aria-live="polite">
-        <div class="cli-line cli-muted"># Bem-vindo ao terminal interativo de paulobarros.com.br (GNU/Linux + 8-bit)</div>
-        <div class="cli-line">Digite <span class="cli-gold">help</span> para listar comandos e navegar pelas seções, ou clique nos atalhos abaixo.</div>
+    <div class="services-cta-strip">
+      <div class="cta-copy">
+        <strong>Precisa de ajuda com seus dados ou pesquisa?</strong> Me conte rapidamente o seu objetivo e montamos um orçamento sob medida.
       </div>
-
-      <form id="pb-cli-form" class="cli-input-row" autocomplete="off">
-        <label for="pb-cli-input" class="cli-prompt-label">pb@paulobarros:<span class="cli-dir">~</span><span class="cli-sym">$</span></label>
-        <input
-          id="pb-cli-input"
-          class="cli-input"
-          type="text"
-          spellcheck="false"
-          autocapitalize="off"
-          placeholder="digite help, ls, projects, skills, cd research..."
-          aria-label="Campo de comando do terminal"
-        >
-      </form>
-
-      <div class="cli-quick-cmds" aria-label="Comandos rápidos">
-        <span class="cli-quick-label">atalhos:</span>
-        <button type="button" class="cli-chip" data-cli-cmd="help">help</button>
-        <button type="button" class="cli-chip" data-cli-cmd="ls">ls</button>
-        <button type="button" class="cli-chip" data-cli-cmd="whoami">whoami</button>
-        <button type="button" class="cli-chip" data-cli-cmd="projects">projects</button>
-        <button type="button" class="cli-chip" data-cli-cmd="skills">skills</button>
-        <button type="button" class="cli-chip" data-cli-cmd="pubs">pubs</button>
-        <button type="button" class="cli-chip" data-cli-cmd="social">social</button>
-        <button type="button" class="cli-chip" data-cli-cmd="crt">crt</button>
-        <button type="button" class="cli-chip" data-cli-cmd="clear">clear</button>
+      <div class="ff-actions">
+        <a href="https://wa.link/kk455x" target="_blank" rel="noopener" class="pixel-btn pixel-btn--green">Chamar no WhatsApp ↗</a>
+        <a href="services.html" class="pixel-btn pixel-btn--purple">Como funciona →</a>
       </div>
     </div>
   </section>
 
   <!-- ===================================================================== -->
-  <!-- 3. RECENT PROJECTS (RETRO CARTRIDGES)                                 -->
+  <!-- 3. PROJETOS RECENTES                                                  -->
   <!-- ===================================================================== -->
-  <div class="term-cmd-heading">
-    <span class="prompt-user">pb@paulobarros</span>:<span class="prompt-path">~/projects</span>$
-    <span class="prompt-cmd">ls -lh --featured</span>
-    <span class="prompt-comment"># ciência de dados aplicada &amp; código aberto</span>
+  <div class="section-heading-retro">
+    <div class="section-title-group">
+      <span class="section-num">02</span>
+      <h2>Projetos Recentes</h2>
+    </div>
+    <span class="section-sub">Ciência de dados aplicada ao interesse público e à biodiversidade</span>
   </div>
 
   <section class="projects-grid" aria-label="Projetos recentes em ciência de dados">
@@ -129,11 +162,11 @@ page-layout: custom
     <!-- Projeto 1: dataJequié -->
     <article class="pixel-card">
       <div class="pixel-card__bar">
-        <span>~/projects/datajequie.sh</span>
-        <span class="pixel-badge pixel-badge--green">LIVE · 2026</span>
+        <span>Projeto 01 · Dados Abertos</span>
+        <span class="pixel-badge pixel-badge--green">NO AR</span>
       </div>
       <div class="pixel-card__body">
-        <h2 class="pixel-card__title">
+        <h3 class="pixel-card__title">
           <svg class="px-icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
             <rect x="1" y="13" width="14" height="2" fill="#b07aff"/>
             <rect x="2" y="9" width="3" height="4" fill="#99ff55"/>
@@ -142,19 +175,18 @@ page-layout: custom
             <rect x="10" y="2" width="4" height="2" fill="#f3b336"/>
           </svg>
           dataJequié
-        </h2>
+        </h3>
         <p class="pixel-card__desc">
-          Portal aberto de ciência de dados cívicos sobre o município de Jequié (BA). Consolida indicadores oficiais de finanças, orçamento, saúde, educação, economia e Câmara Municipal comparados com cidades baianas de porte semelhante.
+          Portal aberto com indicadores públicos de Jequié (BA): finanças, orçamento, saúde, educação, economia e acompanhamento da Câmara Municipal comparados com cidades baianas do mesmo porte.
         </p>
         <div class="pixel-card__tags">
-          <span class="tech-tag">#R</span>
-          <span class="tech-tag">#Quarto</span>
-          <span class="tech-tag">#DadosAbertos</span>
-          <span class="tech-tag">#Transparência</span>
+          <span class="tech-tag">Dados Abertos</span>
+          <span class="tech-tag">Transparência</span>
+          <span class="tech-tag">R &amp; Quarto</span>
         </div>
         <div class="pixel-card__actions">
-          <a href="projects/datajequie.html" class="pixel-btn pixel-btn--purple">README.md</a>
-          <a href="https://www.datajequie.com.br" target="_blank" rel="noopener" class="pixel-btn pixel-btn--green">Abrir App ↗</a>
+          <a href="projects/datajequie.html" class="pixel-btn pixel-btn--purple">Saiba mais</a>
+          <a href="https://www.datajequie.com.br" target="_blank" rel="noopener" class="pixel-btn pixel-btn--green">Acessar site ↗</a>
         </div>
       </div>
     </article>
@@ -162,11 +194,11 @@ page-layout: custom
     <!-- Projeto 2: Monitoramento Reservatório da Pedra -->
     <article class="pixel-card">
       <div class="pixel-card__bar">
-        <span>~/projects/res_pedra.sh</span>
-        <span class="pixel-badge pixel-badge--gold">LIVE · TELEMETRIA</span>
+        <span>Projeto 02 · Hidrologia</span>
+        <span class="pixel-badge pixel-badge--gold">ATUALIZAÇÃO DIÁRIA</span>
       </div>
       <div class="pixel-card__body">
-        <h2 class="pixel-card__title">
+        <h3 class="pixel-card__title">
           <svg class="px-icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
             <rect x="7" y="1" width="2" height="2" fill="#99ff55"/>
             <rect x="6" y="3" width="4" height="2" fill="#99ff55"/>
@@ -179,19 +211,18 @@ page-layout: custom
             <rect x="13" y="11" width="2" height="2" fill="#f3b336"/>
           </svg>
           Reservatório da Pedra
-        </h2>
+        </h3>
         <p class="pixel-card__desc">
-          Painel interativo de monitoramento hidrológico da Barragem da Pedra (Rio de Contas, BA). Reúne volume útil, cota, vazões (AXIA Nordeste), chuva observada/prevista (MERGE/CPTEC &amp; Open-Meteo) e alertas diários no Telegram.
+          Painel interativo que acompanha o volume útil, a entrada e saída de água da Barragem da Pedra (Rio de Contas, BA), previsões de chuva e envia boletins gratuitos no Telegram.
         </p>
         <div class="pixel-card__tags">
-          <span class="tech-tag">#QuartoDashboard</span>
-          <span class="tech-tag">#Hidrologia</span>
-          <span class="tech-tag">#Automação</span>
-          <span class="tech-tag">#TelegramBot</span>
+          <span class="tech-tag">Painel Interativo</span>
+          <span class="tech-tag">Meio Ambiente</span>
+          <span class="tech-tag">Alertas no Telegram</span>
         </div>
         <div class="pixel-card__actions">
-          <a href="projects/res-pedra.html" class="pixel-btn pixel-btn--purple">README.md</a>
-          <a href="https://paulobarros.github.io/res_pedra/" target="_blank" rel="noopener" class="pixel-btn pixel-btn--gold">Abrir Painel ↗</a>
+          <a href="projects/res-pedra.html" class="pixel-btn pixel-btn--purple">Saiba mais</a>
+          <a href="https://paulobarros.github.io/res_pedra/" target="_blank" rel="noopener" class="pixel-btn pixel-btn--gold">Abrir painel ↗</a>
         </div>
       </div>
     </article>
@@ -199,25 +230,27 @@ page-layout: custom
   </section>
 
   <div class="projects-more-bar">
-    <span>+ pacotes R abertos para biodiversidade: <a href="projects/amphibr.html">amphiBR</a> &amp; <a href="projects/brlist.html">BRlist</a></span>
-    <a href="projects/index.html">ls ~/projects (ver todos os 4) →</a>
+    <span>Também criei pacotes abertos em R para biodiversidade: <a href="projects/amphibr.html">amphiBR</a> e <a href="projects/brlist.html">BRlist</a></span>
+    <a href="projects/index.html">Ver todos os 4 projetos →</a>
   </div>
 
   <!-- ===================================================================== -->
-  <!-- 4. SYSTEM MODULES DIRECTORY (QUICK ACCESS)                            -->
+  <!-- 4. EXPLORE O SITE                                                     -->
   <!-- ===================================================================== -->
-  <div class="term-cmd-heading">
-    <span class="prompt-user">pb@paulobarros</span>:<span class="prompt-path">~</span>$
-    <span class="prompt-cmd">tree -L 1 ./modules</span>
-    <span class="prompt-comment"># explore todas as seções do site</span>
+  <div class="section-heading-retro">
+    <div class="section-title-group">
+      <span class="section-num">03</span>
+      <h2>Conteúdo &amp; Academia</h2>
+    </div>
+    <span class="section-sub">Artigos publicados, cursos gratuitos, tutoriais e vídeos</span>
   </div>
 
-  <section class="modules-grid" aria-label="Seções do site">
+  <section class="modules-grid" aria-label="Outras seções do site">
 
     <a href="research.html" class="pixel-card module-link-card">
       <div class="pixel-card__bar">
-        <span>01 // RESEARCH</span>
-        <span>8 PUBS</span>
+        <span>PESQUISA</span>
+        <span>8 ARTIGOS</span>
       </div>
       <div class="pixel-card__body">
         <h3 class="pixel-card__title">
@@ -233,40 +266,17 @@ page-layout: custom
             <rect x="3" y="13" width="2" height="2" fill="#f3b336"/>
             <rect x="11" y="13" width="2" height="2" fill="#b07aff"/>
           </svg>
-          ~/research
+          Publicações
         </h3>
-        <p class="pixel-card__desc">Artigos publicados em genética quantitativa, ecologia e bioinformática com DOIs.</p>
-        <span class="module-arrow">cd ~/research →</span>
+        <p class="pixel-card__desc">Artigos científicos em genética, ecologia e biodiversidade com links DOI.</p>
+        <span class="module-arrow">Ver artigos →</span>
       </div>
     </a>
 
     <a href="teaching/index.html" class="pixel-card module-link-card">
       <div class="pixel-card__bar">
-        <span>02 // TEACHING</span>
-        <span>CURSOS</span>
-      </div>
-      <div class="pixel-card__body">
-        <h3 class="pixel-card__title">
-          <svg class="px-icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
-            <rect x="2" y="2" width="12" height="9" fill="#49256c"/>
-            <rect x="3" y="3" width="10" height="7" fill="#0f1019"/>
-            <rect x="4" y="5" width="2" height="1" fill="#99ff55"/>
-            <rect x="7" y="5" width="4" height="1" fill="#f3b336"/>
-            <rect x="4" y="7" width="6" height="1" fill="#b07aff"/>
-            <rect x="6" y="11" width="4" height="2" fill="#f3b336"/>
-            <rect x="4" y="13" width="8" height="2" fill="#b07aff"/>
-          </svg>
-          ~/teaching
-        </h3>
-        <p class="pixel-card__desc">Minicursos, slides e materiais didáticos abertos em R, tidyverse e estatística.</p>
-        <span class="module-arrow">cd ~/teaching →</span>
-      </div>
-    </a>
-
-    <a href="posts/index.html" class="pixel-card module-link-card">
-      <div class="pixel-card__bar">
-        <span>03 // POSTS</span>
-        <span>BLOG</span>
+        <span>ENSINO</span>
+        <span>DISQUETES</span>
       </div>
       <div class="pixel-card__body">
         <h3 class="pixel-card__title">
@@ -278,16 +288,36 @@ page-layout: custom
             <rect x="4" y="8" width="8" height="5" fill="#99ff55"/>
             <rect x="5" y="10" width="6" height="1" fill="#0f1019"/>
           </svg>
-          ~/posts
+          Cursos &amp; Aulas
         </h3>
-        <p class="pixel-card__desc">Tutoriais reprodutíveis sobre R, RMarkdown, Quarto e fluxos acadêmicos.</p>
-        <span class="module-arrow">cd ~/posts →</span>
+        <p class="pixel-card__desc">Minicursos, slides e materiais didáticos gratuitos em R e estatística.</p>
+        <span class="module-arrow">Abrir cursos →</span>
+      </div>
+    </a>
+
+    <a href="posts/index.html" class="pixel-card module-link-card">
+      <div class="pixel-card__bar">
+        <span>BLOG</span>
+        <span>TUTORIAIS</span>
+      </div>
+      <div class="pixel-card__body">
+        <h3 class="pixel-card__title">
+          <svg class="px-icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+            <rect x="1" y="3" width="6" height="2" fill="#f3b336"/>
+            <rect x="1" y="5" width="14" height="9" fill="#f3b336"/>
+            <rect x="2" y="6" width="12" height="7" fill="#d4931d"/>
+            <rect x="2" y="6" width="12" height="1" fill="#ffda75"/>
+          </svg>
+          Textos &amp; Guias
+        </h3>
+        <p class="pixel-card__desc">Passo a passo prático sobre R, RMarkdown, referências e organização científica.</p>
+        <span class="module-arrow">Ler textos →</span>
       </div>
     </a>
 
     <a href="https://www.youtube.com/@paulobarrosbio" target="_blank" rel="noopener" class="pixel-card module-link-card">
       <div class="pixel-card__bar">
-        <span>04 // YOUTUBE</span>
+        <span>YOUTUBE</span>
         <span>VÍDEOS ↗</span>
       </div>
       <div class="pixel-card__body">
@@ -299,13 +329,68 @@ page-layout: custom
             <rect x="8" y="6" width="2" height="4" fill="#0f1019"/>
             <rect x="10" y="7" width="1" height="2" fill="#0f1019"/>
           </svg>
-          @paulobarrosbio
+          Canal no YouTube
         </h3>
-        <p class="pixel-card__desc">Vídeos sobre R, ciência de dados, biologia quantitativa e software livre.</p>
-        <span class="module-arrow">open youtube ↗</span>
+        <p class="pixel-card__desc">Vídeos sobre ciência de dados, linguagem R, biologia quantitativa e software livre.</p>
+        <span class="module-arrow">Assistir vídeos ↗</span>
       </div>
     </a>
 
+  </section>
+
+  <!-- ===================================================================== -->
+  <!-- 5. MODO TERMINAL INTERATIVO (EXTRA OPCIONAL E DIVERTIDO)              -->
+  <!-- ===================================================================== -->
+  <div class="section-heading-retro">
+    <div class="section-title-group">
+      <span class="section-num">04</span>
+      <h2>Modo Terminal (opcional)</h2>
+    </div>
+    <span class="section-sub">Curte Linux? Clique nos atalhos ou digite comandos abaixo para brincar</span>
+  </div>
+
+  <section class="term-window" aria-label="Terminal interativo opcional">
+    <div class="term-titlebar">
+      <div class="term-dots" aria-hidden="true">
+        <span class="dot-purple"></span>
+        <span class="dot-gold"></span>
+        <span class="dot-green"></span>
+      </div>
+      <div class="term-title">Terminal Interativo · Experimente clicar nos botões abaixo</div>
+      <div class="term-meta">extra retrô</div>
+    </div>
+
+    <div class="cli-body">
+      <div id="pb-cli-output" class="cli-output" role="log" aria-live="polite">
+        <div class="cli-line cli-muted"># Este espaço é uma homenagem ao Linux e ao software livre — totalmente opcional!</div>
+        <div class="cli-line">Clique em qualquer atalho abaixo ou digite <span class="cli-gold">ajuda</span> (comandos Linux como <span class="cli-green">ls</span> e <span class="cli-green">cd</span> também funcionam).</div>
+      </div>
+
+      <form id="pb-cli-form" class="cli-input-row" autocomplete="off">
+        <label for="pb-cli-input" class="cli-prompt-label">paulo:<span class="cli-dir">site</span><span class="cli-sym">$</span></label>
+        <input
+          id="pb-cli-input"
+          class="cli-input"
+          type="text"
+          spellcheck="false"
+          autocapitalize="off"
+          placeholder="digite ajuda, servicos, projetos, contato..."
+          aria-label="Campo de comando do terminal"
+        >
+      </form>
+
+      <div class="cli-quick-cmds" aria-label="Atalhos rápidos do terminal">
+        <span class="cli-quick-label">atalhos:</span>
+        <button type="button" class="cli-chip" data-cli-cmd="ajuda">ajuda</button>
+        <button type="button" class="cli-chip" data-cli-cmd="servicos">serviços</button>
+        <button type="button" class="cli-chip" data-cli-cmd="projetos">projetos</button>
+        <button type="button" class="cli-chip" data-cli-cmd="artigos">artigos</button>
+        <button type="button" class="cli-chip" data-cli-cmd="sobre">sobre</button>
+        <button type="button" class="cli-chip" data-cli-cmd="contato">contato</button>
+        <button type="button" class="cli-chip" data-cli-cmd="retro">tela retrô</button>
+        <button type="button" class="cli-chip" data-cli-cmd="limpar">limpar</button>
+      </div>
+    </div>
   </section>
 
 </div>

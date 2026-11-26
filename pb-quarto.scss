@@ -238,6 +238,18 @@ header#quarto-header .navbar {
   }
 }
 
+.navbar-nav a.nav-link[href*="services.html"]:not(.active) {
+  color: $terminal-green !important;
+  border-color: rgba(153, 255, 85, 0.45);
+  background-color: rgba(153, 255, 85, 0.08);
+
+  &:hover {
+    background-color: $terminal-green;
+    color: $bg-void !important;
+    border-color: $shadow-pixel;
+  }
+}
+
 .navbar-toggler {
   border: 2px solid $purple-bright !important;
   border-radius: 0 !important;
@@ -2029,6 +2041,173 @@ blockquote {
 .tree-empty {
   padding: 1.25rem 0.5rem 0.5rem;
   font-size: 0.88rem;
+}
+
+.section-heading-retro {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  margin: 2.4rem 0 1.15rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px dashed $bg-elevated;
+
+  .section-title-group {
+    display: flex;
+    align-items: center;
+    gap: 0.65rem;
+  }
+
+  .section-num {
+    font-family: $font-family-pixel;
+    font-size: 0.72rem;
+    color: $bg-void;
+    background-color: $retro-gold;
+    padding: 0.14rem 0.45rem;
+    border: 2px solid $shadow-pixel;
+    box-shadow: 2px 2px 0 $shadow-pixel;
+  }
+
+  h2 {
+    font-family: $font-family-pixel;
+    font-size: 1.05rem;
+    color: $terminal-green;
+    margin: 0;
+  }
+
+  .section-sub {
+    font-family: $font-family-sans-serif;
+    font-size: 0.88rem;
+    color: $text-muted;
+  }
+}
+
+.home-services-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 1.1rem;
+  margin-bottom: 1.15rem;
+}
+
+.home-service-card {
+  background-color: $bg-panel;
+  border: 2px solid $bg-elevated;
+  border-top: 4px solid $purple-bright;
+  box-shadow: 5px 5px 0 $shadow-pixel;
+  padding: 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  transition: transform 0.12s ease, border-color 0.12s ease;
+
+  &:hover {
+    transform: translate(-2px, -2px);
+    border-color: $terminal-green;
+    border-top-color: $terminal-green;
+  }
+
+  h3 {
+    font-family: $font-family-pixel;
+    font-size: 0.84rem;
+    color: $retro-gold;
+    margin: 0.2rem 0 0.1rem;
+    line-height: 1.35;
+  }
+
+  p {
+    font-family: $font-family-sans-serif;
+    font-size: 0.88rem;
+    color: $text-body;
+    line-height: 1.55;
+    margin: 0;
+  }
+}
+
+.services-cta-strip {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 1rem;
+  background: linear-gradient(135deg, rgba(73, 37, 108, 0.42) 0%, $bg-panel 100%);
+  border: 2px solid $purple-bright;
+  box-shadow: 5px 5px 0 $shadow-pixel;
+  padding: 1.05rem 1.25rem;
+
+  .cta-copy {
+    font-family: $font-family-sans-serif;
+    font-size: 0.94rem;
+    color: $text-main;
+    max-width: 600px;
+
+    strong {
+      color: $terminal-green;
+    }
+  }
+}
+
+.how-it-works-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 1.15rem;
+  margin: 0.85rem 0 1.85rem;
+}
+
+.step-card {
+  background-color: $bg-code;
+  border: 2px solid $bg-elevated;
+  border-top: 4px solid $terminal-green;
+  box-shadow: 4px 4px 0 $shadow-pixel;
+  padding: 1.1rem;
+
+  .step-badge {
+    display: inline-block;
+    font-family: $font-family-pixel;
+    font-size: 0.72rem;
+    background-color: $retro-gold;
+    color: $bg-void;
+    padding: 0.14rem 0.48rem;
+    border: 2px solid $shadow-pixel;
+    margin-bottom: 0.6rem;
+  }
+
+  h3 {
+    font-family: $font-family-monospace;
+    font-size: 0.94rem;
+    font-weight: 700;
+    color: $text-main;
+    margin: 0 0 0.4rem;
+  }
+
+  p {
+    font-family: $font-family-sans-serif;
+    font-size: 0.88rem;
+    color: $text-muted;
+    line-height: 1.55;
+    margin: 0;
+  }
+}
+
+.hero-lead {
+  font-family: $font-family-sans-serif;
+  font-size: 1rem;
+  color: $text-body;
+  line-height: 1.65;
+  margin: 0 0 1rem;
+}
+
+@media (max-width: 991.98px) {
+  .home-services-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 767.98px) {
+  .home-services-grid,
+  .how-it-works-grid {
+    grid-template-columns: 1fr;
+  }
 }
 
 // =============================================================================

@@ -1,5 +1,5 @@
 ---
-pagetitle: "Reservatório da Pedra — ~/projects"
+pagetitle: "Reservatório da Pedra — Projetos"
 toc: false
 page-layout: custom
 ---
@@ -8,7 +8,7 @@ page-layout: custom
 <div class="pb-container">
 
   <div style="margin-bottom:1.25rem; font-family:var(--pb-font-mono); font-size:0.86rem;">
-    <a href="index.html">← cd ~/projects</a>
+    <a href="index.html">← Voltar para Projetos</a>
   </div>
 
   <article class="term-window term-window--accent">
@@ -18,8 +18,8 @@ page-layout: custom
         <span class="dot-gold"></span>
         <span class="dot-green"></span>
       </div>
-      <div class="term-title">cat ~/projects/res_pedra/README.md</div>
-      <div class="term-meta">LIVE · TELEMETRIA HIDROLÓGICA</div>
+      <div class="term-title">Projetos · Reservatório da Pedra</div>
+      <div class="term-meta">Atualização diária</div>
     </div>
 
     <div class="term-body">
@@ -59,18 +59,17 @@ page-layout: custom
 
       <div class="project-footer-row">
         <div class="project-footer-left">
-          <h2 class="man-section-title" style="margin-top:0;">02 // STACK &amp; PRINCÍPIOS</h2>
+          <h2 class="man-section-title" style="margin-top:0;">02 // TECNOLOGIAS &amp; ACESSO</h2>
           <div class="pixel-card__tags" style="margin-bottom:1.15rem;">
-            <span class="tech-tag">#R</span>
-            <span class="tech-tag">#QuartoDashboard</span>
-            <span class="tech-tag">#GitHubActions</span>
-            <span class="tech-tag">#MERGE-CPTEC</span>
-            <span class="tech-tag">#OpenMeteo</span>
-            <span class="tech-tag">#TelegramBot</span>
+            <span class="tech-tag">Linguagem R</span>
+            <span class="tech-tag">Painel Quarto</span>
+            <span class="tech-tag">MERGE / CPTEC</span>
+            <span class="tech-tag">Open-Meteo</span>
+            <span class="tech-tag">Alertas Telegram</span>
           </div>
 
           <div class="ff-actions">
-            <a href="https://paulobarros.github.io/res_pedra/" target="_blank" rel="noopener" class="pixel-btn pixel-btn--gold">&gt; Abrir Painel ao Vivo ↗</a>
+            <a href="https://paulobarros.github.io/res_pedra/" target="_blank" rel="noopener" class="pixel-btn pixel-btn--gold">Abrir painel ao vivo ↗</a>
             <a href="amphibr.html" class="pixel-btn pixel-btn--purple">Próximo: amphiBR →</a>
           </div>
         </div>

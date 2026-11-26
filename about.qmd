@@ -1,5 +1,5 @@
 ---
-pagetitle: "man paulo-barros(1) — ~/bio"
+pagetitle: "Sobre — Paulo Barros"
 toc: false
 page-layout: custom
 ---
@@ -14,15 +14,15 @@ page-layout: custom
         <span class="dot-gold"></span>
         <span class="dot-green"></span>
       </div>
-      <div class="term-title">man paulo-barros(1) — Manual do Pesquisador</div>
-      <div class="term-meta">FOSS · UESB</div>
+      <div class="term-title">Sobre Paulo Barros · Trajetória &amp; Formação</div>
+      <div class="term-meta">UESB · Software Livre</div>
     </div>
 
     <div class="term-body">
       <div class="man-header">
-        <span>PAULO-BARROS(1)</span>
-        <span>Manual de Bio &amp; Formação</span>
-        <span>PAULO-BARROS(1)</span>
+        <span>SOBRE MIM</span>
+        <span>Biólogo · Geneticista · Cientista de Dados</span>
+        <span>JEQUIÉ-BA</span>
       </div>
 
       <div class="fastfetch-grid" style="margin-bottom:2rem;">
@@ -32,26 +32,26 @@ page-layout: custom
           </div>
           <div class="avatar-status-strip">
             <span class="status-led" aria-hidden="true"></span>
-            <span>ELE / DELE · JEQUIÉ-BA</span>
+            <span>PRONOMES: ELE / DELE</span>
           </div>
         </div>
 
         <div class="fastfetch-info">
           <h1 class="ff-header">Paulo Barros</h1>
           <div class="ff-divider" aria-hidden="true">──────────────────────────────────────────</div>
-          <p>
-            Sou biólogo, geneticista quantitativo e cientista de dados. Atualmente sou <strong>Doutorando em Zootecnia (Melhoramento Genético Animal)</strong> na Universidade Estadual do Sudoeste da Bahia (UESB). Trabalho na interseção entre estatística, genômica, ecologia, dados públicos abertos e software livre — usando principalmente <strong>R</strong>, <strong>Quarto</strong> e <strong>Linux</strong> para transformar dados complexos em conhecimento reprodutível e acessível.
+          <p class="hero-lead">
+            Sou biólogo, geneticista quantitativo e cientista de dados. Atualmente sou <strong>Doutorando em Zootecnia (Melhoramento Genético Animal)</strong> na Universidade Estadual do Sudoeste da Bahia (UESB). Trabalho na interseção entre estatística, genômica, ecologia, dados públicos abertos e software livre — usando principalmente <strong>R</strong>, <strong>Quarto</strong> e <strong>Linux</strong> para transformar dados complexos em conhecimento claro, reprodutível e acessível.
           </p>
           <div class="ff-actions" style="margin-top:1rem;">
-            <a href="https://github.com/paulobarros" target="_blank" rel="noopener" class="pixel-btn pixel-btn--green">GitHub ↗</a>
+            <a href="services.html" class="pixel-btn pixel-btn--green">Serviços &amp; Contato</a>
             <a href="https://www.instagram.com/pbarros.dados" target="_blank" rel="noopener" class="pixel-btn pixel-btn--purple">Instagram ↗</a>
             <a href="https://www.youtube.com/@paulobarrosbio" target="_blank" rel="noopener" class="pixel-btn pixel-btn--gold">YouTube ↗</a>
-            <a href="mailto:pbarrosbio@gmail.com" class="pixel-btn pixel-btn--ghost">Email</a>
+            <a href="https://github.com/paulobarros" target="_blank" rel="noopener" class="pixel-btn pixel-btn--ghost">GitHub ↗</a>
           </div>
         </div>
       </div>
 
-      <h2 class="man-section-title">01 // FORMAÇÃO ACADÊMICA (EDUCATION)</h2>
+      <h2 class="man-section-title">01 // FORMAÇÃO ACADÊMICA</h2>
       <ul class="edu-timeline">
         <li>
           <span class="edu-year">ATUALMENTE</span>
@@ -70,7 +70,7 @@ page-layout: custom
         </li>
       </ul>
 
-      <h2 class="man-section-title">02 // SKILL TREE (8-BIT STATS)</h2>
+      <h2 class="man-section-title">02 // FERRAMENTAS &amp; ESPECIALIDADES</h2>
       <div class="skill-bars">
         <div class="skill-item">
           <div class="skill-item__head"><span>R · tidyverse · Quarto</span><span>98%</span></div>
@@ -85,11 +85,11 @@ page-layout: custom
           <div class="skill-track"><div class="skill-fill skill-fill--gold" style="width:92%;"></div></div>
         </div>
         <div class="skill-item">
-          <div class="skill-item__head"><span>Linux · Bash · Git · FOSS</span><span>90%</span></div>
+          <div class="skill-item__head"><span>Linux · Software Livre · Automação</span><span>90%</span></div>
           <div class="skill-track"><div class="skill-fill skill-fill--gold" style="width:90%;"></div></div>
         </div>
         <div class="skill-item">
-          <div class="skill-item__head"><span>GIS &amp; Análises Ecológicas/Espaciais</span><span>85%</span></div>
+          <div class="skill-item__head"><span>Mapas (GIS) &amp; Análises Espaciais</span><span>85%</span></div>
           <div class="skill-track"><div class="skill-fill skill-fill--purple" style="width:85%;"></div></div>
         </div>
         <div class="skill-item">
@@ -98,15 +98,15 @@ page-layout: custom
         </div>
       </div>
 
-      <h2 class="man-section-title">03 // INTERESSES (SEE ALSO)</h2>
+      <h2 class="man-section-title">03 // ÁREAS DE INTERESSE</h2>
       <div class="pixel-card__tags" style="margin-bottom:0.5rem;">
-        <span class="tech-tag">#CiênciaDeDados</span>
-        <span class="tech-tag">#GenéticaQuantitativa</span>
-        <span class="tech-tag">#Genômica</span>
-        <span class="tech-tag">#AnálisesEcológicas</span>
-        <span class="tech-tag">#SoftwareLivre</span>
-        <span class="tech-tag">#Reprodutibilidade</span>
-        <span class="tech-tag">#DadosAbertos</span>
+        <span class="tech-tag">Ciência de Dados</span>
+        <span class="tech-tag">Genética Quantitativa</span>
+        <span class="tech-tag">Genômica</span>
+        <span class="tech-tag">Análises Ecológicas</span>
+        <span class="tech-tag">Software Livre</span>
+        <span class="tech-tag">Reprodutibilidade</span>
+        <span class="tech-tag">Dados Públicos Abertos</span>
       </div>
     </div>
   </article>

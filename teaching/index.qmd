@@ -1,6 +1,6 @@
 ---
-title: "~/teaching"
-subtitle: "Disquetes de minicursos, apresentações e workshops abertos em R e Ciência de Dados."
+title: "Ensino & Cursos"
+subtitle: "Minicursos, slides e materiais didáticos gratuitos em R e Ciência de Dados."
 listing:
   - id: teaching
     contents: "**/*/index.qmd"

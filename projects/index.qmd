@@ -1,5 +1,5 @@
 ---
-pagetitle: "~/projects — Paulo Barros"
+pagetitle: "Projetos — Paulo Barros"
 toc: false
 page-layout: custom
 ---
@@ -14,14 +14,14 @@ page-layout: custom
         <span class="dot-gold"></span>
         <span class="dot-green"></span>
       </div>
-      <div class="term-title">pb@paulobarros:~/projects — ls -la</div>
-      <div class="term-meta">4 projetos · dados &amp; pacotes R</div>
+      <div class="term-title">Projetos · Ciência de Dados &amp; Pacotes em R</div>
+      <div class="term-meta">4 projetos abertos</div>
     </div>
 
     <div class="term-body">
-      <h1 class="ff-header" style="margin-bottom:0.5rem;">~/projects</h1>
-      <p style="font-family:var(--pb-font-mono); color:var(--pb-muted); margin-bottom:0;">
-        Painéis interativos, ciência de dados cívicos/ambientais e pacotes abertos em R para biodiversidade e conservação.
+      <h1 class="ff-header" style="margin-bottom:0.5rem;">Projetos</h1>
+      <p class="hero-lead" style="margin-bottom:0;">
+        Painéis interativos de interesse público e ambiental, além de pacotes gratuitos em linguagem R para biodiversidade e conservação.
       </p>
     </div>
   </section>
@@ -31,8 +31,8 @@ page-layout: custom
     <!-- 01: dataJequié -->
     <article class="pixel-card">
       <div class="pixel-card__bar">
-        <span>01 // datajequie.com.br</span>
-        <span class="pixel-badge pixel-badge--green">WEB APP</span>
+        <span>01 · datajequie.com.br</span>
+        <span class="pixel-badge pixel-badge--green">PORTAL WEB</span>
       </div>
       <div class="pixel-card__body">
         <h2 class="pixel-card__title">
@@ -49,14 +49,13 @@ page-layout: custom
           Observatório aberto de dados públicos do município de Jequié (BA), integrando finanças municipais, orçamento, saúde, educação, economia, meio ambiente e fiscalização da Câmara de Vereadores.
         </p>
         <div class="pixel-card__tags">
-          <span class="tech-tag">#R</span>
-          <span class="tech-tag">#Quarto</span>
-          <span class="tech-tag">#DadosPúblicos</span>
-          <span class="tech-tag">#CivicTech</span>
+          <span class="tech-tag">Dados Públicos</span>
+          <span class="tech-tag">Transparência</span>
+          <span class="tech-tag">R &amp; Quarto</span>
         </div>
         <div class="pixel-card__actions">
-          <a href="datajequie.html" class="pixel-btn pixel-btn--purple">README.md</a>
-          <a href="https://www.datajequie.com.br" target="_blank" rel="noopener" class="pixel-btn pixel-btn--green">Acessar Site ↗</a>
+          <a href="datajequie.html" class="pixel-btn pixel-btn--purple">Saiba mais</a>
+          <a href="https://www.datajequie.com.br" target="_blank" rel="noopener" class="pixel-btn pixel-btn--green">Acessar site ↗</a>
         </div>
       </div>
     </article>
@@ -64,8 +63,8 @@ page-layout: custom
     <!-- 02: Reservatório da Pedra -->
     <article class="pixel-card">
       <div class="pixel-card__bar">
-        <span>02 // paulobarros.github.io/res_pedra</span>
-        <span class="pixel-badge pixel-badge--gold">DASHBOARD</span>
+        <span>02 · Barragem da Pedra (BA)</span>
+        <span class="pixel-badge pixel-badge--gold">PAINEL INTERATIVO</span>
       </div>
       <div class="pixel-card__body">
         <h2 class="pixel-card__title">
@@ -83,17 +82,16 @@ page-layout: custom
           Reservatório da Pedra
         </h2>
         <p class="pixel-card__desc">
-          Dashboard automatizado de acompanhamento hidrológico da Barragem da Pedra no Rio de Contas (BA), com histórico de volume útil, vazões, previsão de chuva/afluência e canal de alertas no Telegram.
+          Painel automatizado de acompanhamento hidrológico da Barragem da Pedra no Rio de Contas (BA), com histórico de volume útil, vazões, previsão de chuva/afluência e canal de alertas no Telegram.
         </p>
         <div class="pixel-card__tags">
-          <span class="tech-tag">#QuartoDashboard</span>
-          <span class="tech-tag">#Hidrologia</span>
-          <span class="tech-tag">#OpenMeteo</span>
-          <span class="tech-tag">#Telegram</span>
+          <span class="tech-tag">Hidrologia</span>
+          <span class="tech-tag">Previsão de Chuva</span>
+          <span class="tech-tag">Alertas Telegram</span>
         </div>
         <div class="pixel-card__actions">
-          <a href="res-pedra.html" class="pixel-btn pixel-btn--purple">README.md</a>
-          <a href="https://paulobarros.github.io/res_pedra/" target="_blank" rel="noopener" class="pixel-btn pixel-btn--gold">Acessar Painel ↗</a>
+          <a href="res-pedra.html" class="pixel-btn pixel-btn--purple">Saiba mais</a>
+          <a href="https://paulobarros.github.io/res_pedra/" target="_blank" rel="noopener" class="pixel-btn pixel-btn--gold">Abrir painel ↗</a>
         </div>
       </div>
     </article>
@@ -101,8 +99,8 @@ page-layout: custom
     <!-- 03: amphiBR -->
     <article class="pixel-card">
       <div class="pixel-card__bar">
-        <span>03 // github.com/paulobarros/amphiBR</span>
-        <span class="pixel-badge pixel-badge--green">R PACKAGE</span>
+        <span>03 · Pacote para linguagem R</span>
+        <span class="pixel-badge pixel-badge--green">PACOTE R</span>
       </div>
       <div class="pixel-card__body">
         <h2 class="pixel-card__title">
@@ -123,14 +121,13 @@ page-layout: custom
           Pacote R com a Lista Oficial de Anfíbios do Brasil da SBH (Segalla et al. 2021 e Drummond et al. 2026), integrando status MMA 300/2022, ocorrências por estado/bioma, endemismo e dados de girinos.
         </p>
         <div class="pixel-card__tags">
-          <span class="tech-tag">#RPackage</span>
-          <span class="tech-tag">#Herpetologia</span>
-          <span class="tech-tag">#SBH</span>
-          <span class="tech-tag">#GPLv3</span>
+          <span class="tech-tag">Pacote R</span>
+          <span class="tech-tag">Herpetologia</span>
+          <span class="tech-tag">Biodiversidade</span>
         </div>
         <div class="pixel-card__actions">
-          <a href="amphibr.html" class="pixel-btn pixel-btn--purple">README.md</a>
-          <a href="https://paulobarros.github.io/amphiBR/" target="_blank" rel="noopener" class="pixel-btn pixel-btn--green">Docs ↗</a>
+          <a href="amphibr.html" class="pixel-btn pixel-btn--purple">Saiba mais</a>
+          <a href="https://paulobarros.github.io/amphiBR/" target="_blank" rel="noopener" class="pixel-btn pixel-btn--green">Documentação ↗</a>
           <a href="https://github.com/paulobarros/amphiBR" target="_blank" rel="noopener" class="pixel-btn pixel-btn--ghost">GitHub ↗</a>
         </div>
       </div>
@@ -139,8 +136,8 @@ page-layout: custom
     <!-- 04: BRlist -->
     <article class="pixel-card">
       <div class="pixel-card__bar">
-        <span>04 // github.com/paulobarros/BRlist</span>
-        <span class="pixel-badge pixel-badge--gold">R PACKAGE</span>
+        <span>04 · Pacote para linguagem R</span>
+        <span class="pixel-badge pixel-badge--gold">PACOTE R</span>
       </div>
       <div class="pixel-card__body">
         <h2 class="pixel-card__title">
@@ -160,14 +157,13 @@ page-layout: custom
           Pacote R com os datasets da Lista Oficial de Espécies Brasileiras Ameaçadas de Extinção (Portaria MMA 300/2022), organizados em 7 grupos taxonômicos (plantas, invertebrados, anfíbios, répteis, aves, peixes e mamíferos).
         </p>
         <div class="pixel-card__tags">
-          <span class="tech-tag">#RPackage</span>
-          <span class="tech-tag">#RedList</span>
-          <span class="tech-tag">#MMA300</span>
-          <span class="tech-tag">#Conservação</span>
+          <span class="tech-tag">Pacote R</span>
+          <span class="tech-tag">Lista Vermelha</span>
+          <span class="tech-tag">Conservação</span>
         </div>
         <div class="pixel-card__actions">
-          <a href="brlist.html" class="pixel-btn pixel-btn--purple">README.md</a>
-          <a href="https://paulobarros.github.io/BRlist/" target="_blank" rel="noopener" class="pixel-btn pixel-btn--gold">Docs ↗</a>
+          <a href="brlist.html" class="pixel-btn pixel-btn--purple">Saiba mais</a>
+          <a href="https://paulobarros.github.io/BRlist/" target="_blank" rel="noopener" class="pixel-btn pixel-btn--gold">Documentação ↗</a>
           <a href="https://github.com/paulobarros/BRlist" target="_blank" rel="noopener" class="pixel-btn pixel-btn--ghost">GitHub ↗</a>
         </div>
       </div>

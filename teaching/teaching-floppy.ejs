@@ -2,7 +2,7 @@
 <div class="list floppy-grid">
 <% for (const item of items) {
      const cats = Array.isArray(item.categories) ? item.categories : (item.categories ? [item.categories] : []);
-     const mainCat = cats.length > 0 ? cats[0] : "COURSE";
+     const mainCat = cats.length > 0 ? cats[0] : "CURSO";
 %>
   <a href="<%- item.path %>" class="floppy-disk" <%= metadataAttrs(item) %>>
     <div class="floppy-shell">
@@ -22,7 +22,7 @@
       <!-- Adhesive course label with course seal/sticker -->
       <div class="floppy-label">
         <div class="floppy-label__band">
-          <span class="floppy-label__vol">DISK // 3.5"</span>
+          <span class="floppy-label__vol">DISQUETE 3.5"</span>
           <span class="floppy-label__cat listing-categories"><%= mainCat %></span>
         </div>
 
@@ -46,15 +46,15 @@
         </div>
 
         <div class="floppy-label__foot">
-          <span class="floppy-author listing-author">pb // <%= item.author || "Paulo Barros" %></span>
-          <span class="floppy-mount">&gt; MOUNT ↗</span>
+          <span class="floppy-author listing-author"><%= item.author || "Paulo Barros" %></span>
+          <span class="floppy-mount">ABRIR CURSO ↗</span>
         </div>
       </div>
 
       <!-- Classic bottom write-protect notches -->
       <div class="floppy-bottom-bar" aria-hidden="true">
         <span class="floppy-notch"></span>
-        <span class="floppy-brand-emboss">PB-FOSS MEDIA</span>
+        <span class="floppy-brand-emboss">MATERIAL ABERTO</span>
         <span class="floppy-notch"></span>
       </div>
 
