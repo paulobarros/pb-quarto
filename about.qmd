@@ -1,41 +1,115 @@
 ---
+pagetitle: "man paulo-barros(1) — ~/bio"
 toc: false
-page-layout: full
-about:
-  id: hero-heading
-  image: avatarNew.png
-  template: trestles
-  links:
-    - icon: github
-      text: Github
-      href: https://github.com/paulobarros
-    - icon: twitter
-      text: Twitter
-      href: https://twitter.com/pbarrosjr
-    
+page-layout: custom
 ---
 
+```{=html}
+<div class="pb-container">
 
-:::{#hero-heading}
-## Paulo Barros (ele/dele){.about}
+  <article class="term-window term-window--accent">
+    <div class="term-titlebar">
+      <div class="term-dots" aria-hidden="true">
+        <span class="dot-purple"></span>
+        <span class="dot-gold"></span>
+        <span class="dot-green"></span>
+      </div>
+      <div class="term-title">man paulo-barros(1) — Manual do Pesquisador</div>
+      <div class="term-meta">FOSS · UESB</div>
+    </div>
 
-### Formação
+    <div class="term-body">
+      <div class="man-header">
+        <span>PAULO-BARROS(1)</span>
+        <span>Manual de Bio &amp; Formação</span>
+        <span>PAULO-BARROS(1)</span>
+      </div>
 
-{{< fa graduation-cap >}} **Doutorando em Zootecnia (Melhoramento Genético Animal) ** {{< fa caret-right >}} Atualmente <br>&emsp;&emsp;Universidade Estadual do Sudoeste da Bahia (UESB)
+      <div class="fastfetch-grid" style="margin-bottom:2rem;">
+        <div class="fastfetch-avatar-col">
+          <div class="pixel-avatar-frame">
+            <img src="images/avatarNovoRoxo-web.jpg" alt="Paulo Barros">
+          </div>
+          <div class="avatar-status-strip">
+            <span class="status-led" aria-hidden="true"></span>
+            <span>ELE / DELE · JEQUIÉ-BA</span>
+          </div>
+        </div>
 
-{{< fa graduation-cap >}} **M.Sc. em Genética, Biodiversidade e Conservação ** {{< fa caret-right >}} 2024 <br>&emsp;&emsp;Universidade Estadual do Sudoeste da Bahia (UESB)
+        <div class="fastfetch-info">
+          <h1 class="ff-header">Paulo Barros</h1>
+          <div class="ff-divider" aria-hidden="true">──────────────────────────────────────────</div>
+          <p>
+            Sou biólogo, geneticista quantitativo e cientista de dados. Atualmente sou <strong>Doutorando em Zootecnia (Melhoramento Genético Animal)</strong> na Universidade Estadual do Sudoeste da Bahia (UESB). Trabalho na interseção entre estatística, genômica, ecologia, dados públicos abertos e software livre — usando principalmente <strong>R</strong>, <strong>Quarto</strong> e <strong>Linux</strong> para transformar dados complexos em conhecimento reprodutível e acessível.
+          </p>
+          <div class="ff-actions" style="margin-top:1rem;">
+            <a href="https://github.com/paulobarros" target="_blank" rel="noopener" class="pixel-btn pixel-btn--green">GitHub ↗</a>
+            <a href="https://www.instagram.com/pbarros.dados" target="_blank" rel="noopener" class="pixel-btn pixel-btn--purple">Instagram ↗</a>
+            <a href="https://www.youtube.com/@paulobarrosbio" target="_blank" rel="noopener" class="pixel-btn pixel-btn--gold">YouTube ↗</a>
+            <a href="mailto:pbarrosbio@gmail.com" class="pixel-btn pixel-btn--ghost">Email</a>
+          </div>
+        </div>
+      </div>
 
-{{< fa graduation-cap >}} **B.Sc. em Ciências Biológicas** {{< fa caret-right >}} 2020 <br>&emsp;&emsp;Universidade Estadual do Sudoeste da Bahia (UESB)
+      <h2 class="man-section-title">01 // FORMAÇÃO ACADÊMICA (EDUCATION)</h2>
+      <ul class="edu-timeline">
+        <li>
+          <span class="edu-year">ATUALMENTE</span>
+          <span class="edu-degree">Doutorando em Zootecnia — Melhoramento Genético Animal</span>
+          <span class="edu-inst">Universidade Estadual do Sudoeste da Bahia (UESB)</span>
+        </li>
+        <li>
+          <span class="edu-year">2024</span>
+          <span class="edu-degree">M.Sc. em Genética, Biodiversidade e Conservação</span>
+          <span class="edu-inst">Universidade Estadual do Sudoeste da Bahia (UESB)</span>
+        </li>
+        <li>
+          <span class="edu-year">2020</span>
+          <span class="edu-degree">B.Sc. em Ciências Biológicas</span>
+          <span class="edu-inst">Universidade Estadual do Sudoeste da Bahia (UESB)</span>
+        </li>
+      </ul>
 
-### Interesses
+      <h2 class="man-section-title">02 // SKILL TREE (8-BIT STATS)</h2>
+      <div class="skill-bars">
+        <div class="skill-item">
+          <div class="skill-item__head"><span>R · tidyverse · Quarto</span><span>98%</span></div>
+          <div class="skill-track"><div class="skill-fill" style="width:98%;"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-item__head"><span>Genética Quantitativa &amp; Estatística</span><span>92%</span></div>
+          <div class="skill-track"><div class="skill-fill" style="width:92%;"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-item__head"><span>Ciência de Dados &amp; Visualização</span><span>92%</span></div>
+          <div class="skill-track"><div class="skill-fill skill-fill--gold" style="width:92%;"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-item__head"><span>Linux · Bash · Git · FOSS</span><span>90%</span></div>
+          <div class="skill-track"><div class="skill-fill skill-fill--gold" style="width:90%;"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-item__head"><span>GIS &amp; Análises Ecológicas/Espaciais</span><span>85%</span></div>
+          <div class="skill-track"><div class="skill-fill skill-fill--purple" style="width:85%;"></div></div>
+        </div>
+        <div class="skill-item">
+          <div class="skill-item__head"><span>Genômica &amp; Bioinformática</span><span>82%</span></div>
+          <div class="skill-track"><div class="skill-fill skill-fill--purple" style="width:82%;"></div></div>
+        </div>
+      </div>
 
-Ciência de Dados, Genética Quantitativa, Genômica, Análises Ecológicas.
-:::
+      <h2 class="man-section-title">03 // INTERESSES (SEE ALSO)</h2>
+      <div class="pixel-card__tags" style="margin-bottom:0.5rem;">
+        <span class="tech-tag">#CiênciaDeDados</span>
+        <span class="tech-tag">#GenéticaQuantitativa</span>
+        <span class="tech-tag">#Genômica</span>
+        <span class="tech-tag">#AnálisesEcológicas</span>
+        <span class="tech-tag">#SoftwareLivre</span>
+        <span class="tech-tag">#Reprodutibilidade</span>
+        <span class="tech-tag">#DadosAbertos</span>
+      </div>
+    </div>
+  </article>
 
-
-
-
-
-
-
-
+</div>
+```

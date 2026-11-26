@@ -1,0 +1,91 @@
+---
+pagetitle: "amphiBR — ~/projects"
+toc: false
+page-layout: custom
+---
+
+```{=html}
+<div class="pb-container">
+
+  <div style="margin-bottom:1.25rem; font-family:var(--pb-font-mono); font-size:0.86rem;">
+    <a href="index.html">← cd ~/projects</a>
+  </div>
+
+  <article class="term-window term-window--accent">
+    <div class="term-titlebar">
+      <div class="term-dots" aria-hidden="true">
+        <span class="dot-purple"></span>
+        <span class="dot-gold"></span>
+        <span class="dot-green"></span>
+      </div>
+      <div class="term-title">cat ~/projects/amphiBR/README.md</div>
+      <div class="term-meta">R PACKAGE · GPL-3.0</div>
+    </div>
+
+    <div class="term-body">
+      <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem; margin-bottom:1.25rem;">
+        <div>
+          <span class="pixel-badge pixel-badge--green" style="margin-bottom:0.5rem;">PACOTE R · HERPETOLOGIA</span>
+          <h1 class="ff-header" style="margin:0.35rem 0 0;">amphiBR</h1>
+        </div>
+        <a href="https://paulobarros.github.io/amphiBR/" target="_blank" rel="noopener" class="pixel-btn pixel-btn--green">Documentação ↗</a>
+      </div>
+
+      <p>
+        O <strong>amphiBR</strong> é um pacote em linguagem R que disponibiliza o dataset oficial da <strong>Lista de Anfíbios do Brasil</strong> publicada pela Sociedade Brasileira de Herpetologia (SBH), facilitando a geração reprodutível de listas de espécies, inventários de fauna e análises biogeográficas.
+      </p>
+
+      <h2 class="man-section-title">01 // O QUE O PACOTE INCLUI</h2>
+      <div class="services-grid" style="margin-top:0.75rem;">
+        <div class="service-card">
+          <h3>Bases Taxonômicas Oficiais</h3>
+          <ul>
+            <li>Dataset oficial baseado em Segalla et al. (2021) — 1.188 espécies e 49 colunas</li>
+            <li>Edição atualizada de 2026 (Drummond et al., 2026) no dataset <code>drummond2026</code></li>
+            <li>Taxonomia completa: ordem, família, subfamília, gênero, epíteto e autoria</li>
+            <li>Nomes populares no Brasil e observações taxonômicas</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <h3>Conservação &amp; Distribuição</h3>
+          <ul>
+            <li>Status de ameaça segundo a Portaria MMA 300/2022 e endemismo no Brasil</li>
+            <li>Matriz de ocorrência por Estado (AC–TO) e por Bioma (AF, AMZ, CER, CAA, PAN, PAM)</li>
+            <li>Integração com o <em>Brazilian Tadpole Database</em> (Provete et al., 2012)</li>
+            <li>Licença livre GPLv3 pronta para uso acadêmico e ambiental</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2 class="man-section-title">02 // INSTALAÇÃO NO R</h2>
+      <pre class="code-install-box"><code><span class="code-comment"># Instalar diretamente do GitHub</span>
+devtools::install_github("paulobarros/amphiBR")
+library(amphiBR)</code></pre>
+
+      <div class="project-footer-row">
+        <div class="project-footer-left">
+          <h2 class="man-section-title" style="margin-top:0;">03 // STACK &amp; LINKS</h2>
+          <div class="pixel-card__tags" style="margin-bottom:1.15rem;">
+            <span class="tech-tag">#RPackage</span>
+            <span class="tech-tag">#Biodiversidade</span>
+            <span class="tech-tag">#Herpetologia</span>
+            <span class="tech-tag">#SBH</span>
+            <span class="tech-tag">#MMA300</span>
+            <span class="tech-tag">#GPLv3</span>
+          </div>
+          <div class="ff-actions">
+            <a href="https://paulobarros.github.io/amphiBR/" target="_blank" rel="noopener" class="pixel-btn pixel-btn--green">&gt; Site / Docs ↗</a>
+            <a href="https://github.com/paulobarros/amphiBR" target="_blank" rel="noopener" class="pixel-btn pixel-btn--gold">&gt; GitHub ↗</a>
+            <a href="brlist.html" class="pixel-btn pixel-btn--purple">Próximo: BRlist →</a>
+          </div>
+        </div>
+
+        <div class="project-corner-logo">
+          <img src="../images/projects/amphibr.png" alt="Logo oficial do pacote R amphiBR">
+        </div>
+      </div>
+    </div>
+  </article>
+
+</div>
+```

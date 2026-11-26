@@ -1,5 +1,19 @@
 [
   {
+    "objectID": "posts/pt.html",
+    "href": "posts/pt.html",
+    "title": "~/posts/pt-br",
+    "section": "",
+    "text": "pb@paulobarros:~/posts — tree -a --dirsfirst\n    1 pasta · 1 arquivo\n  \n\n  \n    \n      grep -i\n      \n    \n    \n      [+] expandir\n      [-] recolher\n    \n  \n\n  \n  \n    tags:\n    #all\n    \n      #ABNT\n    \n      #Rmarkdown\n    \n  \n  \n\n  \n    \n      \n        \n        \n        \n        \n        \n      \n      ~/posts/\n      # clique em uma pasta de ano para expandir ou recolher\n    \n\n    \n      \n      \n        \n          └──\n          \n\n          \n          \n            \n            \n            \n            \n          \n\n          \n          \n            \n            \n            \n            \n            \n          \n\n          2021/\n          1 arquivo\n        \n\n        \n          \n          \n            └──\n\n            \n            \n              \n              \n              \n              \n              \n              \n              \n              \n              \n              \n              \n            \n\n            \n              \n                \n                  [2021-07-15]\n                \n                Gerando manuscritos acadêmicos com referências utilizando Rmarkdown\n                .qmd\n              \n\n              \n              \n                \n                  Gerenciar referências não precisa ser uma dor de cabeça!\n\n                \n                \n                  ⏱ 16 min\n                \n                \n                  #Rmarkdown\n                \n                  #ABNT\n                \n              \n              \n            \n          \n          \n        \n      \n      \n    \n\n    \n      grep: nenhum post encontrado com esse filtro.\n    \n  \n\nNo matching items"
+  },
+  {
+    "objectID": "teaching/index.html",
+    "href": "teaching/index.html",
+    "title": "~/teaching",
+    "section": "",
+    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Subtitle\n      \n      \n        Author\n      \n      \n      \n      \n        Categories\n      \n    \n  \n    \n      \n      \n    \n\n\n\n  \n    \n\n      \n      \n        \n          ▲\n          HD 1.44M\n        \n        \n          \n        \n        \n      \n\n      \n      \n        \n          DISK // 3.5\"\n          Short Course\n        \n\n        \n          \n          \n            \n          \n          \n          \n            Introdução ao R com tidyverse\n            \n            Short Course: Introdução a Ciência de Dados com R e tidyverse\n            \n          \n        \n\n        \n          \n          \n        \n\n        \n          pb // Paulo Barros\n          &gt; MOUNT ↗\n        \n      \n\n      \n      \n        \n        PB-FOSS MEDIA\n        \n      \n\n    \n  \n\n\nNo matching items"
+  },
+  {
     "objectID": "teaching/intro-tidyverse/index.html",
     "href": "teaching/intro-tidyverse/index.html",
     "title": "Introdução ao R com tidyverse",
@@ -26,34 +40,6 @@
     "title": "Introdução ao R com tidyverse",
     "section": "",
     "text": "Curso rápido oferecido na disciplina Estatística Aplicada, no Programa de Pós-Graduação em Genética, Biodiversidade e Conservação (PPGGBC) da Universidade Estadual do Sudoeste da Bahia (UESB) no campus de Jequié.\n\n\n\nCurso rápido oferecido na disciplina Métodos Estatísticos Multivariados, no Programa de Pós-Graduação em Genética, Biodiversidade e Conservação (PPGGBC) da Universidade Estadual do Sudoeste da Bahia (UESB) no campus de Jequié."
-  },
-  {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "PAULO BARROS",
-    "section": "",
-    "text": "Github\n  \n  \n    \n     Twitter\n  \n\n  \n  \n\n\n\n\n Doutorando em Zootecnia (Melhoramento Genético Animal)   Atualmente   Universidade Estadual do Sudoeste da Bahia (UESB)\n M.Sc. em Genética, Biodiversidade e Conservação   2024   Universidade Estadual do Sudoeste da Bahia (UESB)\n B.Sc. em Ciências Biológicas  2020   Universidade Estadual do Sudoeste da Bahia (UESB)\n\n\n\nCiência de Dados, Genética Quantitativa, Genômica, Análises Ecológicas."
-  },
-  {
-    "objectID": "index.html#paulo-barros-eledele",
-    "href": "index.html#paulo-barros-eledele",
-    "title": "PAULO BARROS",
-    "section": "",
-    "text": "Doutorando em Zootecnia (Melhoramento Genético Animal)   Atualmente   Universidade Estadual do Sudoeste da Bahia (UESB)\n M.Sc. em Genética, Biodiversidade e Conservação   2024   Universidade Estadual do Sudoeste da Bahia (UESB)\n B.Sc. em Ciências Biológicas  2020   Universidade Estadual do Sudoeste da Bahia (UESB)\n\n\n\nCiência de Dados, Genética Quantitativa, Genômica, Análises Ecológicas."
-  },
-  {
-    "objectID": "about.html",
-    "href": "about.html",
-    "title": "PAULO BARROS",
-    "section": "",
-    "text": "Github\n  \n  \n    \n     Twitter\n  \n\n  \n  \n\n\n\n\n Doutorando em Zootecnia (Melhoramento Genético Animal)   Atualmente   Universidade Estadual do Sudoeste da Bahia (UESB)\n M.Sc. em Genética, Biodiversidade e Conservação   2024   Universidade Estadual do Sudoeste da Bahia (UESB)\n B.Sc. em Ciências Biológicas  2020   Universidade Estadual do Sudoeste da Bahia (UESB)\n\n\n\nCiência de Dados, Genética Quantitativa, Genômica, Análises Ecológicas."
-  },
-  {
-    "objectID": "about.html#paulo-barros-eledele",
-    "href": "about.html#paulo-barros-eledele",
-    "title": "PAULO BARROS",
-    "section": "",
-    "text": "Doutorando em Zootecnia (Melhoramento Genético Animal)   Atualmente   Universidade Estadual do Sudoeste da Bahia (UESB)\n M.Sc. em Genética, Biodiversidade e Conservação   2024   Universidade Estadual do Sudoeste da Bahia (UESB)\n B.Sc. em Ciências Biológicas  2020   Universidade Estadual do Sudoeste da Bahia (UESB)\n\n\n\nCiência de Dados, Genética Quantitativa, Genômica, Análises Ecológicas."
   },
   {
     "objectID": "posts/2021-07-15_manuscritos_cientificos_rmarkdown/pt/index.html",
@@ -105,31 +91,10 @@
     "text": "5. Considerações finais\nE então? Chega de sofrer com organização de bibliografia e copiar e colar tabelas de resultados e gráficos. Espero que o tutorial tenha sido útil, qualquer dúvida ou comentário vocês me encontram pelas redes sociais. E por favor se acharem este conteúdo útil compartilhem com os colegas, conhecimento se constrói em comunidade!"
   },
   {
-    "objectID": "posts/pt.html",
-    "href": "posts/pt.html",
-    "title": "Paulo Barros",
-    "section": "",
-    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nGerando manuscritos acadêmicos com referências utilizando Rmarkdown\n\n\n\nRmarkdown\n\nABNT\n\n\n\n\n\n\nJul 15, 2021\n\n\nPaulo Barros\n\n16 min\n\n\n\n\nNo matching items"
-  },
-  {
     "objectID": "posts/index.html",
     "href": "posts/index.html",
-    "title": "Posts",
+    "title": "~/posts",
     "section": "",
-    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Date - Oldest\n      \n      \n        Date - Newest\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nGerando manuscritos acadêmicos com referências utilizando Rmarkdown\n\n\nGerenciar referências não precisa ser uma dor de cabeça!\n\n\n\nJul 15, 2021\n\n\n\n\n\n\nNo matching items"
-  },
-  {
-    "objectID": "services.html",
-    "href": "services.html",
-    "title": "Serviços Acadêmicos",
-    "section": "",
-    "text": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas mollis dapibus ante, ac finibus odio lacinia id. Etiam faucibus, turpis in auctor malesuada, sapien sapien tristique erat, vitae dignissim risus lectus aliquam ipsum. Nam erat magna, eleifend vestibulum odio ac, faucibus suscipit ex. Nulla egestas dapibus fringilla. Nam lobortis orci in elit dapibus eleifend. Morbi congue ex nec lobortis egestas. Praesent odio turpis, condimentum quis vestibulum vitae, maximus eget libero. Nulla quis ipsum nec ex venenatis malesuada. Cras pulvinar enim quis dui feugiat suscipit quis nec neque. Etiam non ante sed odio pulvinar pulvinar. Suspendisse eu nisi mollis, tincidunt odio sagittis, gravida elit. Integer id est feugiat, luctus ipsum vel, commodo ipsum. Vestibulum nibh ligula, commodo vel leo id, condimentum ornare massa. Nunc eget malesuada libero. Cras pretium ullamcorper ipsum. Curabitur pellentesque velit ligula, vel facilisis lacus luctus tempus.\n\n\n\n\n Consultoria Estatística\n\n\n\n\n\n\n\n\n\n Redação Científica\n\n\n\n\n Análise de dados   Visualização de dados para publicações   Curadoria e Processamento de dados\n\n\n Revisão de relatórios e projetos   Tradução de Artigos   Consultoria em Projetos para processos seletivos\n\n\n\n\n Análises Espaciais (GIS)\n\n\n\n\n\n\n\n\n\n Educação\n\n\n\n\n Criação de Mapas Georeferenciados   Curadoria e Processamento de dados espaciais   Análise de dados Geoespaciais\n\n\n Cursos em Ciência de Dados e GIS   Ferramentas Digitais na produção acadêmica   Palestras de Divulgação Científica\n\n\n   Solicite um orçamento!"
-  },
-  {
-    "objectID": "teaching/index.html",
-    "href": "teaching/index.html",
-    "title": " Teaching",
-    "section": "",
-    "text": "Order By\n      Default\n      \n        Title\n      \n      \n        Author\n      \n    \n  \n    \n      \n      \n    \n\n\n\n\n\n\n\n\n\n\nIntrodução ao R com tidyverse\n\n\n\nPaulo Barros\n\n\n\n\n\n\nNo matching items"
+    "text": "pb@paulobarros:~/posts — tree -a --dirsfirst\n    1 pasta · 1 arquivo\n  \n\n  \n    \n      grep -i\n      \n    \n    \n      [+] expandir\n      [-] recolher\n    \n  \n\n  \n  \n    tags:\n    #all\n    \n      #ABNT\n    \n      #Rmarkdown\n    \n  \n  \n\n  \n    \n      \n        \n        \n        \n        \n        \n      \n      ~/posts/\n      # clique em uma pasta de ano para expandir ou recolher\n    \n\n    \n      \n      \n        \n          └──\n          \n\n          \n          \n            \n            \n            \n            \n          \n\n          \n          \n            \n            \n            \n            \n            \n          \n\n          2021/\n          1 arquivo\n        \n\n        \n          \n          \n            └──\n\n            \n            \n              \n              \n              \n              \n              \n              \n              \n              \n              \n              \n              \n            \n\n            \n              \n                \n                  [2021-07-15]\n                \n                Gerando manuscritos acadêmicos com referências utilizando Rmarkdown\n                .qmd\n              \n\n              \n              \n                \n                  Gerenciar referências não precisa ser uma dor de cabeça!\n\n                \n                \n                  ⏱ 16 min\n                \n                \n                  #Rmarkdown\n                \n                  #ABNT\n                \n              \n              \n            \n          \n          \n        \n      \n      \n    \n\n    \n      grep: nenhum post encontrado com esse filtro.\n    \n  \n\nNo matching items"
   }
 ]

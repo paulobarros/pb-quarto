@@ -1,0 +1,179 @@
+---
+pagetitle: "~/projects — Paulo Barros"
+toc: false
+page-layout: custom
+---
+
+```{=html}
+<div class="pb-container">
+
+  <section class="term-window term-window--accent">
+    <div class="term-titlebar">
+      <div class="term-dots" aria-hidden="true">
+        <span class="dot-purple"></span>
+        <span class="dot-gold"></span>
+        <span class="dot-green"></span>
+      </div>
+      <div class="term-title">pb@paulobarros:~/projects — ls -la</div>
+      <div class="term-meta">4 projetos · dados &amp; pacotes R</div>
+    </div>
+
+    <div class="term-body">
+      <h1 class="ff-header" style="margin-bottom:0.5rem;">~/projects</h1>
+      <p style="font-family:var(--pb-font-mono); color:var(--pb-muted); margin-bottom:0;">
+        Painéis interativos, ciência de dados cívicos/ambientais e pacotes abertos em R para biodiversidade e conservação.
+      </p>
+    </div>
+  </section>
+
+  <section class="projects-grid">
+
+    <!-- 01: dataJequié -->
+    <article class="pixel-card">
+      <div class="pixel-card__bar">
+        <span>01 // datajequie.com.br</span>
+        <span class="pixel-badge pixel-badge--green">WEB APP</span>
+      </div>
+      <div class="pixel-card__body">
+        <h2 class="pixel-card__title">
+          <svg class="px-icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+            <rect x="1" y="13" width="14" height="2" fill="#b07aff"/>
+            <rect x="2" y="9" width="3" height="4" fill="#99ff55"/>
+            <rect x="6" y="5" width="3" height="8" fill="#f3b336"/>
+            <rect x="10" y="2" width="4" height="11" fill="#99ff55"/>
+            <rect x="10" y="2" width="4" height="2" fill="#f3b336"/>
+          </svg>
+          dataJequié
+        </h2>
+        <p class="pixel-card__desc">
+          Observatório aberto de dados públicos do município de Jequié (BA), integrando finanças municipais, orçamento, saúde, educação, economia, meio ambiente e fiscalização da Câmara de Vereadores.
+        </p>
+        <div class="pixel-card__tags">
+          <span class="tech-tag">#R</span>
+          <span class="tech-tag">#Quarto</span>
+          <span class="tech-tag">#DadosPúblicos</span>
+          <span class="tech-tag">#CivicTech</span>
+        </div>
+        <div class="pixel-card__actions">
+          <a href="datajequie.html" class="pixel-btn pixel-btn--purple">README.md</a>
+          <a href="https://www.datajequie.com.br" target="_blank" rel="noopener" class="pixel-btn pixel-btn--green">Acessar Site ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- 02: Reservatório da Pedra -->
+    <article class="pixel-card">
+      <div class="pixel-card__bar">
+        <span>02 // paulobarros.github.io/res_pedra</span>
+        <span class="pixel-badge pixel-badge--gold">DASHBOARD</span>
+      </div>
+      <div class="pixel-card__body">
+        <h2 class="pixel-card__title">
+          <svg class="px-icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+            <rect x="7" y="1" width="2" height="2" fill="#99ff55"/>
+            <rect x="6" y="3" width="4" height="2" fill="#99ff55"/>
+            <rect x="5" y="5" width="6" height="3" fill="#b07aff"/>
+            <rect x="6" y="8" width="4" height="1" fill="#b07aff"/>
+            <rect x="1" y="11" width="3" height="2" fill="#f3b336"/>
+            <rect x="4" y="12" width="3" height="2" fill="#99ff55"/>
+            <rect x="7" y="11" width="3" height="2" fill="#f3b336"/>
+            <rect x="10" y="12" width="3" height="2" fill="#99ff55"/>
+            <rect x="13" y="11" width="2" height="2" fill="#f3b336"/>
+          </svg>
+          Reservatório da Pedra
+        </h2>
+        <p class="pixel-card__desc">
+          Dashboard automatizado de acompanhamento hidrológico da Barragem da Pedra no Rio de Contas (BA), com histórico de volume útil, vazões, previsão de chuva/afluência e canal de alertas no Telegram.
+        </p>
+        <div class="pixel-card__tags">
+          <span class="tech-tag">#QuartoDashboard</span>
+          <span class="tech-tag">#Hidrologia</span>
+          <span class="tech-tag">#OpenMeteo</span>
+          <span class="tech-tag">#Telegram</span>
+        </div>
+        <div class="pixel-card__actions">
+          <a href="res-pedra.html" class="pixel-btn pixel-btn--purple">README.md</a>
+          <a href="https://paulobarros.github.io/res_pedra/" target="_blank" rel="noopener" class="pixel-btn pixel-btn--gold">Acessar Painel ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- 03: amphiBR -->
+    <article class="pixel-card">
+      <div class="pixel-card__bar">
+        <span>03 // github.com/paulobarros/amphiBR</span>
+        <span class="pixel-badge pixel-badge--green">R PACKAGE</span>
+      </div>
+      <div class="pixel-card__body">
+        <h2 class="pixel-card__title">
+          <svg class="px-icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+            <rect x="3" y="2" width="3" height="3" fill="#99ff55"/>
+            <rect x="10" y="2" width="3" height="3" fill="#99ff55"/>
+            <rect x="4" y="3" width="1" height="1" fill="#0f1019"/>
+            <rect x="11" y="3" width="1" height="1" fill="#0f1019"/>
+            <rect x="2" y="5" width="12" height="6" fill="#99ff55"/>
+            <rect x="4" y="7" width="8" height="2" fill="#f3b336"/>
+            <rect x="1" y="11" width="4" height="3" fill="#b07aff"/>
+            <rect x="11" y="11" width="4" height="3" fill="#b07aff"/>
+            <rect x="5" y="11" width="6" height="2" fill="#49256c"/>
+          </svg>
+          amphiBR
+        </h2>
+        <p class="pixel-card__desc">
+          Pacote R com a Lista Oficial de Anfíbios do Brasil da SBH (Segalla et al. 2021 e Drummond et al. 2026), integrando status MMA 300/2022, ocorrências por estado/bioma, endemismo e dados de girinos.
+        </p>
+        <div class="pixel-card__tags">
+          <span class="tech-tag">#RPackage</span>
+          <span class="tech-tag">#Herpetologia</span>
+          <span class="tech-tag">#SBH</span>
+          <span class="tech-tag">#GPLv3</span>
+        </div>
+        <div class="pixel-card__actions">
+          <a href="amphibr.html" class="pixel-btn pixel-btn--purple">README.md</a>
+          <a href="https://paulobarros.github.io/amphiBR/" target="_blank" rel="noopener" class="pixel-btn pixel-btn--green">Docs ↗</a>
+          <a href="https://github.com/paulobarros/amphiBR" target="_blank" rel="noopener" class="pixel-btn pixel-btn--ghost">GitHub ↗</a>
+        </div>
+      </div>
+    </article>
+
+    <!-- 04: BRlist -->
+    <article class="pixel-card">
+      <div class="pixel-card__bar">
+        <span>04 // github.com/paulobarros/BRlist</span>
+        <span class="pixel-badge pixel-badge--gold">R PACKAGE</span>
+      </div>
+      <div class="pixel-card__body">
+        <h2 class="pixel-card__title">
+          <svg class="px-icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+            <rect x="3" y="1" width="10" height="14" fill="#49256c"/>
+            <rect x="4" y="2" width="8" height="12" fill="#181929"/>
+            <rect x="5" y="4" width="2" height="2" fill="#99ff55"/>
+            <rect x="8" y="4" width="3" height="2" fill="#f3b336"/>
+            <rect x="5" y="7" width="2" height="2" fill="#99ff55"/>
+            <rect x="8" y="7" width="3" height="2" fill="#eef0fa"/>
+            <rect x="5" y="10" width="2" height="2" fill="#ff5c7c"/>
+            <rect x="8" y="10" width="3" height="2" fill="#b07aff"/>
+          </svg>
+          BRlist
+        </h2>
+        <p class="pixel-card__desc">
+          Pacote R com os datasets da Lista Oficial de Espécies Brasileiras Ameaçadas de Extinção (Portaria MMA 300/2022), organizados em 7 grupos taxonômicos (plantas, invertebrados, anfíbios, répteis, aves, peixes e mamíferos).
+        </p>
+        <div class="pixel-card__tags">
+          <span class="tech-tag">#RPackage</span>
+          <span class="tech-tag">#RedList</span>
+          <span class="tech-tag">#MMA300</span>
+          <span class="tech-tag">#Conservação</span>
+        </div>
+        <div class="pixel-card__actions">
+          <a href="brlist.html" class="pixel-btn pixel-btn--purple">README.md</a>
+          <a href="https://paulobarros.github.io/BRlist/" target="_blank" rel="noopener" class="pixel-btn pixel-btn--gold">Docs ↗</a>
+          <a href="https://github.com/paulobarros/BRlist" target="_blank" rel="noopener" class="pixel-btn pixel-btn--ghost">GitHub ↗</a>
+        </div>
+      </div>
+    </article>
+
+  </section>
+
+</div>
+```
