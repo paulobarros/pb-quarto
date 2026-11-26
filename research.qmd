@@ -1,5 +1,5 @@
 ---
-pagetitle: "Publicações & Pesquisa — ~/research"
+pagetitle: "Publicações & Pesquisa — Paulo Barros"
 toc: false
 page-layout: custom
 ---
@@ -14,13 +14,13 @@ page-layout: custom
         <span class="dot-gold"></span>
         <span class="dot-green"></span>
       </div>
-      <div class="term-title">pb@paulobarros:~/research — git log --publications</div>
+      <div class="term-title">Pesquisa · Artigos Científicos Publicados</div>
       <div class="term-meta">8 artigos · 2020–2025</div>
     </div>
 
     <div class="term-body">
       <h1 class="ff-header" style="margin-bottom:0.5rem;">Publicações &amp; Pesquisa</h1>
-      <p style="font-family:var(--pb-font-mono); color:var(--pb-muted); margin-bottom:1.5rem;">
+      <p class="hero-lead" style="margin-bottom:1.5rem;">
         Artigos científicos publicados em genética quantitativa, melhoramento genético, ecologia, bioinformática e biodiversidade.
       </p>
 
@@ -32,7 +32,7 @@ page-layout: custom
             <span class="pub-title">Caracterização espacial da comunidade de rotíferos em um reservatório do Nordeste do Brasil</span>
             <span class="pub-authors">Delgado, T.A., Mendes, N.S., Silva, A.C.S., <strong>de Abreu Junior, P.B.</strong>, Mantovano, T., Lansac-Tôha, F.A., Sonoda, S.L.</span>
             <span class="pub-journal">Revista Brasileira de Meio Ambiente</span>
-            <a class="doi-link" href="https://doi.org/10.66205/rvbma.v13i3.1819" target="_blank" rel="noopener">DOI: 10.66205/rvbma.v13i3.1819 ↗</a>
+            <a class="doi-link" href="https://doi.org/10.66205/rvbma.v13i3.1819" target="_blank" rel="noopener">Acessar artigo (DOI) ↗</a>
           </div>
         </article>
 
@@ -42,7 +42,7 @@ page-layout: custom
             <span class="pub-title">Genotype-environment interaction for growth curve parameters in Nellore cattle using reaction norm models</span>
             <span class="pub-authors">Araujo, J.I.M., Carneiro, P.L.S., Glória, L.S., Martins Filho, R., Araujo, A.C., Rezende, M.P.G., Silva, T.L., Kenmogne, P.R.F., <strong>Abreu Junior, P.B.</strong>, Malhado, C.H.M.</span>
             <span class="pub-journal">Tropical Animal Health and Production</span>
-            <a class="doi-link" href="https://doi.org/10.1007/s11250-025-04586-2" target="_blank" rel="noopener">DOI: 10.1007/s11250-025-04586-2 ↗</a>
+            <a class="doi-link" href="https://doi.org/10.1007/s11250-025-04586-2" target="_blank" rel="noopener">Acessar artigo (DOI) ↗</a>
           </div>
         </article>
 
@@ -52,7 +52,7 @@ page-layout: custom
             <span class="pub-title">Complex courtship of <em>Bokermannohyla capra</em> (Anura: Hylidae), a treefrog that inhabits lotic environments</span>
             <span class="pub-authors">Almeida, A.P., Oliveira, G.R., Bastos, D.F.O., Faraulo, M.S., <strong>de Abreu Junior, P.B.</strong>, Zina, J.</span>
             <span class="pub-journal">Phyllomedusa</span>
-            <a class="doi-link" href="https://doi.org/10.11606/issn.2316-9079.v24i1p67-82" target="_blank" rel="noopener">DOI: 10.11606/issn.2316-9079.v24i1p67-82 ↗</a>
+            <a class="doi-link" href="https://doi.org/10.11606/issn.2316-9079.v24i1p67-82" target="_blank" rel="noopener">Acessar artigo (DOI) ↗</a>
           </div>
         </article>
 
@@ -62,7 +62,7 @@ page-layout: custom
             <span class="pub-title">Chemical profile of elements in the stingless bee <em>Melipona scutellaris</em> (Hymenoptera: Apidae: Meliponini) from sites with distinct anthropogenic activities</span>
             <span class="pub-authors">Santana, S.E.A., Serrão, J.E., Carvalho, C.A.L., <strong>de Abreu Júnior, P.B.</strong>, Waldschmidt, A.M.</span>
             <span class="pub-journal">Biological Trace Element Research</span>
-            <a class="doi-link" href="https://doi.org/10.1007/s12011-023-03586-3" target="_blank" rel="noopener">DOI: 10.1007/s12011-023-03586-3 ↗</a>
+            <a class="doi-link" href="https://doi.org/10.1007/s12011-023-03586-3" target="_blank" rel="noopener">Acessar artigo (DOI) ↗</a>
           </div>
         </article>
 
@@ -72,7 +72,7 @@ page-layout: custom
             <span class="pub-title">New records and geographic distribution map of <em>Proceratophrys sanctaritae</em> Cruz &amp; Napoli, 2010 (Anura, Odontophrynidae)</span>
             <span class="pub-authors">Almeida, A.P., Bastos, D.F.O., <strong>de Abreu Júnior, P.B.</strong>, Vila Nova, M.F., Dias, I.R., Zina, J.</span>
             <span class="pub-journal">Check List</span>
-            <a class="doi-link" href="https://doi.org/10.15560/18.6.1243" target="_blank" rel="noopener">DOI: 10.15560/18.6.1243 ↗</a>
+            <a class="doi-link" href="https://doi.org/10.15560/18.6.1243" target="_blank" rel="noopener">Acessar artigo (DOI) ↗</a>
           </div>
         </article>
 
@@ -82,7 +82,7 @@ page-layout: custom
             <span class="pub-title">Assimetria flutuante como indicador de estresse ambiental em galinhas caipiras brasileiras</span>
             <span class="pub-authors">Figueiredo, N.E.M., Carneiro, P.L.S., Nunes, L.A., Almeida, E.C.J., Farias Filho, R.V., Leite, P.A.G., <strong>Abreu Junior, P.B.</strong>, Araujo, A.C., Araujo, J.I.M., Wenceslau, A.A.</span>
             <span class="pub-journal">Archivos de Zootecnia</span>
-            <a class="doi-link" href="https://doi.org/10.21071/az.v71i275.5678" target="_blank" rel="noopener">DOI: 10.21071/az.v71i275.5678 ↗</a>
+            <a class="doi-link" href="https://doi.org/10.21071/az.v71i275.5678" target="_blank" rel="noopener">Acessar artigo (DOI) ↗</a>
           </div>
         </article>
 
@@ -92,7 +92,7 @@ page-layout: custom
             <span class="pub-title">PSV-14 Using Bayesian Hamiltonian Monte Carlo and a nonlinear model for the estimation of genetic parameters for lactation curves in goats</span>
             <span class="pub-authors">Araujo, A.C., Gloria, L., <strong>Abreu, P.</strong>, Silva, F., Rodrigues, M., Brito, L.F.</span>
             <span class="pub-journal">Journal of Animal Science</span>
-            <a class="doi-link" href="https://doi.org/10.1093/jas/skab235.562" target="_blank" rel="noopener">DOI: 10.1093/jas/skab235.562 ↗</a>
+            <a class="doi-link" href="https://doi.org/10.1093/jas/skab235.562" target="_blank" rel="noopener">Acessar artigo (DOI) ↗</a>
           </div>
         </article>
 
@@ -102,7 +102,7 @@ page-layout: custom
             <span class="pub-title">New records of threatened cotingas (Aves, Cotingidae) in fragments of Atlantic Forest in southeastern Bahia, Brazil</span>
             <span class="pub-authors">Bonfim, F.C.G., <strong>de Abreu Junior, P.B.</strong>, Carneiro, P.L.S., Silva, S.V., Luiz, E.R.</span>
             <span class="pub-journal">Check List</span>
-            <a class="doi-link" href="https://doi.org/10.15560/16.6.1657" target="_blank" rel="noopener">DOI: 10.15560/16.6.1657 ↗</a>
+            <a class="doi-link" href="https://doi.org/10.15560/16.6.1657" target="_blank" rel="noopener">Acessar artigo (DOI) ↗</a>
           </div>
         </article>
 

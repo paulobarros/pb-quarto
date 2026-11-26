@@ -1,11 +1,11 @@
 ---
-title: "~/posts"
-subtitle: "Árvore de arquivos de tutoriais, notas técnicas e fluxos reprodutíveis em R, Quarto e Linux."
+title: "Blog"
+subtitle: "Tutoriais, guias práticos e textos sobre R, ciência de dados e escrita científica."
 listing:
   - id: posts
     contents: "**/*/index.qmd"
     template: posts-tree.ejs
-    date-format: "YYYY-MM-DD"
+    date-format: "DD/MM/YYYY"
     fields: [date, title, subtitle, categories, reading-time]
     sort: "date desc"
     categories: false

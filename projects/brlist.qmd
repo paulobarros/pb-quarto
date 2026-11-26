@@ -1,5 +1,5 @@
 ---
-pagetitle: "BRlist — ~/projects"
+pagetitle: "BRlist — Projetos"
 toc: false
 page-layout: custom
 ---
@@ -8,7 +8,7 @@ page-layout: custom
 <div class="pb-container">
 
   <div style="margin-bottom:1.25rem; font-family:var(--pb-font-mono); font-size:0.86rem;">
-    <a href="index.html">← cd ~/projects</a>
+    <a href="index.html">← Voltar para Projetos</a>
   </div>
 
   <article class="term-window term-window--accent">
@@ -18,8 +18,8 @@ page-layout: custom
         <span class="dot-gold"></span>
         <span class="dot-green"></span>
       </div>
-      <div class="term-title">cat ~/projects/BRlist/README.md</div>
-      <div class="term-meta">R PACKAGE · MMA 300/2022</div>
+      <div class="term-title">Projetos · Pacote R BRlist</div>
+      <div class="term-meta">Pacote R · MMA 300/2022</div>
     </div>
 
     <div class="term-body">
@@ -64,18 +64,18 @@ library(BRlist)</code></pre>
 
       <div class="project-footer-row">
         <div class="project-footer-left">
-          <h2 class="man-section-title" style="margin-top:0;">03 // STACK &amp; LINKS</h2>
+          <h2 class="man-section-title" style="margin-top:0;">03 // TECNOLOGIAS &amp; ACESSO</h2>
           <div class="pixel-card__tags" style="margin-bottom:1.15rem;">
-            <span class="tech-tag">#RPackage</span>
-            <span class="tech-tag">#RedList</span>
-            <span class="tech-tag">#MMA300</span>
-            <span class="tech-tag">#Conservação</span>
-            <span class="tech-tag">#Biodiversidade</span>
-            <span class="tech-tag">#GPLv3</span>
+            <span class="tech-tag">Pacote R</span>
+            <span class="tech-tag">Lista Vermelha</span>
+            <span class="tech-tag">MMA 300/2022</span>
+            <span class="tech-tag">Conservação</span>
+            <span class="tech-tag">Biodiversidade</span>
+            <span class="tech-tag">Software Livre</span>
           </div>
           <div class="ff-actions">
-            <a href="https://paulobarros.github.io/BRlist/" target="_blank" rel="noopener" class="pixel-btn pixel-btn--gold">&gt; Site / Docs ↗</a>
-            <a href="https://github.com/paulobarros/BRlist" target="_blank" rel="noopener" class="pixel-btn pixel-btn--green">&gt; GitHub ↗</a>
+            <a href="https://paulobarros.github.io/BRlist/" target="_blank" rel="noopener" class="pixel-btn pixel-btn--gold">Site &amp; Documentação ↗</a>
+            <a href="https://github.com/paulobarros/BRlist" target="_blank" rel="noopener" class="pixel-btn pixel-btn--green">Código no GitHub ↗</a>
             <a href="amphibr.html" class="pixel-btn pixel-btn--purple">← Anterior: amphiBR</a>
           </div>
         </div>

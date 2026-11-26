@@ -1,11 +1,11 @@
 ---
-title: "~/posts/pt-br"
+title: "Blog (Português)"
 subtitle: "Biologia, Ciência de Dados e Software Livre"
 listing:
   - id: blog-ptbr
     contents: "*/pt/*.qmd"
     template: posts-tree.ejs
-    date-format: "YYYY-MM-DD"
+    date-format: "DD/MM/YYYY"
     sort: "date desc"
     categories: false
     sort-ui: false

@@ -31,27 +31,27 @@
       <span class="dot-gold"></span>
       <span class="dot-green"></span>
     </div>
-    <div class="term-title">pb@paulobarros:~/posts — tree -a --dirsfirst</div>
-    <div class="term-meta"><%= totalDirs %> <%= totalDirs === 1 ? "pasta" : "pastas" %> · <%= totalFiles %> <%= totalFiles === 1 ? "arquivo" : "arquivos" %></div>
+    <div class="term-title">Blog · Arquivo de textos organizados por ano</div>
+    <div class="term-meta"><%= totalDirs %> <%= totalDirs === 1 ? "pasta" : "pastas" %> · <%= totalFiles %> <%= totalFiles === 1 ? "texto" : "textos" %></div>
   </div>
 
   <div class="tree-toolbar">
     <div class="tree-grep-wrap">
-      <span class="tree-grep-prompt">grep -i</span>
-      <input type="search" class="tree-grep-input" data-tree-search placeholder="filtrar posts por título ou assunto..." aria-label="Filtrar posts">
+      <span class="tree-grep-prompt">Buscar:</span>
+      <input type="search" class="tree-grep-input" data-tree-search placeholder="digite um assunto ou título..." aria-label="Buscar textos no blog">
     </div>
     <div class="tree-actions">
-      <button type="button" class="cli-chip" data-tree-expand>[+] expandir</button>
-      <button type="button" class="cli-chip" data-tree-collapse>[-] recolher</button>
+      <button type="button" class="cli-chip" data-tree-expand>[+] expandir pastas</button>
+      <button type="button" class="cli-chip" data-tree-collapse>[-] recolher pastas</button>
     </div>
   </div>
 
   <% if (allCats.length > 0) { %>
-  <div class="tree-cat-bar" aria-label="Filtrar por categoria">
-    <span class="cli-quick-label">tags:</span>
-    <button type="button" class="tree-cat-pill is-active" data-tree-cat="all">#all</button>
+  <div class="tree-cat-bar" aria-label="Filtrar por assunto">
+    <span class="cli-quick-label">Assuntos:</span>
+    <button type="button" class="tree-cat-pill is-active" data-tree-cat="all">Todos</button>
     <% for (const cat of allCats) { %>
-      <button type="button" class="tree-cat-pill" data-tree-cat="<%- cat %>">#<%= cat %></button>
+      <button type="button" class="tree-cat-pill" data-tree-cat="<%- cat %>"><%= cat %></button>
     <% } %>
   </div>
   <% } %>
@@ -65,8 +65,8 @@
         <rect x="6" y="5" width="6" height="2" fill="#f3b336"/>
         <rect x="3" y="9" width="9" height="2" fill="#b07aff"/>
       </svg>
-      <span class="tree-root-path">~/posts/</span>
-      <span class="tree-hint"># clique em uma pasta de ano para expandir ou recolher</span>
+      <span class="tree-root-path">Arquivos do Blog</span>
+      <span class="tree-hint">Clique em uma pasta de ano para abrir ou fechar os textos</span>
     </div>
 
     <div class="tree-folders">
@@ -96,8 +96,8 @@
             <rect x="3" y="9" width="11" height="4" fill="#d4931d"/>
           </svg>
 
-          <span class="tree-folder__year"><%= year %>/</span>
-          <span class="tree-folder__count" data-folder-count><%= yearItems.length %> <%= yearItems.length === 1 ? "arquivo" : "arquivos" %></span>
+          <span class="tree-folder__year"><%= year %></span>
+          <span class="tree-folder__count" data-folder-count><%= yearItems.length %> <%= yearItems.length === 1 ? "texto" : "textos" %></span>
         </summary>
 
         <ul class="tree-file-list <%= isLastYear ? 'tree-file-list--last' : '' %>">
@@ -111,7 +111,7 @@
               data-cats="<%- cats.join('|').replace(/"/g, '&quot;') %>">
             <span class="tree-branch" aria-hidden="true"><%= isLastFile ? "└──" : "├──" %></span>
 
-            <!-- 8-bit text / markdown editor file icon -->
+            <!-- 8-bit text file icon -->
             <svg class="px-icon tree-file-icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
               <rect x="2" y="1" width="9" height="14" fill="#2b2d41"/>
               <rect x="11" y="4" width="3" height="11" fill="#2b2d41"/>
@@ -129,10 +129,9 @@
             <div class="tree-file-main">
               <div class="tree-file-topline">
                 <% if (item.date) { %>
-                  <span class="tree-file-date">[<%= item.date %>]</span>
+                  <span class="tree-file-date"><%= item.date %></span>
                 <% } %>
                 <a href="<%- item.path %>" class="tree-file-title"><%= item.title %></a>
-                <span class="tree-file-ext">.qmd</span>
               </div>
 
               <% if (item.subtitle || cats.length > 0 || item['reading-time']) { %>
@@ -144,7 +143,7 @@
                   <span class="tree-file-meta">⏱ <%= item['reading-time'] %></span>
                 <% } %>
                 <% for (const c of cats) { %>
-                  <span class="tree-inline-tag">#<%= c %></span>
+                  <span class="tree-inline-tag"><%= c %></span>
                 <% } %>
               </div>
               <% } %>
@@ -157,7 +156,7 @@
     </div>
 
     <div class="tree-empty" data-tree-empty hidden>
-      <span class="cli-err">grep: nenhum post encontrado com esse filtro.</span>
+      <span class="cli-err">Nenhum texto encontrado com esse filtro.</span>
     </div>
   </div>
 </section>

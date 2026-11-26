@@ -1,9 +1,15 @@
 project:
   type: website
+  render:
+    - "*.qmd"
+    - "projects/*.qmd"
+    - "teaching/**/*.qmd"
+    - "posts/**/*.qmd"
+    - "!feedback.md"
 
 website:
-  title: "pb@paulobarros:~"
-  description: "Paulo Barros — Genética Quantitativa, Ciência de Dados, R, Linux e Software Livre."
+  title: "Paulo Barros"
+  description: "Paulo Barros — Ciência de Dados, Consultoria Estatística, Genética Quantitativa, R e Software Livre."
   favicon: images/favicon-lakeshow.png
   site-url: "https://paulobarros.com.br"
   open-graph:
@@ -14,18 +20,18 @@ website:
     title: "pb@paulobarros:~"
     pinned: true
     right:
-      - text: "~/bio"
+      - text: "Sobre"
         file: about.qmd
-      - text: "~/projects"
-        file: projects/index.qmd
-      - text: "~/research"
-        file: research.qmd
-      - text: "~/teaching"
-        file: teaching/index.qmd
-      - text: "~/posts"
-        file: posts/index.qmd
-      - text: "~/services"
+      - text: "Serviços"
         file: services.qmd
+      - text: "Projetos"
+        file: projects/index.qmd
+      - text: "Pesquisa"
+        file: research.qmd
+      - text: "Ensino"
+        file: teaching/index.qmd
+      - text: "Blog"
+        file: posts/index.qmd
       - icon: github
         href: https://github.com/paulobarros
         aria-label: GitHub
@@ -37,9 +43,9 @@ website:
         aria-label: YouTube
   page-footer:
     left: |
-      <span class="tmux-mode">NORMAL</span> <span class="tmux-sep">│</span> Quarto + FOSS · <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>
+      <span class="tmux-mode">ONLINE</span> <span class="tmux-sep">│</span> Feito com Quarto &amp; Software Livre · <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>
     center: |
-      <button type="button" id="crt-toggle-btn" class="crt-toggle-btn" aria-pressed="false" title="Alternar efeito CRT scanlines">[CRT: OFF]</button>
+      <button type="button" id="crt-toggle-btn" class="crt-toggle-btn" aria-pressed="false" title="Alternar efeito visual de monitor retrô">[Tela Retrô: OFF]</button>
     right:
       - icon: github
         href: https://github.com/paulobarros
@@ -56,6 +62,7 @@ website:
 
 format:
   html:
+    lang: pt-BR
     theme:
       - darkly
       - pb-quarto.scss

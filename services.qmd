@@ -1,5 +1,5 @@
 ---
-pagetitle: "Serviços Acadêmicos & Consultoria — ~/services"
+pagetitle: "Serviços & Consultoria — Paulo Barros"
 toc: false
 page-layout: custom
 ---
@@ -14,48 +14,68 @@ page-layout: custom
         <span class="dot-gold"></span>
         <span class="dot-green"></span>
       </div>
-      <div class="term-title">pb@paulobarros:~/services — systemctl list-units</div>
-      <div class="term-meta">CONSULTORIA &amp; EDUCAÇÃO</div>
+      <div class="term-title">Serviços Acadêmicos &amp; Consultoria em Dados</div>
+      <div class="term-meta">Atendimento online · Brasil</div>
     </div>
 
     <div class="term-body">
-      <h1 class="ff-header" style="margin-bottom:0.5rem;">Serviços Acadêmicos &amp; Dados</h1>
-      <p>
-        Apoio técnico e científico para pesquisadores, estudantes de pós-graduação, grupos de pesquisa e projetos que precisam transformar dados em análises reprodutíveis, mapas, relatórios e publicações de qualidade.
+      <h1 class="ff-header" style="margin-bottom:0.55rem;">Serviços &amp; Consultoria</h1>
+      <p class="hero-lead" style="margin-bottom:1.25rem;">
+        Apoio técnico e científico para estudantes de pós-graduação, pesquisadores, grupos de pesquisa e projetos que precisam transformar dados em análises confiáveis, mapas, gráficos e relatórios claros. <strong>Você não precisa saber programar nem dominar estatística</strong>: eu cuido da parte técnica e explico cada resultado de forma direta.
       </p>
 
+      <h2 class="man-section-title" style="margin-top:0.5rem;">COMO FUNCIONA (EM 3 PASSOS)</h2>
+      <div class="how-it-works-grid">
+        <div class="step-card">
+          <span class="step-badge">PASSO 01</span>
+          <h3>Você conta o seu objetivo</h3>
+          <p>Envie uma mensagem pelo WhatsApp ou e-mail explicando brevemente sua pesquisa, seus dados ou o prazo desejado — sem termos complicados.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-badge">PASSO 02</span>
+          <h3>Alinhamos escopo e orçamento</h3>
+          <p>Avalio o material, combinamos exatamente o que será entregue (análises, gráficos, mapas ou revisão) e fechamos prazo e valor transparentes.</p>
+        </div>
+        <div class="step-card">
+          <span class="step-badge">PASSO 03</span>
+          <h3>Entrega clara e pronta para uso</h3>
+          <p>Você recebe os resultados organizados, gráficos em alta resolução, explicação acessível e os scripts reprodutíveis quando precisar.</p>
+        </div>
+      </div>
+
+      <h2 class="man-section-title">ÁREAS DE ATENDIMENTO</h2>
       <div class="services-grid">
         <div class="service-card">
           <h3>01 // Consultoria Estatística</h3>
           <ul>
             <li>Análise de dados com fluxos reprodutíveis em R</li>
-            <li>Visualização de dados para publicações científicas</li>
-            <li>Curadoria, limpeza e processamento de dados</li>
+            <li>Gráficos e tabelas prontos para artigos e dissertações</li>
+            <li>Organização, limpeza e processamento de planilhas</li>
           </ul>
         </div>
 
         <div class="service-card">
-          <h3>02 // Redação Científica</h3>
+          <h3>02 // Redação &amp; Revisão Científica</h3>
           <ul>
-            <li>Revisão de relatórios, dissertações e projetos</li>
-            <li>Tradução de artigos científicos</li>
-            <li>Consultoria em projetos para processos seletivos</li>
+            <li>Revisão de relatórios, projetos, dissertações e teses</li>
+            <li>Tradução técnica de artigos científicos</li>
+            <li>Consultoria em projetos para processos seletivos de pós-graduação</li>
           </ul>
         </div>
 
         <div class="service-card">
-          <h3>03 // Análises Espaciais (GIS)</h3>
+          <h3>03 // Mapas &amp; Análises Espaciais (GIS)</h3>
           <ul>
-            <li>Criação de mapas georreferenciados para artigos</li>
+            <li>Criação de mapas georreferenciados para publicações</li>
             <li>Curadoria e processamento de dados espaciais</li>
-            <li>Análise de dados geoespaciais</li>
+            <li>Análises geoespaciais aplicadas à ecologia e meio ambiente</li>
           </ul>
         </div>
 
         <div class="service-card">
-          <h3>04 // Educação &amp; Formação</h3>
+          <h3>04 // Educação &amp; Treinamentos</h3>
           <ul>
-            <li>Cursos e oficinas em Ciência de Dados, R e GIS</li>
+            <li>Cursos e oficinas práticas em Ciência de Dados, R e GIS</li>
             <li>Ferramentas digitais na produção acadêmica (Quarto/RMarkdown)</li>
             <li>Palestras de divulgação científica e software livre</li>
           </ul>
@@ -63,8 +83,8 @@ page-layout: custom
       </div>
 
       <div class="ff-actions">
-        <a href="https://wa.link/kk455x" target="_blank" rel="noopener" class="pixel-btn pixel-btn--green">&gt; Solicite um orçamento (WhatsApp) ↗</a>
-        <a href="mailto:pbarrosbio@gmail.com" class="pixel-btn pixel-btn--purple">&gt; Enviar Email</a>
+        <a href="https://wa.link/kk455x" target="_blank" rel="noopener" class="pixel-btn pixel-btn--green">Solicitar orçamento no WhatsApp ↗</a>
+        <a href="mailto:pbarrosbio@gmail.com" class="pixel-btn pixel-btn--purple">Enviar E-mail</a>
       </div>
     </div>
   </section>

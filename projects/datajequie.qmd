@@ -1,5 +1,5 @@
 ---
-pagetitle: "dataJequié — ~/projects"
+pagetitle: "dataJequié — Projetos"
 toc: false
 page-layout: custom
 ---
@@ -8,7 +8,7 @@ page-layout: custom
 <div class="pb-container">
 
   <div style="margin-bottom:1.25rem; font-family:var(--pb-font-mono); font-size:0.86rem;">
-    <a href="index.html">← cd ~/projects</a>
+    <a href="index.html">← Voltar para Projetos</a>
   </div>
 
   <article class="term-window term-window--accent">
@@ -18,8 +18,8 @@ page-layout: custom
         <span class="dot-gold"></span>
         <span class="dot-green"></span>
       </div>
-      <div class="term-title">cat ~/projects/datajequie/README.md</div>
-      <div class="term-meta">LIVE · datajequie.com.br</div>
+      <div class="term-title">Projetos · dataJequié</div>
+      <div class="term-meta">No ar · datajequie.com.br</div>
     </div>
 
     <div class="term-body">
@@ -59,18 +59,17 @@ page-layout: custom
 
       <div class="project-footer-row">
         <div class="project-footer-left">
-          <h2 class="man-section-title" style="margin-top:0;">02 // STACK &amp; PRINCÍPIOS</h2>
+          <h2 class="man-section-title" style="margin-top:0;">02 // TECNOLOGIAS &amp; ACESSO</h2>
           <div class="pixel-card__tags" style="margin-bottom:1.15rem;">
-            <span class="tech-tag">#R</span>
-            <span class="tech-tag">#Quarto</span>
-            <span class="tech-tag">#TesouroNacional</span>
-            <span class="tech-tag">#IBGE</span>
-            <span class="tech-tag">#INEP</span>
-            <span class="tech-tag">#SoftwareLivre</span>
+            <span class="tech-tag">Linguagem R</span>
+            <span class="tech-tag">Quarto</span>
+            <span class="tech-tag">Tesouro Nacional</span>
+            <span class="tech-tag">IBGE &amp; INEP</span>
+            <span class="tech-tag">Software Livre</span>
           </div>
 
           <div class="ff-actions">
-            <a href="https://www.datajequie.com.br" target="_blank" rel="noopener" class="pixel-btn pixel-btn--green">&gt; Acessar dataJequié ↗</a>
+            <a href="https://www.datajequie.com.br" target="_blank" rel="noopener" class="pixel-btn pixel-btn--green">Acessar dataJequié ↗</a>
             <a href="res-pedra.html" class="pixel-btn pixel-btn--purple">Próximo: Reservatório da Pedra →</a>
           </div>
         </div>
