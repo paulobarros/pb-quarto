@@ -44,7 +44,7 @@ page-layout: custom
 
           <ul class="ff-spec-list">
             <li><span class="ff-key">Atuação</span><span class="ff-val">Ciência de Dados · Consultoria Estatística · Genética Quantitativa</span></li>
-            <li><span class="ff-key">Formação</span><span class="ff-val">Doutorando em Zootecnia (UESB) · Mestre em Genética · Biólogo</span></li>
+            <li><span class="ff-key">Formação</span><span class="ff-val">Doutorando em Zootecnia (UESB) · Especialista em Ciência de Dados · Mestre em Genética · Biólogo</span></li>
             <li><span class="ff-key">Ferramentas</span><span class="ff-val">R, Mapas (GIS), Relatórios Reprodutíveis e Software Livre</span></li>
             <li><span class="ff-key">Canais</span><span class="ff-val"><a href="https://www.instagram.com/pbarros.dados" target="_blank" rel="noopener">Instagram (@pbarros.dados)</a> · <a href="https://www.youtube.com/@paulobarrosbio" target="_blank" rel="noopener">YouTube</a> · <a href="https://github.com/paulobarros" target="_blank" rel="noopener">GitHub</a></span></li>
           </ul>

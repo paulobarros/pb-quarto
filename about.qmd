@@ -59,6 +59,11 @@ page-layout: custom
           <span class="edu-inst">Universidade Estadual do Sudoeste da Bahia (UESB)</span>
         </li>
         <li>
+          <span class="edu-year">SETEMBRO / 2026</span>
+          <span class="edu-degree">Especialização (Pós-graduação Lato Sensu) em Ciência de Dados</span>
+          <span class="edu-inst">UniAmérica</span>
+        </li>
+        <li>
           <span class="edu-year">2024</span>
           <span class="edu-degree">M.Sc. em Genética, Biodiversidade e Conservação</span>
           <span class="edu-inst">Universidade Estadual do Sudoeste da Bahia (UESB)</span>
