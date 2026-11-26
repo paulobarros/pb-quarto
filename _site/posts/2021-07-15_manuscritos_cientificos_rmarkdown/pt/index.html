@@ -2,14 +2,17 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="pt-BR" xml:lang="pt-BR"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.29">
+<meta name="generator" content="quarto-1.9.36">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 <meta name="author" content="Paulo Barros">
 
-<title>Gerando manuscritos acadêmicos com referências utilizando Rmarkdown – PAULO BARROS</title>
+<title>Gerando manuscritos acadêmicos com referências utilizando Rmarkdown – pb@paulobarros:~</title>
 <style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
 div.columns{display: flex; gap: min(4vw, 1.5em);}
@@ -80,23 +83,22 @@ div.csl-indent {
 
 
 <script src="../../../site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="../../../site_libs/quarto-nav/headroom.min.js"></script>
 <script src="../../../site_libs/clipboard/clipboard.min.js"></script>
 <script src="../../../site_libs/quarto-search/autocomplete.umd.js"></script>
 <script src="../../../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../../../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../../../">
-<link href="../../../favicon-32x32.png" rel="icon" type="image/png">
+<link href="../../../images/favicon-lakeshow.png" rel="icon" type="image/png">
 <script src="../../../site_libs/quarto-html/quarto.js" type="module"></script>
 <script src="../../../site_libs/quarto-html/tabsets/tabsets.js" type="module"></script>
 <script src="../../../site_libs/quarto-html/popper.min.js"></script>
 <script src="../../../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../../../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../../../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-92db3e19313b947c65540ea92fddb1a2.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../../../site_libs/quarto-html/quarto-syntax-highlighting-dark-715f6ed8c1af8754024dcc2efb41e18f.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../../../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../../../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../../../site_libs/bootstrap/bootstrap-14e0392d8e59707b3b04ca92de5638da.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
+<link href="../../../site_libs/bootstrap/bootstrap-375bedb1df290ef2ed253d96a3b74029.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-0.1.0/all.css" rel="stylesheet">
 <link href="../../../site_libs/quarto-contrib/fontawesome6-0.1.0/latex-fontsize.css" rel="stylesheet">
 <script id="quarto-search-options" type="application/json">{
@@ -129,11 +131,10 @@ div.csl-indent {
 
 
 <link rel="stylesheet" href="../../../styles.css">
-<meta name="twitter:title" content="Gerando manuscritos acadêmicos com referências utilizando Rmarkdown – PAULO BARROS">
-<meta name="twitter:description" content="Gerenciar referências não precisa ser uma dor de cabeça!">
-<meta name="twitter:image" content="https://paulobarros.com.br/posts/2021-07-15_manuscritos_cientificos_rmarkdown/pt/img/postthumb.jpg">
-<meta name="twitter:creator" content="@pbarrosjr">
-<meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="Gerando manuscritos acadêmicos com referências utilizando Rmarkdown – pb@paulobarros:~">
+<meta property="og:description" content="Gerenciar referências não precisa ser uma dor de cabeça!">
+<meta property="og:image" content="https://paulobarros.com.br/posts/2021-07-15_manuscritos_cientificos_rmarkdown/pt/img/postthumb.jpg">
+<meta property="og:site_name" content="pb@paulobarros:~">
 </head>
 
 <body class="floating nav-fixed quarto-light">
@@ -144,10 +145,11 @@ div.csl-indent {
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="../../../index.html" class="navbar-brand navbar-brand-logo">
-    <img src="../../../LogoPB_wb.png" alt="" class="navbar-logo">
+    <img src="../../../images/LogoPBLakeshowPurple.png" alt="Logo Paulo Barros" class="navbar-logo light-content">
+    <img src="../../../images/LogoPBLakeshowPurple.png" alt="Logo Paulo Barros" class="navbar-logo dark-content">
     </a>
     <a class="navbar-brand" href="../../../index.html">
-    <span class="navbar-title">PAULO BARROS</span>
+    <span class="navbar-title">pb@paulobarros:~</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Procurar"></div>
@@ -158,30 +160,40 @@ div.csl-indent {
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link" href="../../../about.html"> 
-<span class="menu-text">BIO</span></a>
+<span class="menu-text">~/bio</span></a>
   </li>  
-  <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-posts" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">POSTS</span>
-    </a>
-    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-posts">    
-        <li>
-    <a class="dropdown-item" href="../../../posts/index.html">
- <span class="dropdown-text">Portuguese (BR)</span></a>
+  <li class="nav-item">
+    <a class="nav-link" href="../../../projects/index.html"> 
+<span class="menu-text">~/projects</span></a>
   </li>  
-    </ul>
-  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../../../research.html"> 
+<span class="menu-text">~/research</span></a>
+  </li>  
   <li class="nav-item">
     <a class="nav-link" href="../../../teaching/index.html"> 
-<span class="menu-text">TEACHING</span></a>
+<span class="menu-text">~/teaching</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../posts/index.html"> 
+<span class="menu-text">~/posts</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../../../services.html"> 
+<span class="menu-text">~/services</span></a>
   </li>  
   <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/"> <i class="bi bi-github" role="img">
+    <a class="nav-link" href="https://github.com/paulobarros"> <i class="bi bi-github" role="img" aria-label="GitHub">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
   <li class="nav-item compact">
-    <a class="nav-link" href="https://twitter.com"> <i class="bi bi-twitter" role="img">
+    <a class="nav-link" href="https://www.instagram.com/pbarros.dados"> <i class="bi bi-instagram" role="img" aria-label="Instagram">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.youtube.com/@paulobarrosbio"> <i class="bi bi-youtube" role="img" aria-label="YouTube">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
@@ -197,7 +209,7 @@ div.csl-indent {
   <div class="quarto-title-banner page-columns page-full">
     <div class="quarto-title column-body">
       <h1 class="title">Gerando manuscritos acadêmicos com referências utilizando Rmarkdown</h1>
-            <p class="subtitle lead"></p><p>Gerenciar referências não precisa ser uma dor de cabeça!</p><p></p>
+            <p class="subtitle lead">Gerenciar referências não precisa ser uma dor de cabeça!</p>
                                 <div class="quarto-categories">
                 <div class="quarto-category">Rmarkdown</div>
                 <div class="quarto-category">ABNT</div>
@@ -373,7 +385,7 @@ div.csl-indent {
 <p>Os dados foram coletados pela <a href="https://www.uaf.edu/cfos/people/faculty/detail/kristen-gorman.php"><i class="fa-solid fa-link fa-sm" aria-label="link"></i> Drª Kirsten Gorman</a> na Estação Palmer na Antartica. O projeto faz parte da Rede de Pesquisas Ecológicas de Longa Duração (LTER - <em>Long Term Research Network</em>). O data set apresenta informações de três espécies de pinguins do gênero <em>Pygoscelis</em> que ocorrem no arquipélago de Palmer, esses bonitinhos ai da ilustração, conhecidos comumente como Adélie (<em>Pygoscelis adeliae</em>), Gentoo (<em>Pygoscelis papua</em>) e Chinstrap (<em>Pygoscelis antarticus</em>). São basicamente medidas biométricas de bico e nadadeira, peso corporal, informação de sexo e o ano em que foram amostrados os animais.</p>
 <p>No exemplo vou utilizar outro pacote muito bacana para manipulação de dados, o <code>tidyverse</code>, se você ainda não tem recomendo instalar, novamente só rodar <code>install.packages("tidyverse")</code>. Este pacote é uma coleção de outros pacotes utilitários que facilitam demais a vida na hora de manipular os mais diversos tipos de conjuntos de dados, não é meu objetivo falar dele aqui, isso é tema de um outro tutorial, prometo. Vamos dar uma olhada nos dados?</p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb3"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1"></a><span class="fu">library</span>(tidyverse, <span class="at">quietly =</span> <span class="cn">TRUE</span>)</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb3"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb3-1"><a href="#cb3-1"></a><span class="fu">library</span>(tidyverse, <span class="at">quietly =</span> <span class="cn">TRUE</span>)</span>
 <span id="cb3-2"><a href="#cb3-2"></a><span class="fu">library</span>(palmerpenguins)</span>
 <span id="cb3-3"><a href="#cb3-3"></a><span class="fu">library</span>(gt, <span class="at">quietly =</span> <span class="cn">TRUE</span>)</span>
 <span id="cb3-4"><a href="#cb3-4"></a></span>
@@ -381,7 +393,7 @@ div.csl-indent {
 <span id="cb3-6"><a href="#cb3-6"></a><span class="fu">data</span>(<span class="at">package=</span><span class="st">'palmerpenguins'</span>)</span>
 <span id="cb3-7"><a href="#cb3-7"></a></span>
 <span id="cb3-8"><a href="#cb3-8"></a>penguins <span class="sc">%&gt;%</span> <span class="fu">head</span>() <span class="sc">%&gt;%</span></span>
-<span id="cb3-9"><a href="#cb3-9"></a>  <span class="fu">gt</span>()</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb3-9"><a href="#cb3-9"></a>  <span class="fu">gt</span>()</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output-display">
 <div id="stxitmypap" style="padding-left:0px;padding-right:0px;padding-top:10px;padding-bottom:10px;overflow-x:auto;overflow-y:auto;width:auto;height:auto;">
 <style>#stxitmypap table {
@@ -824,7 +836,7 @@ div.csl-indent {
 }
 </style>
 
-<table class="gt_table caption-top table table-sm table-striped small" data-quarto-postprocess="true" data-quarto-disable-processing="false" data-quarto-bootstrap="false">
+<table class="gt_table caption-top table table-sm table-striped small" data-quarto-bootstrap="false">
 <thead>
 <tr class="gt_col_headings header">
 <th id="species" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">species</th>
@@ -917,13 +929,13 @@ div.csl-indent {
 <ul>
 <li><strong>Um arquivo de referências</strong>: existem vários formatos deste arquivo, no caso vamos utilizar o formato BibTeX, já explico o porquê! Esse arquivo nada mais é que uma coleção das informações de cada referência utilizada organizada em um único arquivo.</li>
 </ul>
-<div class="sourceCode" id="cb4"><pre class="sourceCode numberSource default number-lines code-with-copy"><code class="sourceCode default"><span id="cb4-1"><a href="#cb4-1"></a>    @article{gorman2014structural,</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb4"><pre class="sourceCode numberSource default number-lines code-with-copy"><code class="sourceCode default"><span id="cb4-1"><a href="#cb4-1"></a>    @article{gorman2014structural,</span>
 <span id="cb4-2"><a href="#cb4-2"></a>      title={Structural size measurements and isotopic signatures of foraging among adult male and female gentoo penguins (Pygoscelis papua) nesting along the Palmer Archipelago near Palmer Station, 2007-2009},</span>
 <span id="cb4-3"><a href="#cb4-3"></a>      author={Gorman, Kristen and LTER, Palmer Station Antarctica},</span>
 <span id="cb4-4"><a href="#cb4-4"></a>      year={2014},</span>
 <span id="cb4-5"><a href="#cb4-5"></a>      publisher={Environmental Data Initiative}</span>
 <span id="cb4-6"><a href="#cb4-6"></a>    }</span>
-<span id="cb4-7"><a href="#cb4-7"></a></span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb4-7"><a href="#cb4-7"></a></span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 <p>Como vocês podem ver, nada demais. Apenas um arquivo de texto estruturado com todas as informações da obra citada. As informações podem variar um pouco a depender da fonte de dados, mas basicamente temos neste arquivo:</p>
 <ul>
 <li>Um identificador único: neste caso <code>gorman2014structural</code> é o identificador que usaremos no nosso markdown para referenciar esta obra.</li>
@@ -940,7 +952,7 @@ div.csl-indent {
 </div>
 </div>
 <p>A partir de então é só buscar o código BibTeX de todas as obras que serão citadas e ir inserindo eles um após o outro em um arquivo de texto <strong>e salvar este arquivo com a extensão <code>.bib</code></strong>. Não precisa se preocupar em ordenar as referências de forma alguma neste arquivo, basta que você tome o cuidado de copiar corretamente todo o código BibTeX, lembrando que o código pra uma entrada começa no <code>@</code> e termina na <code>}</code> para cada entrada. No nosso exemplo criarei um arquivo chamado <code>referencias.bib</code> com apenas três obras referenciadas para usarmos como exemplo.</p>
-<div class="sourceCode" id="cb5"><pre class="sourceCode numberSource default number-lines code-with-copy"><code class="sourceCode default"><span id="cb5-1"><a href="#cb5-1"></a>    @article{gorman2014structural,</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb5"><pre class="sourceCode numberSource default number-lines code-with-copy"><code class="sourceCode default"><span id="cb5-1"><a href="#cb5-1"></a>    @article{gorman2014structural,</span>
 <span id="cb5-2"><a href="#cb5-2"></a>      title={Structural size measurements and isotopic signatures of foraging among adult male and female gentoo penguins (Pygoscelis papua) nesting along the Palmer Archipelago near Palmer Station, 2007-2009},</span>
 <span id="cb5-3"><a href="#cb5-3"></a>      author={Gorman, Kristen and LTER, Palmer Station Antarctica},</span>
 <span id="cb5-4"><a href="#cb5-4"></a>      year={2014},</span>
@@ -963,17 +975,17 @@ div.csl-indent {
 <span id="cb5-21"><a href="#cb5-21"></a>      pages={e90081},</span>
 <span id="cb5-22"><a href="#cb5-22"></a>      year={2014},</span>
 <span id="cb5-23"><a href="#cb5-23"></a>      publisher={Public Library of Science San Francisco, USA}</span>
-<span id="cb5-24"><a href="#cb5-24"></a>    }</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb5-24"><a href="#cb5-24"></a>    }</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 <ul>
 <li><strong>Modelo de Referência (Norma técnica)</strong></li>
 </ul>
 <p>O segundo arquivo que precisamos, é um arquivo de modelo de referência. E aqui entra um ponto muito legal. Geralmente cada revista/periódico ou Universidade tem as suas normas de publicação, e lidar com isso é muitas vezes frustrante. No repositório <a href="https://www.zotero.org/styles"><i class="fa-solid fa-link fa-sm" aria-label="link"></i> Zotero</a> podemos encontrar uma infinidade de estilos de formatação de referência, no momento em que escrevo esse tutorial são mais de 10 mil modelos disponíveis. No nosso caso usarei o modelo da ABNT como referência. Pra isso basta entrar no site da Zotero e buscar por ABNT que irão aparecer diversos resultados, escolha o que melhor encaixa nas normas da sua publicação e faça o download do arquivo <code>.csl</code>. Feito isso, precisamos agora apenas atualizar o nosso YAML com as informações de referência. No meu caso baixei o template ABNT utilizado pelo IPEA. E PRONTO! Acabou a nossa dor de cabeça com as referências! Agora vamos montar o nosso esqueleto em markdown e ver como de fato referenciar as obras no texto e ver o resultado!</p>
-<div class="sourceCode" id="cb6"><pre class="sourceCode numberSource default number-lines code-with-copy"><code class="sourceCode default"><span id="cb6-1"><a href="#cb6-1"></a>---</span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode" id="cb6"><pre class="sourceCode numberSource default number-lines code-with-copy"><code class="sourceCode default"><span id="cb6-1"><a href="#cb6-1"></a>---</span>
 <span id="cb6-2"><a href="#cb6-2"></a>  title: "Untitled"</span>
 <span id="cb6-3"><a href="#cb6-3"></a>  output: html_document</span>
 <span id="cb6-4"><a href="#cb6-4"></a>  bibliography: referencias.bib</span>
 <span id="cb6-5"><a href="#cb6-5"></a>  csl: abnt_ipea.csl</span>
-<span id="cb6-6"><a href="#cb6-6"></a>---</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb6-6"><a href="#cb6-6"></a>---</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 </section>
 <section id="template-markdown" class="level2">
 <h2 class="anchored" data-anchor-id="template-markdown">4. Template Markdown</h2>
@@ -989,7 +1001,7 @@ div.csl-indent {
 <h3 class="anchored" data-anchor-id="resultados-e-discussão">3. Resultados e Discussão</h3>
 <p>Primeiro vamos lembrar nossas variáveis:</p>
 <div class="cell" data-inlcude="true">
-<div class="sourceCode cell-code" id="cb7"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1"></a>penguins <span class="sc">%&gt;%</span> <span class="fu">names</span>()</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb7"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb7-1"><a href="#cb7-1"></a>penguins <span class="sc">%&gt;%</span> <span class="fu">names</span>()</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stdout">
 <pre><code>[1] "species"           "island"            "bill_length_mm"   
 [4] "bill_depth_mm"     "flipper_length_mm" "body_mass_g"      
@@ -998,12 +1010,12 @@ div.csl-indent {
 </div>
 <p>Vamos agora montar uma tabela de dados descrivitos somente das informações do bico com as variáveis <code>bill_length</code>e <code>bill_depth</code> que são o comprimento e largura do bico, respectivamente.</p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb9"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1"></a>penguins <span class="sc">%&gt;%</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb9"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb9-1"><a href="#cb9-1"></a>penguins <span class="sc">%&gt;%</span></span>
 <span id="cb9-2"><a href="#cb9-2"></a>  <span class="fu">group_by</span>(species) <span class="sc">%&gt;%</span></span>
 <span id="cb9-3"><a href="#cb9-3"></a>  <span class="fu">select</span>(bill_length_mm,bill_depth_mm) <span class="sc">%&gt;%</span></span>
 <span id="cb9-4"><a href="#cb9-4"></a>  <span class="fu">summarise</span>(<span class="fu">across</span>(<span class="at">.cols =</span> <span class="fu">everything</span>(), <span class="at">.fns =</span> <span class="fu">list</span>(<span class="at">Media =</span> mean, <span class="at">Desvio =</span> sd),</span>
 <span id="cb9-5"><a href="#cb9-5"></a>                                   <span class="at">na.rm=</span><span class="cn">TRUE</span>,</span>
-<span id="cb9-6"><a href="#cb9-6"></a>                                   <span class="at">.names =</span> <span class="st">"{col}_{fn}"</span>)) <span class="sc">%&gt;%</span> <span class="fu">gt</span>()</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb9-6"><a href="#cb9-6"></a>                                   <span class="at">.names =</span> <span class="st">"{col}_{fn}"</span>)) <span class="sc">%&gt;%</span> <span class="fu">gt</span>()</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stderr">
 <pre><code>Adding missing grouping variables: `species`</code></pre>
 </div>
@@ -1463,7 +1475,7 @@ Supply arguments directly to `.fns` through an anonymous function instead.
 }
 </style>
 
-<table class="gt_table caption-top table table-sm table-striped small" data-quarto-postprocess="true" data-quarto-disable-processing="false" data-quarto-bootstrap="false">
+<table class="gt_table caption-top table table-sm table-striped small" data-quarto-bootstrap="false">
 <thead>
 <tr class="gt_col_headings header">
 <th id="species" class="gt_col_heading gt_columns_bottom_border gt_center" data-quarto-table-cell-role="th" scope="col">species</th>
@@ -1503,10 +1515,10 @@ Supply arguments directly to `.fns` through an anonymous function instead.
 </div>
 <p>E agora vamos montar um simples gráfico de dispersão entre as variáveis <code>bill_length</code>e <code>bill_depth</code>.</p>
 <div class="cell">
-<div class="sourceCode cell-code" id="cb12"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1"></a>penguins <span class="sc">%&gt;%</span></span>
+<div class="code-copy-outer-scaffold"><div class="sourceCode cell-code" id="cb12"><pre class="sourceCode numberSource r number-lines code-with-copy"><code class="sourceCode r"><span id="cb12-1"><a href="#cb12-1"></a>penguins <span class="sc">%&gt;%</span></span>
 <span id="cb12-2"><a href="#cb12-2"></a>  <span class="fu">ggplot</span>(<span class="fu">aes</span>(<span class="at">x=</span>bill_length_mm, <span class="at">y=</span>bill_depth_mm, <span class="at">color =</span> species)) <span class="sc">+</span></span>
 <span id="cb12-3"><a href="#cb12-3"></a>  <span class="fu">geom_point</span>(<span class="at">alpha=</span>.<span class="dv">5</span>, <span class="at">size =</span> <span class="fl">2.2</span>) <span class="sc">+</span></span>
-<span id="cb12-4"><a href="#cb12-4"></a>  <span class="fu">facet_wrap</span>(<span class="sc">~</span> island)</span></code><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></pre></div>
+<span id="cb12-4"><a href="#cb12-4"></a>  <span class="fu">facet_wrap</span>(<span class="sc">~</span> island)</span></code></pre></div><button title="Copiar para a área de transferência" class="code-copy-button"><i class="bi"></i></button></div>
 <div class="cell-output cell-output-stderr">
 <pre><code>Warning: Removed 2 rows containing missing values (`geom_point()`).</code></pre>
 </div>
@@ -1560,6 +1572,361 @@ GORMAN, K.; LTER, P. S. A. Structural size measurements and isotopic signatures 
 LTER, P. S. A.; GORMAN, K. Structural size measurements and isotopic signatures of foraging among adult male and female chinstrap penguins (Pygoscelis antarctica) nesting along the Palmer Archipelago near Palmer Station, 2007-2009. 2016.
 </div>
 </div></section></div></main> <!-- /main -->
+<div class="crt-overlay" aria-hidden="true"></div>
+<script>
+(function () {
+  function initSiteTerminal() {
+    // -------------------------------------------------------------------------
+    // 1. Global CRT scanline toggle (persisted in localStorage, synced with footer)
+    // -------------------------------------------------------------------------
+    const CRT_KEY = "pb_site_crt_mode";
+
+    function updateCrtButtons(enabled) {
+      document.querySelectorAll("#crt-toggle-btn, .crt-toggle-btn").forEach(function (btn) {
+        btn.setAttribute("aria-pressed", enabled ? "true" : "false");
+        btn.textContent = enabled ? "[CRT: ON]" : "[CRT: OFF]";
+      });
+    }
+
+    function setCrt(enabled) {
+      document.body.classList.toggle("crt-on", enabled);
+      try { localStorage.setItem(CRT_KEY, enabled ? "on" : "off"); } catch (_) {}
+      updateCrtButtons(enabled);
+    }
+
+    let savedCrt = false;
+    try { savedCrt = localStorage.getItem(CRT_KEY) === "on"; } catch (_) {}
+    setCrt(savedCrt);
+
+    document.querySelectorAll("#crt-toggle-btn, .crt-toggle-btn").forEach(function (btn) {
+      if (btn.dataset.crtBound === "1") return;
+      btn.dataset.crtBound = "1";
+      btn.addEventListener("click", function () {
+        setCrt(!document.body.classList.contains("crt-on"));
+      });
+    });
+
+    // -------------------------------------------------------------------------
+    // 2. Posts OS File Tree Controls (Expand/Collapse All + grep + Category Filter)
+    // -------------------------------------------------------------------------
+    document.querySelectorAll("[data-tree-root]").forEach(function (root) {
+      const folders = Array.from(root.querySelectorAll("details.tree-folder"));
+      const items   = Array.from(root.querySelectorAll(".tree-file-item"));
+      const search  = root.querySelector("[data-tree-search]");
+      const emptyEl = root.querySelector("[data-tree-empty]");
+      const catBtns = Array.from(root.querySelectorAll("[data-tree-cat]"));
+      let activeCat = "all";
+
+      function applyTreeFilter() {
+        const q = search ? search.value.trim().toLowerCase() : "";
+        let visibleTotal = 0;
+
+        folders.forEach(function (folder) {
+          const folderItems = Array.from(folder.querySelectorAll(".tree-file-item"));
+          let visibleInFolder = 0;
+          folderItems.forEach(function (item) {
+            const hay = (item.getAttribute("data-search") || "").toLowerCase();
+            const cats = (item.getAttribute("data-cats") || "").toLowerCase().split("|").filter(Boolean);
+            const matchText = !q || hay.includes(q);
+            const matchCat = activeCat === "all" || cats.includes(activeCat);
+            const show = matchText && matchCat;
+            item.hidden = !show;
+            if (show) {
+              visibleInFolder++;
+              visibleTotal++;
+            }
+          });
+          folder.hidden = visibleInFolder === 0;
+          if (visibleInFolder > 0 && (q || activeCat !== "all")) {
+            folder.open = true;
+          }
+          const countEl = folder.querySelector("[data-folder-count]");
+          if (countEl) {
+            countEl.textContent = visibleInFolder + (visibleInFolder === 1 ? " arquivo" : " arquivos");
+          }
+        });
+
+        if (emptyEl) emptyEl.hidden = visibleTotal > 0;
+      }
+
+      if (search) {
+        search.addEventListener("input", applyTreeFilter);
+      }
+
+      catBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          activeCat = (btn.getAttribute("data-tree-cat") || "all").toLowerCase();
+          catBtns.forEach(function (b) { b.classList.toggle("is-active", b === btn); });
+          applyTreeFilter();
+        });
+      });
+
+      const expandBtn = root.querySelector("[data-tree-expand]");
+      const collapseBtn = root.querySelector("[data-tree-collapse]");
+      if (expandBtn) {
+        expandBtn.addEventListener("click", function () {
+          folders.forEach(function (f) { if (!f.hidden) f.open = true; });
+        });
+      }
+      if (collapseBtn) {
+        collapseBtn.addEventListener("click", function () {
+          folders.forEach(function (f) { f.open = false; });
+        });
+      }
+    });
+
+    // -------------------------------------------------------------------------
+    // 3. Interactive Mini-Terminal on Home Page
+    // -------------------------------------------------------------------------
+    const outputEl = document.getElementById("pb-cli-output");
+    const inputEl  = document.getElementById("pb-cli-input");
+    const formEl   = document.getElementById("pb-cli-form");
+    if (!outputEl || !inputEl || !formEl) return;
+
+    const offsetMeta = document.querySelector('meta[name="quarto:offset"]');
+    const rootPrefix = offsetMeta ? offsetMeta.getAttribute("content") : "./";
+
+    const routes = {
+      home:       rootPrefix + "index.html",
+      "~":        rootPrefix + "index.html",
+      bio:        rootPrefix + "about.html",
+      about:      rootPrefix + "about.html",
+      projects:   rootPrefix + "projects/index.html",
+      projetos:   rootPrefix + "projects/index.html",
+      datajequie: rootPrefix + "projects/datajequie.html",
+      "res-pedra": rootPrefix + "projects/res-pedra.html",
+      res_pedra:  rootPrefix + "projects/res-pedra.html",
+      pedra:      rootPrefix + "projects/res-pedra.html",
+      amphibr:    rootPrefix + "projects/amphibr.html",
+      brlist:     rootPrefix + "projects/brlist.html",
+      research:   rootPrefix + "research.html",
+      artigos:    rootPrefix + "research.html",
+      teaching:   rootPrefix + "teaching/index.html",
+      ensino:     rootPrefix + "teaching/index.html",
+      posts:      rootPrefix + "posts/index.html",
+      blog:       rootPrefix + "posts/index.html",
+      services:   rootPrefix + "services.html",
+      servicos:   rootPrefix + "services.html"
+    };
+
+    const commandList = [
+      "help", "whoami", "ls", "cd", "projects", "skills", "pubs", "social", "crt", "clear"
+    ];
+
+    const history = [];
+    let historyIdx = -1;
+
+    function appendHtml(htmlStr, cls) {
+      const div = document.createElement("div");
+      div.className = "cli-line" + (cls ? " " + cls : "");
+      div.innerHTML = htmlStr;
+      outputEl.appendChild(div);
+      outputEl.scrollTop = outputEl.scrollHeight;
+    }
+
+    function escapeHtml(str) {
+      return str
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function runCommand(raw) {
+      const trimmed = raw.trim();
+      if (!trimmed) return;
+
+      history.push(trimmed);
+      historyIdx = history.length;
+
+      appendHtml(
+        '<span class="cli-green">pb@paulobarros</span>:<span class="cli-purple">~</span><span class="cli-gold">$</span> ' +
+        '<span class="cli-cmd-echo">' + escapeHtml(trimmed) + '</span>'
+      );
+
+      const parts = trimmed.split(/\s+/);
+      const cmd = parts[0].toLowerCase();
+      const arg = (parts[1] || "").toLowerCase().replace(/^~\//, "").replace(/\/$/, "");
+
+      switch (cmd) {
+        case "help":
+        case "?":
+          appendHtml(
+            '<span class="cli-gold">COMANDOS DISPONÍVEIS — NAVEGAÇÃO & SISTEMA:</span>\n' +
+            '  <span class="cli-green">ls</span>              Lista todas as seções do site\n' +
+            '  <span class="cli-green">cd &lt;seção&gt;</span>      Abre uma página (ex: <span class="cli-gold">cd projects</span>, <span class="cli-gold">cd research</span>, <span class="cli-gold">cd bio</span>, <span class="cli-gold">cd teaching</span>, <span class="cli-gold">cd posts</span>, <span class="cli-gold">cd services</span>)\n' +
+            '  <span class="cli-green">whoami</span>          Resumo rápido sobre Paulo Barros\n' +
+            '  <span class="cli-green">projects</span>        Destaca projetos recentes (dataJequié & Barragem da Pedra)\n' +
+            '  <span class="cli-green">pubs</span>            Últimas publicações científicas\n' +
+            '  <span class="cli-green">skills</span>          Barras 8-bit de ferramentas & stack\n' +
+            '  <span class="cli-green">social</span>          Links para GitHub, Instagram, YouTube e Email\n' +
+            '  <span class="cli-green">crt</span>             Liga/desliga o efeito retrô de monitor CRT\n' +
+            '  <span class="cli-green">clear</span>           Limpa o terminal\n' +
+            '<span class="cli-muted">Dica: use TAB para completar comandos e ↑/↓ para histórico.</span>'
+          );
+          break;
+
+        case "ls":
+        case "dir":
+          appendHtml(
+            '<span class="cli-muted">drwxr-xr-x  pb  foss  </span><a href="' + routes.bio + '">bio/</a>        <span class="cli-muted"># Formação, bio & skill tree</span>\n' +
+            '<span class="cli-muted">drwxr-xr-x  pb  foss  </span><a href="' + routes.projects + '">projects/</a>   <span class="cli-muted"># dataJequié & Reservatório da Pedra</span>\n' +
+            '<span class="cli-muted">drwxr-xr-x  pb  foss  </span><a href="' + routes.research + '">research/</a>   <span class="cli-muted"># Artigos científicos & DOIs (2020–2025)</span>\n' +
+            '<span class="cli-muted">drwxr-xr-x  pb  foss  </span><a href="' + routes.teaching + '">teaching/</a>   <span class="cli-muted"># Cursos em disquetes 8-bit</span>\n' +
+            '<span class="cli-muted">drwxr-xr-x  pb  foss  </span><a href="' + routes.posts + '">posts/</a>      <span class="cli-muted"># Árvore de arquivos do blog</span>\n' +
+            '<span class="cli-muted">drwxr-xr-x  pb  foss  </span><a href="' + routes.services + '">services/</a>   <span class="cli-muted"># Consultoria estatística, GIS e educação</span>'
+          );
+          break;
+
+        case "cd":
+        case "open":
+        case "goto":
+          if (!arg) {
+            appendHtml('<span class="cli-gold">Uso:</span> cd &lt;bio | projects | datajequie | res-pedra | research | teaching | posts | services&gt;');
+          } else if (routes[arg]) {
+            appendHtml('<span class="cli-green">→ Abrindo ~/' + escapeHtml(arg) + '...</span>');
+            setTimeout(function () { window.location.href = routes[arg]; }, 220);
+          } else {
+            appendHtml('<span class="cli-err">bash: cd: ' + escapeHtml(arg) + ': Diretório não encontrado. Digite "ls" para ver as seções.</span>');
+          }
+          break;
+
+        case "whoami":
+          appendHtml(
+            '<span class="cli-green">Paulo Barros</span> — Doutorando em Zootecnia (Melhoramento Genético Animal, UESB), ' +
+            'M.Sc. em Genética, Biodiversidade e Conservação e Biólogo.\n' +
+            'Trabalho com <span class="cli-gold">Genética Quantitativa</span>, <span class="cli-gold">Ciência de Dados</span>, ' +
+            '<span class="cli-gold">R</span>, <span class="cli-gold">Linux</span> e <span class="cli-gold">Software Livre</span>.\n' +
+            '→ Veja a ficha completa em <a href="' + routes.bio + '">~/bio</a>.'
+          );
+          break;
+
+        case "projects":
+        case "projetos":
+          appendHtml(
+            '<span class="cli-gold">[01] dataJequié</span> — Portal aberto de ciência de dados cívicos de Jequié-BA.\n' +
+            '     → <a href="' + routes.datajequie + '">README.md</a> | <a href="https://www.datajequie.com.br" target="_blank" rel="noopener">datajequie.com.br ↗</a>\n' +
+            '<span class="cli-gold">[02] Reservatório da Pedra</span> — Painel hidrológico, previsão e alertas no Telegram.\n' +
+            '     → <a href="' + routes["res-pedra"] + '">README.md</a> | <a href="https://paulobarros.github.io/res_pedra/" target="_blank" rel="noopener">res_pedra ↗</a>\n' +
+            '<span class="cli-gold">[03] amphiBR (Pacote R)</span> — Lista Oficial de Anfíbios do Brasil (SBH + MMA).\n' +
+            '     → <a href="' + routes.amphibr + '">README.md</a> | <a href="https://paulobarros.github.io/amphiBR/" target="_blank" rel="noopener">Docs ↗</a>\n' +
+            '<span class="cli-gold">[04] BRlist (Pacote R)</span> — Lista Brasileira de Espécies Ameaçadas (MMA 300/2022).\n' +
+            '     → <a href="' + routes.brlist + '">README.md</a> | <a href="https://paulobarros.github.io/BRlist/" target="_blank" rel="noopener">Docs ↗</a>'
+          );
+          break;
+
+        case "skills":
+        case "stack":
+          appendHtml(
+            '<span class="cli-gold">SKILL TREE — 8-BIT STATS:</span>\n' +
+            '  R / tidyverse / Quarto   <span class="cli-green">[██████████]</span> 98%\n' +
+            '  Genética Quantitativa    <span class="cli-green">[█████████░]</span> 92%\n' +
+            '  Linux / Bash / Git       <span class="cli-gold">[█████████░]</span> 90%\n' +
+            '  Ciência de Dados & Viz   <span class="cli-gold">[█████████░]</span> 92%\n' +
+            '  GIS & Análises Espaciais <span class="cli-purple">[████████░░]</span> 85%\n' +
+            '  Bioinformática & Python  <span class="cli-purple">[████████░░]</span> 80%'
+          );
+          break;
+
+        case "pubs":
+        case "research":
+          appendHtml(
+            '<span class="cli-gold">PUBLICAÇÕES RECENTES (2025):</span>\n' +
+            '  <span class="cli-green">•</span> Comunidade de rotíferos em reservatório do Nordeste (Rev. Bras. Meio Ambiente)\n' +
+            '  <span class="cli-green">•</span> Genotype-environment interaction in Nellore cattle (Trop. Anim. Health Prod.)\n' +
+            '  <span class="cli-green">•</span> Complex courtship of <em>Bokermannohyla capra</em> (Phyllomedusa)\n' +
+            '→ Lista completa com 8 artigos e DOIs em <a href="' + routes.research + '">~/research</a>.'
+          );
+          break;
+
+        case "social":
+        case "contact":
+          appendHtml(
+            '<span class="cli-gold">CANAIS & REDES:</span>\n' +
+            '  GitHub    → <a href="https://github.com/paulobarros" target="_blank" rel="noopener">github.com/paulobarros</a>\n' +
+            '  Instagram → <a href="https://www.instagram.com/pbarros.dados" target="_blank" rel="noopener">@pbarros.dados</a>\n' +
+            '  YouTube   → <a href="https://www.youtube.com/@paulobarrosbio" target="_blank" rel="noopener">@paulobarrosbio</a>\n' +
+            '  Email     → <a href="mailto:pbarrosbio@gmail.com">pbarrosbio@gmail.com</a>'
+          );
+          break;
+
+        case "crt":
+          const nextState = !document.body.classList.contains("crt-on");
+          setCrt(nextState);
+          appendHtml('<span class="cli-green">Monitor CRT scanlines: ' + (nextState ? "ATIVADO [CRT: ON]" : "DESATIVADO [CRT: OFF]") + '</span>');
+          break;
+
+        case "clear":
+        case "cls":
+          outputEl.innerHTML = "";
+          break;
+
+        default:
+          if (routes[cmd]) {
+            appendHtml('<span class="cli-green">→ Abrindo ~/' + escapeHtml(cmd) + '...</span>');
+            setTimeout(function () { window.location.href = routes[cmd]; }, 220);
+          } else {
+            appendHtml(
+              '<span class="cli-err">bash: ' + escapeHtml(cmd) + ': comando não encontrado.</span> ' +
+              'Digite <span class="cli-gold">help</span> para ver os comandos disponíveis.'
+            );
+          }
+      }
+    }
+
+    formEl.addEventListener("submit", function (e) {
+      e.preventDefault();
+      const val = inputEl.value;
+      inputEl.value = "";
+      runCommand(val);
+    });
+
+    inputEl.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowUp") {
+        if (history.length > 0 && historyIdx > 0) {
+          e.preventDefault();
+          historyIdx--;
+          inputEl.value = history[historyIdx];
+        }
+      } else if (e.key === "ArrowDown") {
+        if (historyIdx < history.length - 1) {
+          e.preventDefault();
+          historyIdx++;
+          inputEl.value = history[historyIdx];
+        } else {
+          historyIdx = history.length;
+          inputEl.value = "";
+        }
+      } else if (e.key === "Tab") {
+        e.preventDefault();
+        const val = inputEl.value.trim().toLowerCase();
+        if (!val) return;
+        if (val.startsWith("cd ")) {
+          const sub = val.slice(3);
+          const match = Object.keys(routes).find(function (k) { return k.startsWith(sub); });
+          if (match) inputEl.value = "cd " + match;
+        } else {
+          const match = commandList.find(function (c) { return c.startsWith(val); });
+          if (match) inputEl.value = match;
+        }
+      }
+    });
+
+    document.querySelectorAll("[data-cli-cmd]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        const cmd = btn.getAttribute("data-cli-cmd");
+        if (cmd) runCommand(cmd);
+      });
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initSiteTerminal);
+  } else {
+    initSiteTerminal();
+  }
+})();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -1611,13 +1978,14 @@ LTER, P. S. A.; GORMAN, K. Structural size measurements and isotopic signatures 
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy
@@ -1963,28 +2331,36 @@ LTER, P. S. A.; GORMAN, K. Structural size measurements and isotopic signatures 
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>Blog made with <a href="https://quarto.org/">Quarto</a>. License: <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>.</p>
+<p><span class="tmux-mode">NORMAL</span> <span class="tmux-sep">│</span> Quarto + FOSS · <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a></p>
 </div>   
     <div class="nav-footer-center">
-      &nbsp;
-    </div>
+<button type="button" id="crt-toggle-btn" class="crt-toggle-btn" aria-pressed="false" title="Alternar efeito CRT scanlines">
+[CRT: OFF]
+</button>
+</div>
     <div class="nav-footer-right">
       <ul class="footer-items list-unstyled">
     <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/">
-      <i class="bi bi-github" role="img">
+    <a class="nav-link" href="https://github.com/paulobarros">
+      <i class="bi bi-github" role="img" aria-label="GitHub">
 </i> 
     </a>
   </li>  
     <li class="nav-item compact">
-    <a class="nav-link" href="https://twitter.com">
-      <i class="bi bi-twitter" role="img">
+    <a class="nav-link" href="https://www.instagram.com/pbarros.dados">
+      <i class="bi bi-instagram" role="img" aria-label="Instagram">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://www.youtube.com/@paulobarrosbio">
+      <i class="bi bi-youtube" role="img" aria-label="YouTube">
 </i> 
     </a>
   </li>  
     <li class="nav-item compact">
     <a class="nav-link" href="mailto:pbarrosbio@gmail.com">
-      <i class="bi bi-envelope" role="img">
+      <i class="bi bi-envelope" role="img" aria-label="Email">
 </i> 
     </a>
   </li>  

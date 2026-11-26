@@ -2,46 +2,68 @@ project:
   type: website
 
 website:
-  title: "PAULO BARROS"
-  favicon: favicon-32x32.png
-  twitter-card:
-    creator: "@pbarrosjr"
-    image: "https://www.paulobarros.com.br/Avatar2023.png"
+  title: "pb@paulobarros:~"
+  description: "Paulo Barros — Genética Quantitativa, Ciência de Dados, R, Linux e Software Livre."
+  favicon: images/favicon-lakeshow.png
   site-url: "https://paulobarros.com.br"
+  open-graph:
+    image: "images/avatarNovoRoxo-web.jpg"
   navbar:
-      logo: LogoPB_wb.png
-      #title: true
-      right:
-      - text: BIO
+    logo: images/LogoPBLakeshowPurple.png
+    logo-alt: "Logo Paulo Barros"
+    title: "pb@paulobarros:~"
+    pinned: true
+    right:
+      - text: "~/bio"
         file: about.qmd
-      - text: POSTS
-        menu:
-          - text: Portuguese (BR)
-            file: posts/index.qmd
-      - text: TEACHING
+      - text: "~/projects"
+        file: projects/index.qmd
+      - text: "~/research"
+        file: research.qmd
+      - text: "~/teaching"
         file: teaching/index.qmd
+      - text: "~/posts"
+        file: posts/index.qmd
+      - text: "~/services"
+        file: services.qmd
       - icon: github
-        href: https://github.com/
-      - icon: twitter
-        href: https://twitter.com
+        href: https://github.com/paulobarros
+        aria-label: GitHub
+      - icon: instagram
+        href: https://www.instagram.com/pbarros.dados
+        aria-label: Instagram
+      - icon: youtube
+        href: https://www.youtube.com/@paulobarrosbio
+        aria-label: YouTube
   page-footer:
-    left: "Blog made with [Quarto](https://quarto.org/). License: [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/)."
+    left: |
+      <span class="tmux-mode">NORMAL</span> <span class="tmux-sep">│</span> Quarto + FOSS · <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a>
+    center: |
+      <button type="button" id="crt-toggle-btn" class="crt-toggle-btn" aria-pressed="false" title="Alternar efeito CRT scanlines">[CRT: OFF]</button>
     right:
       - icon: github
-        href: https://github.com/
-      - icon: twitter
-        href: https://twitter.com
+        href: https://github.com/paulobarros
+        aria-label: GitHub
+      - icon: instagram
+        href: https://www.instagram.com/pbarros.dados
+        aria-label: Instagram
+      - icon: youtube
+        href: https://www.youtube.com/@paulobarrosbio
+        aria-label: YouTube
       - icon: envelope
         href: mailto:pbarrosbio@gmail.com
+        aria-label: Email
+
 format:
   html:
-    theme: 
-      - litera
+    theme:
+      - darkly
       - pb-quarto.scss
     css: styles.css
     highlight-style: dracula
     code-line-numbers: true
+    code-copy: true
     toc: true
+    include-after-body: assets/terminal-embed.html
 
 editor: source
-

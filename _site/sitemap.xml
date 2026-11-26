@@ -1,35 +1,59 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
-    <loc>https://paulobarros.com.br/teaching/intro-tidyverse/index.html</loc>
-    <lastmod>2025-05-21T12:53:38.121Z</lastmod>
-  </url>
-  <url>
     <loc>https://paulobarros.com.br/index.html</loc>
-    <lastmod>2025-04-04T13:30:57.745Z</lastmod>
+    <lastmod>2026-11-26T14:21:16.715Z</lastmod>
   </url>
   <url>
-    <loc>https://paulobarros.com.br/about.html</loc>
-    <lastmod>2025-01-04T14:42:11.059Z</lastmod>
+    <loc>https://paulobarros.com.br/research.html</loc>
+    <lastmod>2026-11-26T12:51:04.577Z</lastmod>
+  </url>
+  <url>
+    <loc>https://paulobarros.com.br/projects/brlist.html</loc>
+    <lastmod>2026-11-26T14:21:11.045Z</lastmod>
+  </url>
+  <url>
+    <loc>https://paulobarros.com.br/projects/amphibr.html</loc>
+    <lastmod>2026-11-26T14:21:09.728Z</lastmod>
+  </url>
+  <url>
+    <loc>https://paulobarros.com.br/services.html</loc>
+    <lastmod>2026-11-26T12:51:05.902Z</lastmod>
+  </url>
+  <url>
+    <loc>https://paulobarros.com.br/posts/pt.html</loc>
+    <lastmod>2026-11-26T13:09:03.063Z</lastmod>
+  </url>
+  <url>
+    <loc>https://paulobarros.com.br/teaching/index.html</loc>
+    <lastmod>2026-11-26T13:08:59.176Z</lastmod>
+  </url>
+  <url>
+    <loc>https://paulobarros.com.br/teaching/intro-tidyverse/index.html</loc>
+    <lastmod>2026-11-26T13:08:57.988Z</lastmod>
   </url>
   <url>
     <loc>https://paulobarros.com.br/posts/2021-07-15_manuscritos_cientificos_rmarkdown/pt/index.html</loc>
     <lastmod>2024-08-13T22:21:30.413Z</lastmod>
   </url>
   <url>
-    <loc>https://paulobarros.com.br/posts/pt.html</loc>
-    <lastmod>2024-08-13T22:21:30.413Z</lastmod>
-  </url>
-  <url>
     <loc>https://paulobarros.com.br/posts/index.html</loc>
-    <lastmod>2025-01-04T13:54:53.373Z</lastmod>
+    <lastmod>2026-11-26T13:09:01.755Z</lastmod>
   </url>
   <url>
-    <loc>https://paulobarros.com.br/services.html</loc>
-    <lastmod>2024-08-13T22:21:30.413Z</lastmod>
+    <loc>https://paulobarros.com.br/projects/res-pedra.html</loc>
+    <lastmod>2026-11-26T14:21:13.648Z</lastmod>
   </url>
   <url>
-    <loc>https://paulobarros.com.br/teaching/index.html</loc>
-    <lastmod>2025-05-19T14:49:50.857Z</lastmod>
+    <loc>https://paulobarros.com.br/projects/datajequie.html</loc>
+    <lastmod>2026-11-26T14:21:12.327Z</lastmod>
+  </url>
+  <url>
+    <loc>https://paulobarros.com.br/projects/index.html</loc>
+    <lastmod>2026-11-26T14:21:15.230Z</lastmod>
+  </url>
+  <url>
+    <loc>https://paulobarros.com.br/about.html</loc>
+    <lastmod>2026-11-26T12:51:03.517Z</lastmod>
   </url>
 </urlset>

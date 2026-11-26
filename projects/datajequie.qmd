@@ -1,0 +1,86 @@
+---
+pagetitle: "dataJequié — ~/projects"
+toc: false
+page-layout: custom
+---
+
+```{=html}
+<div class="pb-container">
+
+  <div style="margin-bottom:1.25rem; font-family:var(--pb-font-mono); font-size:0.86rem;">
+    <a href="index.html">← cd ~/projects</a>
+  </div>
+
+  <article class="term-window term-window--accent">
+    <div class="term-titlebar">
+      <div class="term-dots" aria-hidden="true">
+        <span class="dot-purple"></span>
+        <span class="dot-gold"></span>
+        <span class="dot-green"></span>
+      </div>
+      <div class="term-title">cat ~/projects/datajequie/README.md</div>
+      <div class="term-meta">LIVE · datajequie.com.br</div>
+    </div>
+
+    <div class="term-body">
+      <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem; margin-bottom:1.25rem;">
+        <div>
+          <span class="pixel-badge pixel-badge--green" style="margin-bottom:0.5rem;">CIÊNCIA DE DADOS CÍVICOS</span>
+          <h1 class="ff-header" style="margin:0.35rem 0 0;">dataJequié: a cidade em dados</h1>
+        </div>
+        <a href="https://www.datajequie.com.br" target="_blank" rel="noopener" class="pixel-btn pixel-btn--green">Abrir datajequie.com.br ↗</a>
+      </div>
+
+      <p>
+        O <strong>dataJequié</strong> é uma plataforma independente de ciência de dados abertos dedicada a tornar os números públicos de Jequié (Bahia) acessíveis, auditáveis e compreensíveis para cidadãos, jornalistas e pesquisadores.
+      </p>
+
+      <h2 class="man-section-title">01 // O QUE O PROJETO MONITORA</h2>
+      <div class="services-grid" style="margin-top:0.75rem;">
+        <div class="service-card">
+          <h3>Indicadores do Município</h3>
+          <ul>
+            <li>Finanças públicas: receitas, dívida, orçamento e folha</li>
+            <li>Economia local, segurança, meio ambiente e cultura</li>
+            <li>Resultados em saúde, educação e assistência social</li>
+            <li>Comparação pela mediana com 15 cidades baianas (100k–400k hab.)</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <h3>Câmara Municipal</h3>
+          <ul>
+            <li>Acompanhamento de vereadores e atuação parlamentar</li>
+            <li>Pauta do dia, sessões, matérias e leis aprovadas</li>
+            <li>Transparência sobre custos do legislativo</li>
+            <li>Base de dados oficial: Tesouro Nacional, IBGE, INEP e MS</li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="project-footer-row">
+        <div class="project-footer-left">
+          <h2 class="man-section-title" style="margin-top:0;">02 // STACK &amp; PRINCÍPIOS</h2>
+          <div class="pixel-card__tags" style="margin-bottom:1.15rem;">
+            <span class="tech-tag">#R</span>
+            <span class="tech-tag">#Quarto</span>
+            <span class="tech-tag">#TesouroNacional</span>
+            <span class="tech-tag">#IBGE</span>
+            <span class="tech-tag">#INEP</span>
+            <span class="tech-tag">#SoftwareLivre</span>
+          </div>
+
+          <div class="ff-actions">
+            <a href="https://www.datajequie.com.br" target="_blank" rel="noopener" class="pixel-btn pixel-btn--green">&gt; Acessar dataJequié ↗</a>
+            <a href="res-pedra.html" class="pixel-btn pixel-btn--purple">Próximo: Reservatório da Pedra →</a>
+          </div>
+        </div>
+
+        <div class="project-corner-logo">
+          <img src="../images/projects/datajequie.png" alt="Logo oficial do projeto dataJequié">
+        </div>
+      </div>
+    </div>
+  </article>
+
+</div>
+```

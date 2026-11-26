@@ -1,0 +1,164 @@
+```{=html}
+<%
+  const groupsMap = new Map();
+  const allCatsSet = new Set();
+
+  for (const item of items) {
+    const rawDate = String(item.date || "");
+    const m = rawDate.match(/\b(19|20)\d{2}\b/);
+    const year = m ? m[0] : "Outros";
+    if (!groupsMap.has(year)) groupsMap.set(year, []);
+    groupsMap.get(year).push(item);
+
+    const cats = Array.isArray(item.categories) ? item.categories : (item.categories ? [item.categories] : []);
+    for (const c of cats) allCatsSet.add(String(c));
+  }
+
+  const years = Array.from(groupsMap.keys()).sort((a, b) => {
+    if (a === "Outros") return 1;
+    if (b === "Outros") return -1;
+    return Number(b) - Number(a);
+  });
+  const allCats = Array.from(allCatsSet).sort();
+  const totalFiles = items.length;
+  const totalDirs = years.length;
+%>
+
+<section class="term-window term-window--accent tree-explorer" data-tree-root>
+  <div class="term-titlebar">
+    <div class="term-dots" aria-hidden="true">
+      <span class="dot-purple"></span>
+      <span class="dot-gold"></span>
+      <span class="dot-green"></span>
+    </div>
+    <div class="term-title">pb@paulobarros:~/posts — tree -a --dirsfirst</div>
+    <div class="term-meta"><%= totalDirs %> <%= totalDirs === 1 ? "pasta" : "pastas" %> · <%= totalFiles %> <%= totalFiles === 1 ? "arquivo" : "arquivos" %></div>
+  </div>
+
+  <div class="tree-toolbar">
+    <div class="tree-grep-wrap">
+      <span class="tree-grep-prompt">grep -i</span>
+      <input type="search" class="tree-grep-input" data-tree-search placeholder="filtrar posts por título ou assunto..." aria-label="Filtrar posts">
+    </div>
+    <div class="tree-actions">
+      <button type="button" class="cli-chip" data-tree-expand>[+] expandir</button>
+      <button type="button" class="cli-chip" data-tree-collapse>[-] recolher</button>
+    </div>
+  </div>
+
+  <% if (allCats.length > 0) { %>
+  <div class="tree-cat-bar" aria-label="Filtrar por categoria">
+    <span class="cli-quick-label">tags:</span>
+    <button type="button" class="tree-cat-pill is-active" data-tree-cat="all">#all</button>
+    <% for (const cat of allCats) { %>
+      <button type="button" class="tree-cat-pill" data-tree-cat="<%- cat %>">#<%= cat %></button>
+    <% } %>
+  </div>
+  <% } %>
+
+  <div class="tree-viewport">
+    <div class="tree-root-node">
+      <svg class="px-icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+        <rect x="1" y="2" width="14" height="12" fill="#49256c"/>
+        <rect x="2" y="3" width="12" height="10" fill="#11121f"/>
+        <rect x="3" y="5" width="2" height="2" fill="#99ff55"/>
+        <rect x="6" y="5" width="6" height="2" fill="#f3b336"/>
+        <rect x="3" y="9" width="9" height="2" fill="#b07aff"/>
+      </svg>
+      <span class="tree-root-path">~/posts/</span>
+      <span class="tree-hint"># clique em uma pasta de ano para expandir ou recolher</span>
+    </div>
+
+    <div class="tree-folders">
+      <% years.forEach((year, yIdx) => {
+           const yearItems = groupsMap.get(year);
+           const isLastYear = yIdx === years.length - 1;
+      %>
+      <details class="tree-folder" open>
+        <summary class="tree-folder__summary">
+          <span class="tree-branch" aria-hidden="true"><%= isLastYear ? "└──" : "├──" %></span>
+          <span class="tree-toggle-glyph" aria-hidden="true"></span>
+
+          <!-- Closed 8-bit folder icon -->
+          <svg class="px-icon tree-icon-closed" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+            <rect x="1" y="3" width="6" height="2" fill="#f3b336"/>
+            <rect x="1" y="5" width="14" height="9" fill="#f3b336"/>
+            <rect x="2" y="6" width="12" height="7" fill="#d4931d"/>
+            <rect x="2" y="6" width="12" height="1" fill="#ffda75"/>
+          </svg>
+
+          <!-- Open 8-bit folder icon -->
+          <svg class="px-icon tree-icon-open" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+            <rect x="1" y="2" width="6" height="2" fill="#f3b336"/>
+            <rect x="1" y="4" width="13" height="3" fill="#b07aff"/>
+            <rect x="2" y="7" width="13" height="7" fill="#f3b336"/>
+            <rect x="3" y="8" width="11" height="5" fill="#99ff55"/>
+            <rect x="3" y="9" width="11" height="4" fill="#d4931d"/>
+          </svg>
+
+          <span class="tree-folder__year"><%= year %>/</span>
+          <span class="tree-folder__count" data-folder-count><%= yearItems.length %> <%= yearItems.length === 1 ? "arquivo" : "arquivos" %></span>
+        </summary>
+
+        <ul class="tree-file-list <%= isLastYear ? 'tree-file-list--last' : '' %>">
+          <% yearItems.forEach((item, iIdx) => {
+               const isLastFile = iIdx === yearItems.length - 1;
+               const cats = Array.isArray(item.categories) ? item.categories : (item.categories ? [item.categories] : []);
+               const searchBlob = [item.title || "", item.subtitle || "", item.date || "", cats.join(" ")].join(" ");
+          %>
+          <li class="tree-file-item"
+              data-search="<%- searchBlob.replace(/"/g, '&quot;') %>"
+              data-cats="<%- cats.join('|').replace(/"/g, '&quot;') %>">
+            <span class="tree-branch" aria-hidden="true"><%= isLastFile ? "└──" : "├──" %></span>
+
+            <!-- 8-bit text / markdown editor file icon -->
+            <svg class="px-icon tree-file-icon" viewBox="0 0 16 16" shape-rendering="crispEdges" aria-hidden="true">
+              <rect x="2" y="1" width="9" height="14" fill="#2b2d41"/>
+              <rect x="11" y="4" width="3" height="11" fill="#2b2d41"/>
+              <rect x="11" y="1" width="1" height="3" fill="#b07aff"/>
+              <rect x="12" y="2" width="1" height="2" fill="#b07aff"/>
+              <rect x="13" y="3" width="1" height="1" fill="#b07aff"/>
+              <rect x="3" y="2" width="7" height="12" fill="#141522"/>
+              <rect x="10" y="5" width="3" height="9" fill="#141522"/>
+              <rect x="4" y="4" width="5" height="1" fill="#99ff55"/>
+              <rect x="4" y="7" width="7" height="1" fill="#eef0fa"/>
+              <rect x="4" y="9" width="6" height="1" fill="#9499b7"/>
+              <rect x="4" y="11" width="7" height="1" fill="#f3b336"/>
+            </svg>
+
+            <div class="tree-file-main">
+              <div class="tree-file-topline">
+                <% if (item.date) { %>
+                  <span class="tree-file-date">[<%= item.date %>]</span>
+                <% } %>
+                <a href="<%- item.path %>" class="tree-file-title"><%= item.title %></a>
+                <span class="tree-file-ext">.qmd</span>
+              </div>
+
+              <% if (item.subtitle || cats.length > 0 || item['reading-time']) { %>
+              <div class="tree-file-subline">
+                <% if (item.subtitle) { %>
+                  <span class="tree-file-sub"><%= item.subtitle %></span>
+                <% } %>
+                <% if (item['reading-time']) { %>
+                  <span class="tree-file-meta">⏱ <%= item['reading-time'] %></span>
+                <% } %>
+                <% for (const c of cats) { %>
+                  <span class="tree-inline-tag">#<%= c %></span>
+                <% } %>
+              </div>
+              <% } %>
+            </div>
+          </li>
+          <% }); %>
+        </ul>
+      </details>
+      <% }); %>
+    </div>
+
+    <div class="tree-empty" data-tree-empty hidden>
+      <span class="cli-err">grep: nenhum post encontrado com esse filtro.</span>
+    </div>
+  </div>
+</section>
+```

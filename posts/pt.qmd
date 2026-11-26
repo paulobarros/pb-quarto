@@ -1,20 +1,21 @@
 ---
-title: "Paulo Barros"
-subtitle: "Biologia & Ciência de Dados"
+title: "~/posts/pt-br"
+subtitle: "Biologia, Ciência de Dados e Software Livre"
 listing:
   - id: blog-ptbr
     contents: "*/pt/*.qmd"
+    template: posts-tree.ejs
+    date-format: "YYYY-MM-DD"
     sort: "date desc"
-    type: default
-    categories: true
-    sort-ui: true
-    filter-ui: true
-    fields: [image, date, title, author, reading-time, categories]
+    categories: false
+    sort-ui: false
+    filter-ui: false
+    fields: [date, title, subtitle, author, reading-time, categories]
+    page-size: 100
 page-layout: full
 title-block-banner: true
+toc: false
 ---
 
 ::: {#blog-ptbr}
-
 :::
-

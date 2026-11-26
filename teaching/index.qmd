@@ -1,23 +1,20 @@
 ---
-title: "{{< fa person-chalkboard >}} Teaching"
-subtitle: "Class materials, presentations and workshops."
+title: "~/teaching"
+subtitle: "Disquetes de minicursos, apresentações e workshops abertos em R e Ciência de Dados."
 listing:
   - id: teaching
     contents: "**/*/index.qmd"
-    type: grid
-    fields: [image, author, title]
+    template: teaching-floppy.ejs
+    fields: [image, author, title, subtitle, categories]
     categories: unnumbered
     sort-ui: true
     filter-ui: true
-    page-size: 10
+    page-size: 12
 page-layout: full
-title-block-banner: false
-toc: true
+title-block-banner: true
+toc: false
 editor: source
 ---
-
-
-
 
 ::: {#teaching}
 :::

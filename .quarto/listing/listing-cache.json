@@ -1,12 +1,12 @@
 {
   "listingMap": {
+    "teaching/index.qmd": [
+      "**/*/index.qmd"
+    ],
     "posts/pt.qmd": [
       "*/pt/*.qmd"
     ],
     "posts/index.qmd": [
-      "**/*/index.qmd"
-    ],
-    "teaching/index.qmd": [
       "**/*/index.qmd"
     ]
   }

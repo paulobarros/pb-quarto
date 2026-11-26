@@ -1,0 +1,91 @@
+---
+pagetitle: "BRlist — ~/projects"
+toc: false
+page-layout: custom
+---
+
+```{=html}
+<div class="pb-container">
+
+  <div style="margin-bottom:1.25rem; font-family:var(--pb-font-mono); font-size:0.86rem;">
+    <a href="index.html">← cd ~/projects</a>
+  </div>
+
+  <article class="term-window term-window--accent">
+    <div class="term-titlebar">
+      <div class="term-dots" aria-hidden="true">
+        <span class="dot-purple"></span>
+        <span class="dot-gold"></span>
+        <span class="dot-green"></span>
+      </div>
+      <div class="term-title">cat ~/projects/BRlist/README.md</div>
+      <div class="term-meta">R PACKAGE · MMA 300/2022</div>
+    </div>
+
+    <div class="term-body">
+      <div style="display:flex; flex-wrap:wrap; align-items:center; justify-content:space-between; gap:1rem; margin-bottom:1.25rem;">
+        <div>
+          <span class="pixel-badge pixel-badge--gold" style="margin-bottom:0.5rem;">PACOTE R · CONSERVAÇÃO</span>
+          <h1 class="ff-header" style="margin:0.35rem 0 0;">BRlist — Brazilian Red List</h1>
+        </div>
+        <a href="https://paulobarros.github.io/BRlist/" target="_blank" rel="noopener" class="pixel-btn pixel-btn--gold">Documentação ↗</a>
+      </div>
+
+      <p>
+        O <strong>BRlist</strong> reúne em formato pronto para análise no R os datasets da <strong>Lista Oficial de Espécies Brasileiras Ameaçadas de Extinção</strong> publicada pelo Ministério do Meio Ambiente (<strong>Portaria GM/MMA nº 300/2022</strong>), agilizando checagens taxonômicas e estudos de conservação da biodiversidade.
+      </p>
+
+      <h2 class="man-section-title">01 // DATASETS DISPONÍVEIS</h2>
+      <div class="services-grid" style="margin-top:0.75rem;">
+        <div class="service-card">
+          <h3>Fauna &amp; Flora Separados</h3>
+          <ul>
+            <li><code>amphibiaBRlist</code> &amp; <code>reptiliaBRlist</code> — Anfíbios e Répteis</li>
+            <li><code>avesBRlist</code> &amp; <code>mammaliaBRlist</code> — Aves e Mamíferos</li>
+            <li><code>fishesBRlist</code> — Peixes continentais e marinhos</li>
+            <li><code>invertebratesBRlist</code> &amp; <code>plantsBRlist</code> — Invertebrados e Plantas</li>
+          </ul>
+        </div>
+        <div class="service-card">
+          <h3>Campos &amp; Curadoria</h3>
+          <ul>
+            <li>Classificação taxonômica: <code>order</code>, <code>family</code> e <code>species</code></li>
+            <li>Categoria oficial de ameaça (<code>category</code>) pela MMA 300/2022</li>
+            <li>Comparativo com a avaliação anterior (<code>MMA2014</code>)</li>
+            <li><code>phylum</code> e <code>class</code> enriquecidos via <code>taxize</code> nos invertebrados</li>
+          </ul>
+        </div>
+      </div>
+
+      <h2 class="man-section-title">02 // INSTALAÇÃO NO R</h2>
+      <pre class="code-install-box"><code><span class="code-comment"># Instalar diretamente do GitHub</span>
+devtools::install_github("paulobarros/BRlist")
+library(BRlist)</code></pre>
+
+      <div class="project-footer-row">
+        <div class="project-footer-left">
+          <h2 class="man-section-title" style="margin-top:0;">03 // STACK &amp; LINKS</h2>
+          <div class="pixel-card__tags" style="margin-bottom:1.15rem;">
+            <span class="tech-tag">#RPackage</span>
+            <span class="tech-tag">#RedList</span>
+            <span class="tech-tag">#MMA300</span>
+            <span class="tech-tag">#Conservação</span>
+            <span class="tech-tag">#Biodiversidade</span>
+            <span class="tech-tag">#GPLv3</span>
+          </div>
+          <div class="ff-actions">
+            <a href="https://paulobarros.github.io/BRlist/" target="_blank" rel="noopener" class="pixel-btn pixel-btn--gold">&gt; Site / Docs ↗</a>
+            <a href="https://github.com/paulobarros/BRlist" target="_blank" rel="noopener" class="pixel-btn pixel-btn--green">&gt; GitHub ↗</a>
+            <a href="amphibr.html" class="pixel-btn pixel-btn--purple">← Anterior: amphiBR</a>
+          </div>
+        </div>
+
+        <div class="project-corner-logo">
+          <img src="../images/projects/BRlist.png" alt="Logo oficial do pacote R BRlist">
+        </div>
+      </div>
+    </div>
+  </article>
+
+</div>
+```

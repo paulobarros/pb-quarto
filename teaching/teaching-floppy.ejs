@@ -1,0 +1,65 @@
+```{=html}
+<div class="list floppy-grid">
+<% for (const item of items) {
+     const cats = Array.isArray(item.categories) ? item.categories : (item.categories ? [item.categories] : []);
+     const mainCat = cats.length > 0 ? cats[0] : "COURSE";
+%>
+  <a href="<%- item.path %>" class="floppy-disk" <%= metadataAttrs(item) %>>
+    <div class="floppy-shell">
+
+      <!-- Top plastic bar + metallic sliding shutter -->
+      <div class="floppy-top">
+        <div class="floppy-top-left" aria-hidden="true">
+          <span class="floppy-arrow">▲</span>
+          <span class="floppy-hd">HD 1.44M</span>
+        </div>
+        <div class="floppy-shutter" aria-hidden="true">
+          <div class="floppy-shutter-slot"></div>
+        </div>
+        <div class="floppy-corner-cut" aria-hidden="true"></div>
+      </div>
+
+      <!-- Adhesive course label with course seal/sticker -->
+      <div class="floppy-label">
+        <div class="floppy-label__band">
+          <span class="floppy-label__vol">DISK // 3.5"</span>
+          <span class="floppy-label__cat listing-categories"><%= mainCat %></span>
+        </div>
+
+        <div class="floppy-label__main">
+          <% if (item.image) { %>
+          <div class="floppy-seal-wrap">
+            <img src="<%- item.image %>" alt="Selo do curso <%- item.title %>" class="floppy-seal">
+          </div>
+          <% } %>
+          <div class="floppy-label__text">
+            <h3 class="floppy-title listing-title"><%= String(item.title || "").replace(/`/g, "") %></h3>
+            <% if (item.subtitle) { %>
+            <p class="floppy-subtitle listing-subtitle"><%= String(item.subtitle || "").replace(/`/g, "") %></p>
+            <% } %>
+          </div>
+        </div>
+
+        <div class="floppy-label__rules" aria-hidden="true">
+          <span></span>
+          <span></span>
+        </div>
+
+        <div class="floppy-label__foot">
+          <span class="floppy-author listing-author">pb // <%= item.author || "Paulo Barros" %></span>
+          <span class="floppy-mount">&gt; MOUNT ↗</span>
+        </div>
+      </div>
+
+      <!-- Classic bottom write-protect notches -->
+      <div class="floppy-bottom-bar" aria-hidden="true">
+        <span class="floppy-notch"></span>
+        <span class="floppy-brand-emboss">PB-FOSS MEDIA</span>
+        <span class="floppy-notch"></span>
+      </div>
+
+    </div>
+  </a>
+<% } %>
+</div>
+```

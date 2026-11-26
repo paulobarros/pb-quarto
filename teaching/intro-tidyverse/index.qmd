@@ -2,7 +2,7 @@
 title: "Introdução ao R com `tidyverse`"
 subtitle: "Short Course: Introdução a Ciência de Dados com R e `tidyverse`"
 author: Paulo Barros
-image: thumb.png
+image: LogoTidy.png
 categories: ["Short Course"]
 format:
   html:

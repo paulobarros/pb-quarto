@@ -2,13 +2,16 @@
 <html xmlns="http://www.w3.org/1999/xhtml" lang="en" xml:lang="en"><head>
 
 <meta charset="utf-8">
-<meta name="generator" content="quarto-1.7.29">
+<meta name="generator" content="quarto-1.9.36">
 
 <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=yes">
 
 
-<title> Teaching – PAULO BARROS</title>
+<title>~/teaching – pb@paulobarros:~</title>
 <style>
+/* Default styles provided by pandoc.
+** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
+*/
 code{white-space: pre-wrap;}
 span.smallcaps{font-variant: small-caps;}
 div.columns{display: flex; gap: min(4vw, 1.5em);}
@@ -24,13 +27,12 @@ ul.task-list li input[type="checkbox"] {
 
 
 <script src="../site_libs/quarto-nav/quarto-nav.js"></script>
-<script src="../site_libs/quarto-nav/headroom.min.js"></script>
 <script src="../site_libs/clipboard/clipboard.min.js"></script>
 <script src="../site_libs/quarto-search/autocomplete.umd.js"></script>
 <script src="../site_libs/quarto-search/fuse.min.js"></script>
 <script src="../site_libs/quarto-search/quarto-search.js"></script>
 <meta name="quarto:offset" content="../">
-<link href="../favicon-32x32.png" rel="icon" type="image/png">
+<link href="../images/favicon-lakeshow.png" rel="icon" type="image/png">
 <script src="../site_libs/quarto-listing/list.min.js"></script>
 <script src="../site_libs/quarto-listing/quarto-listing.js"></script>
 <script src="../site_libs/quarto-html/quarto.js" type="module"></script>
@@ -39,12 +41,10 @@ ul.task-list li input[type="checkbox"] {
 <script src="../site_libs/quarto-html/tippy.umd.min.js"></script>
 <script src="../site_libs/quarto-html/anchor.min.js"></script>
 <link href="../site_libs/quarto-html/tippy.css" rel="stylesheet">
-<link href="../site_libs/quarto-html/quarto-syntax-highlighting-92db3e19313b947c65540ea92fddb1a2.css" rel="stylesheet" id="quarto-text-highlighting-styles">
+<link href="../site_libs/quarto-html/quarto-syntax-highlighting-dark-715f6ed8c1af8754024dcc2efb41e18f.css" rel="stylesheet" id="quarto-text-highlighting-styles">
 <script src="../site_libs/bootstrap/bootstrap.min.js"></script>
 <link href="../site_libs/bootstrap/bootstrap-icons.css" rel="stylesheet">
-<link href="../site_libs/bootstrap/bootstrap-14e0392d8e59707b3b04ca92de5638da.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="light">
-<link href="../site_libs/quarto-contrib/fontawesome6-0.1.0/all.css" rel="stylesheet">
-<link href="../site_libs/quarto-contrib/fontawesome6-0.1.0/latex-fontsize.css" rel="stylesheet">
+<link href="../site_libs/bootstrap/bootstrap-375bedb1df290ef2ed253d96a3b74029.min.css" rel="stylesheet" append-hash="true" id="quarto-bootstrap" data-mode="dark">
 <script id="quarto-search-options" type="application/json">{
   "location": "navbar",
   "copy-button": false,
@@ -82,9 +82,9 @@ ul.task-list li input[type="checkbox"] {
     }
 
     const options = {
-      valueNames: ['listing-image','listing-author','listing-title',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-date-sort'] },{ data: ['listing-file-modified-sort'] }],
+      valueNames: ['listing-image','listing-author','listing-title','listing-subtitle','listing-categories',{ data: ['index'] },{ data: ['categories'] },{ data: ['listing-file-modified-sort'] },{ data: ['listing-reading-time-sort'] },{ data: ['listing-word-count-sort'] }],
       
-      searchColumns: ["listing-title","listing-author","listing-image","listing-description","listing-categories"],
+      searchColumns: ["listing-project","listing-website","listing-format","listing-editor","listing-engines","listing-language","listing-title","listing-subtitle","listing-author","listing-image","listing-categories","listing-path","listing-outputHref","listing-description","listing-filename","listing-file-modified","listing-reading-time","listing-word-count"],
     };
 
     window['quarto-listings'] = window['quarto-listings'] || {};
@@ -103,7 +103,7 @@ ul.task-list li input[type="checkbox"] {
   </script>
 
   <script src="https://cdnjs.cloudflare.com/polyfill/v3/polyfill.min.js?features=es6"></script>
-  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
+  <script defer="" src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-chtml-full.js" type="text/javascript"></script>
 
 <script type="text/javascript">
 const typesetMath = (el) => {
@@ -116,7 +116,7 @@ const typesetMath = (el) => {
     var macros = [];
     for (var i = 0; i < mathElements.length; i++) {
       var texText = mathElements[i].firstChild;
-      if (mathElements[i].tagName == "SPAN") {
+      if (mathElements[i].tagName == "SPAN" && texText && texText.data) {
         window.katex.render(texText.data, mathElements[i], {
           displayMode: mathElements[i].classList.contains('display'),
           throwOnError: false,
@@ -133,25 +133,25 @@ window.Quarto = {
 </script>
 
 <link rel="stylesheet" href="../styles.css">
-<meta name="twitter:title" content=" Teaching – PAULO BARROS">
-<meta name="twitter:description" content="Class materials, presentations and workshops.">
-<meta name="twitter:image" content="https://www.paulobarros.com.br/Avatar2023.png">
-<meta name="twitter:creator" content="@pbarrosjr">
-<meta name="twitter:card" content="summary_large_image">
+<meta property="og:title" content="~/teaching – pb@paulobarros:~">
+<meta property="og:description" content="Disquetes de minicursos, apresentações e workshops abertos em R e Ciência de Dados.">
+<meta property="og:image" content="https://paulobarros.com.br/teaching/images/avatarNovoRoxo-web.jpg">
+<meta property="og:site_name" content="pb@paulobarros:~">
 </head>
 
 <body class="nav-fixed quarto-light">
 
 <div id="quarto-search-results"></div>
-  <header id="quarto-header" class="headroom fixed-top">
+  <header id="quarto-header" class="headroom fixed-top quarto-banner">
     <nav class="navbar navbar-expand-lg " data-bs-theme="dark">
       <div class="navbar-container container-fluid">
       <div class="navbar-brand-container mx-auto">
     <a href="../index.html" class="navbar-brand navbar-brand-logo">
-    <img src="../LogoPB_wb.png" alt="" class="navbar-logo">
+    <img src="../images/LogoPBLakeshowPurple.png" alt="Logo Paulo Barros" class="navbar-logo light-content">
+    <img src="../images/LogoPBLakeshowPurple.png" alt="Logo Paulo Barros" class="navbar-logo dark-content">
     </a>
     <a class="navbar-brand" href="../index.html">
-    <span class="navbar-title">PAULO BARROS</span>
+    <span class="navbar-title">pb@paulobarros:~</span>
     </a>
   </div>
             <div id="quarto-search" class="" title="Search"></div>
@@ -162,30 +162,40 @@ window.Quarto = {
             <ul class="navbar-nav navbar-nav-scroll ms-auto">
   <li class="nav-item">
     <a class="nav-link" href="../about.html"> 
-<span class="menu-text">BIO</span></a>
+<span class="menu-text">~/bio</span></a>
   </li>  
-  <li class="nav-item dropdown ">
-    <a class="nav-link dropdown-toggle" href="#" id="nav-menu-posts" role="link" data-bs-toggle="dropdown" aria-expanded="false">
- <span class="menu-text">POSTS</span>
-    </a>
-    <ul class="dropdown-menu dropdown-menu-end" aria-labelledby="nav-menu-posts">    
-        <li>
-    <a class="dropdown-item" href="../posts/index.html">
- <span class="dropdown-text">Portuguese (BR)</span></a>
+  <li class="nav-item">
+    <a class="nav-link" href="../projects/index.html"> 
+<span class="menu-text">~/projects</span></a>
   </li>  
-    </ul>
-  </li>
+  <li class="nav-item">
+    <a class="nav-link" href="../research.html"> 
+<span class="menu-text">~/research</span></a>
+  </li>  
   <li class="nav-item">
     <a class="nav-link active" href="../teaching/index.html" aria-current="page"> 
-<span class="menu-text">TEACHING</span></a>
+<span class="menu-text">~/teaching</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../posts/index.html"> 
+<span class="menu-text">~/posts</span></a>
+  </li>  
+  <li class="nav-item">
+    <a class="nav-link" href="../services.html"> 
+<span class="menu-text">~/services</span></a>
   </li>  
   <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/"> <i class="bi bi-github" role="img">
+    <a class="nav-link" href="https://github.com/paulobarros"> <i class="bi bi-github" role="img" aria-label="GitHub">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
   <li class="nav-item compact">
-    <a class="nav-link" href="https://twitter.com"> <i class="bi bi-twitter" role="img">
+    <a class="nav-link" href="https://www.instagram.com/pbarros.dados"> <i class="bi bi-instagram" role="img" aria-label="Instagram">
+</i> 
+<span class="menu-text"></span></a>
+  </li>  
+  <li class="nav-item compact">
+    <a class="nav-link" href="https://www.youtube.com/@paulobarrosbio"> <i class="bi bi-youtube" role="img" aria-label="YouTube">
 </i> 
 <span class="menu-text"></span></a>
   </li>  
@@ -197,36 +207,36 @@ window.Quarto = {
     </nav>
 </header>
 <!-- content -->
-<div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
+<header id="title-block-header" class="quarto-title-block default page-columns page-full">
+  <div class="quarto-title-banner page-columns page-full">
+    <div class="quarto-title column-page-left">
+      <h1 class="title">~/teaching</h1>
+            <p class="subtitle lead">Disquetes de minicursos, apresentações e workshops abertos em R e Ciência de Dados.</p>
+                      </div>
+  </div>
+    
+  
+  <div class="quarto-title-meta column-page-left">
+
+      
+    
+      
+    </div>
+    
+  
+  </header><div id="quarto-content" class="quarto-container page-columns page-rows-contents page-layout-full page-navbar">
 <!-- sidebar -->
 <!-- margin-sidebar -->
     <div id="quarto-margin-sidebar" class="sidebar margin-sidebar">
-        
     <h5 class="quarto-listing-category-title">Categories</h5><div class="quarto-listing-category category-unnumbered"><div class="category" data-category="U2hvcnQlMjBDb3Vyc2U=">Short Course</div></div></div>
 <!-- main -->
-<main class="content column-page-left" id="quarto-document-content">
-
-<header id="title-block-header" class="quarto-title-block default">
-<div class="quarto-title">
-<h1 class="title"><i class="fa-solid fa-person-chalkboard" aria-label="person-chalkboard"></i> Teaching</h1>
-<p class="subtitle lead">Class materials, presentations and workshops.</p>
-</div>
+<main class="content quarto-banner-title-block column-page-left" id="quarto-document-content">
 
 
 
-<div class="quarto-title-meta column-page-left">
-
-    
-  
-    
-  </div>
-  
 
 
-</header>
-
-
-<div id="listing-teaching" class="quarto-listing quarto-listing-container-grid">
+<div id="listing-teaching" class="quarto-listing quarto-listing-container-custom">
 <div class="listing-actions-group">
    <div class="input-group input-group-sm quarto-listing-sort">
     <span class="input-group-text"><i class="bi bi-sort-down"></i></span>
@@ -236,8 +246,16 @@ window.Quarto = {
       <option value="listing-title" data-direction="asc">
         Title
       </option>
+      <option value="listing-subtitle" data-direction="asc">
+        Subtitle
+      </option>
       <option value="listing-author" data-direction="asc">
         Author
+      </option>
+      <option value="listing-image" data-direction="asc">
+      </option>
+      <option value="listing-categories" data-direction="asc">
+        Categories
       </option>
     </select>
   </div>
@@ -246,25 +264,65 @@ window.Quarto = {
       <input type="text" class="search form-control" placeholder="Filter">
     </div>
 </div>
-<div class="list grid quarto-listing-cols-3">
-<div class="g-col-1" data-index="0" data-categories="U2hvcnQlMjBDb3Vyc2U=" data-listing-file-modified-sort="1747832018121" data-listing-reading-time-sort="1" data-listing-word-count-sort="176">
-<a href="../teaching/intro-tidyverse/index.html" class="quarto-grid-link">
-<div class="quarto-grid-item card h-100 card-left">
-<p class="card-img-top">
-<img loading="lazy" src="../teaching/intro-tidyverse/thumb.png" class="thumbnail-image card-img" style="height: 150px;">
-</p>
-<div class="card-body post-contents">
-<h5 class="no-anchor card-title listing-title">
-Introdução ao R com <code>tidyverse</code>
-</h5>
-<div class="card-attribution card-text-small start">
-<div class="listing-author">
-Paulo Barros
-</div>
-</div>
-</div>
-</div></a>
-</div>
+<div class="list floppy-grid">
+
+  <a href="../teaching/intro-tidyverse/index.html" class="floppy-disk" data-index="0" data-categories="U2hvcnQlMjBDb3Vyc2U=" data-listing-file-modified-sort="1795698537988" data-listing-reading-time-sort="1" data-listing-word-count-sort="176">
+    <div class="floppy-shell">
+
+      <!-- Top plastic bar + metallic sliding shutter -->
+      <div class="floppy-top">
+        <div class="floppy-top-left" aria-hidden="true">
+          <span class="floppy-arrow">▲</span>
+          <span class="floppy-hd">HD 1.44M</span>
+        </div>
+        <div class="floppy-shutter" aria-hidden="true">
+          <div class="floppy-shutter-slot"></div>
+        </div>
+        <div class="floppy-corner-cut" aria-hidden="true"></div>
+      </div>
+
+      <!-- Adhesive course label with course seal/sticker -->
+      <div class="floppy-label">
+        <div class="floppy-label__band">
+          <span class="floppy-label__vol">DISK // 3.5"</span>
+          <span class="floppy-label__cat listing-categories">Short Course</span>
+        </div>
+
+        <div class="floppy-label__main">
+          
+          <div class="floppy-seal-wrap">
+            <img src="../teaching/intro-tidyverse/LogoTidy.png" alt="Selo do curso Introdução ao R com `tidyverse`" class="floppy-seal">
+          </div>
+          
+          <div class="floppy-label__text">
+            <h3 class="floppy-title listing-title anchored">Introdução ao R com tidyverse</h3>
+            
+            <p class="floppy-subtitle listing-subtitle">Short Course: Introdução a Ciência de Dados com R e tidyverse</p>
+            
+          </div>
+        </div>
+
+        <div class="floppy-label__rules" aria-hidden="true">
+          <span></span>
+          <span></span>
+        </div>
+
+        <div class="floppy-label__foot">
+          <span class="floppy-author listing-author">pb // Paulo Barros</span>
+          <span class="floppy-mount">&gt; MOUNT ↗</span>
+        </div>
+      </div>
+
+      <!-- Classic bottom write-protect notches -->
+      <div class="floppy-bottom-bar" aria-hidden="true">
+        <span class="floppy-notch"></span>
+        <span class="floppy-brand-emboss">PB-FOSS MEDIA</span>
+        <span class="floppy-notch"></span>
+      </div>
+
+    </div>
+  </a>
+
 </div>
 <div class="listing-no-matching d-none">No matching items</div>
 </div>
@@ -273,6 +331,361 @@ Paulo Barros
 
 
 </main> <!-- /main -->
+<div class="crt-overlay" aria-hidden="true"></div>
+<script>
+(function () {
+  function initSiteTerminal() {
+    // -------------------------------------------------------------------------
+    // 1. Global CRT scanline toggle (persisted in localStorage, synced with footer)
+    // -------------------------------------------------------------------------
+    const CRT_KEY = "pb_site_crt_mode";
+
+    function updateCrtButtons(enabled) {
+      document.querySelectorAll("#crt-toggle-btn, .crt-toggle-btn").forEach(function (btn) {
+        btn.setAttribute("aria-pressed", enabled ? "true" : "false");
+        btn.textContent = enabled ? "[CRT: ON]" : "[CRT: OFF]";
+      });
+    }
+
+    function setCrt(enabled) {
+      document.body.classList.toggle("crt-on", enabled);
+      try { localStorage.setItem(CRT_KEY, enabled ? "on" : "off"); } catch (_) {}
+      updateCrtButtons(enabled);
+    }
+
+    let savedCrt = false;
+    try { savedCrt = localStorage.getItem(CRT_KEY) === "on"; } catch (_) {}
+    setCrt(savedCrt);
+
+    document.querySelectorAll("#crt-toggle-btn, .crt-toggle-btn").forEach(function (btn) {
+      if (btn.dataset.crtBound === "1") return;
+      btn.dataset.crtBound = "1";
+      btn.addEventListener("click", function () {
+        setCrt(!document.body.classList.contains("crt-on"));
+      });
+    });
+
+    // -------------------------------------------------------------------------
+    // 2. Posts OS File Tree Controls (Expand/Collapse All + grep + Category Filter)
+    // -------------------------------------------------------------------------
+    document.querySelectorAll("[data-tree-root]").forEach(function (root) {
+      const folders = Array.from(root.querySelectorAll("details.tree-folder"));
+      const items   = Array.from(root.querySelectorAll(".tree-file-item"));
+      const search  = root.querySelector("[data-tree-search]");
+      const emptyEl = root.querySelector("[data-tree-empty]");
+      const catBtns = Array.from(root.querySelectorAll("[data-tree-cat]"));
+      let activeCat = "all";
+
+      function applyTreeFilter() {
+        const q = search ? search.value.trim().toLowerCase() : "";
+        let visibleTotal = 0;
+
+        folders.forEach(function (folder) {
+          const folderItems = Array.from(folder.querySelectorAll(".tree-file-item"));
+          let visibleInFolder = 0;
+          folderItems.forEach(function (item) {
+            const hay = (item.getAttribute("data-search") || "").toLowerCase();
+            const cats = (item.getAttribute("data-cats") || "").toLowerCase().split("|").filter(Boolean);
+            const matchText = !q || hay.includes(q);
+            const matchCat = activeCat === "all" || cats.includes(activeCat);
+            const show = matchText && matchCat;
+            item.hidden = !show;
+            if (show) {
+              visibleInFolder++;
+              visibleTotal++;
+            }
+          });
+          folder.hidden = visibleInFolder === 0;
+          if (visibleInFolder > 0 && (q || activeCat !== "all")) {
+            folder.open = true;
+          }
+          const countEl = folder.querySelector("[data-folder-count]");
+          if (countEl) {
+            countEl.textContent = visibleInFolder + (visibleInFolder === 1 ? " arquivo" : " arquivos");
+          }
+        });
+
+        if (emptyEl) emptyEl.hidden = visibleTotal > 0;
+      }
+
+      if (search) {
+        search.addEventListener("input", applyTreeFilter);
+      }
+
+      catBtns.forEach(function (btn) {
+        btn.addEventListener("click", function () {
+          activeCat = (btn.getAttribute("data-tree-cat") || "all").toLowerCase();
+          catBtns.forEach(function (b) { b.classList.toggle("is-active", b === btn); });
+          applyTreeFilter();
+        });
+      });
+
+      const expandBtn = root.querySelector("[data-tree-expand]");
+      const collapseBtn = root.querySelector("[data-tree-collapse]");
+      if (expandBtn) {
+        expandBtn.addEventListener("click", function () {
+          folders.forEach(function (f) { if (!f.hidden) f.open = true; });
+        });
+      }
+      if (collapseBtn) {
+        collapseBtn.addEventListener("click", function () {
+          folders.forEach(function (f) { f.open = false; });
+        });
+      }
+    });
+
+    // -------------------------------------------------------------------------
+    // 3. Interactive Mini-Terminal on Home Page
+    // -------------------------------------------------------------------------
+    const outputEl = document.getElementById("pb-cli-output");
+    const inputEl  = document.getElementById("pb-cli-input");
+    const formEl   = document.getElementById("pb-cli-form");
+    if (!outputEl || !inputEl || !formEl) return;
+
+    const offsetMeta = document.querySelector('meta[name="quarto:offset"]');
+    const rootPrefix = offsetMeta ? offsetMeta.getAttribute("content") : "./";
+
+    const routes = {
+      home:       rootPrefix + "index.html",
+      "~":        rootPrefix + "index.html",
+      bio:        rootPrefix + "about.html",
+      about:      rootPrefix + "about.html",
+      projects:   rootPrefix + "projects/index.html",
+      projetos:   rootPrefix + "projects/index.html",
+      datajequie: rootPrefix + "projects/datajequie.html",
+      "res-pedra": rootPrefix + "projects/res-pedra.html",
+      res_pedra:  rootPrefix + "projects/res-pedra.html",
+      pedra:      rootPrefix + "projects/res-pedra.html",
+      amphibr:    rootPrefix + "projects/amphibr.html",
+      brlist:     rootPrefix + "projects/brlist.html",
+      research:   rootPrefix + "research.html",
+      artigos:    rootPrefix + "research.html",
+      teaching:   rootPrefix + "teaching/index.html",
+      ensino:     rootPrefix + "teaching/index.html",
+      posts:      rootPrefix + "posts/index.html",
+      blog:       rootPrefix + "posts/index.html",
+      services:   rootPrefix + "services.html",
+      servicos:   rootPrefix + "services.html"
+    };
+
+    const commandList = [
+      "help", "whoami", "ls", "cd", "projects", "skills", "pubs", "social", "crt", "clear"
+    ];
+
+    const history = [];
+    let historyIdx = -1;
+
+    function appendHtml(htmlStr, cls) {
+      const div = document.createElement("div");
+      div.className = "cli-line" + (cls ? " " + cls : "");
+      div.innerHTML = htmlStr;
+      outputEl.appendChild(div);
+      outputEl.scrollTop = outputEl.scrollHeight;
+    }
+
+    function escapeHtml(str) {
+      return str
+        .replace(/&/g, "&amp;")
+        .replace(/</g, "&lt;")
+        .replace(/>/g, "&gt;")
+        .replace(/"/g, "&quot;");
+    }
+
+    function runCommand(raw) {
+      const trimmed = raw.trim();
+      if (!trimmed) return;
+
+      history.push(trimmed);
+      historyIdx = history.length;
+
+      appendHtml(
+        '<span class="cli-green">pb@paulobarros</span>:<span class="cli-purple">~</span><span class="cli-gold">$</span> ' +
+        '<span class="cli-cmd-echo">' + escapeHtml(trimmed) + '</span>'
+      );
+
+      const parts = trimmed.split(/\s+/);
+      const cmd = parts[0].toLowerCase();
+      const arg = (parts[1] || "").toLowerCase().replace(/^~\//, "").replace(/\/$/, "");
+
+      switch (cmd) {
+        case "help":
+        case "?":
+          appendHtml(
+            '<span class="cli-gold">COMANDOS DISPONÍVEIS — NAVEGAÇÃO & SISTEMA:</span>\n' +
+            '  <span class="cli-green">ls</span>              Lista todas as seções do site\n' +
+            '  <span class="cli-green">cd &lt;seção&gt;</span>      Abre uma página (ex: <span class="cli-gold">cd projects</span>, <span class="cli-gold">cd research</span>, <span class="cli-gold">cd bio</span>, <span class="cli-gold">cd teaching</span>, <span class="cli-gold">cd posts</span>, <span class="cli-gold">cd services</span>)\n' +
+            '  <span class="cli-green">whoami</span>          Resumo rápido sobre Paulo Barros\n' +
+            '  <span class="cli-green">projects</span>        Destaca projetos recentes (dataJequié & Barragem da Pedra)\n' +
+            '  <span class="cli-green">pubs</span>            Últimas publicações científicas\n' +
+            '  <span class="cli-green">skills</span>          Barras 8-bit de ferramentas & stack\n' +
+            '  <span class="cli-green">social</span>          Links para GitHub, Instagram, YouTube e Email\n' +
+            '  <span class="cli-green">crt</span>             Liga/desliga o efeito retrô de monitor CRT\n' +
+            '  <span class="cli-green">clear</span>           Limpa o terminal\n' +
+            '<span class="cli-muted">Dica: use TAB para completar comandos e ↑/↓ para histórico.</span>'
+          );
+          break;
+
+        case "ls":
+        case "dir":
+          appendHtml(
+            '<span class="cli-muted">drwxr-xr-x  pb  foss  </span><a href="' + routes.bio + '">bio/</a>        <span class="cli-muted"># Formação, bio & skill tree</span>\n' +
+            '<span class="cli-muted">drwxr-xr-x  pb  foss  </span><a href="' + routes.projects + '">projects/</a>   <span class="cli-muted"># dataJequié & Reservatório da Pedra</span>\n' +
+            '<span class="cli-muted">drwxr-xr-x  pb  foss  </span><a href="' + routes.research + '">research/</a>   <span class="cli-muted"># Artigos científicos & DOIs (2020–2025)</span>\n' +
+            '<span class="cli-muted">drwxr-xr-x  pb  foss  </span><a href="' + routes.teaching + '">teaching/</a>   <span class="cli-muted"># Cursos em disquetes 8-bit</span>\n' +
+            '<span class="cli-muted">drwxr-xr-x  pb  foss  </span><a href="' + routes.posts + '">posts/</a>      <span class="cli-muted"># Árvore de arquivos do blog</span>\n' +
+            '<span class="cli-muted">drwxr-xr-x  pb  foss  </span><a href="' + routes.services + '">services/</a>   <span class="cli-muted"># Consultoria estatística, GIS e educação</span>'
+          );
+          break;
+
+        case "cd":
+        case "open":
+        case "goto":
+          if (!arg) {
+            appendHtml('<span class="cli-gold">Uso:</span> cd &lt;bio | projects | datajequie | res-pedra | research | teaching | posts | services&gt;');
+          } else if (routes[arg]) {
+            appendHtml('<span class="cli-green">→ Abrindo ~/' + escapeHtml(arg) + '...</span>');
+            setTimeout(function () { window.location.href = routes[arg]; }, 220);
+          } else {
+            appendHtml('<span class="cli-err">bash: cd: ' + escapeHtml(arg) + ': Diretório não encontrado. Digite "ls" para ver as seções.</span>');
+          }
+          break;
+
+        case "whoami":
+          appendHtml(
+            '<span class="cli-green">Paulo Barros</span> — Doutorando em Zootecnia (Melhoramento Genético Animal, UESB), ' +
+            'M.Sc. em Genética, Biodiversidade e Conservação e Biólogo.\n' +
+            'Trabalho com <span class="cli-gold">Genética Quantitativa</span>, <span class="cli-gold">Ciência de Dados</span>, ' +
+            '<span class="cli-gold">R</span>, <span class="cli-gold">Linux</span> e <span class="cli-gold">Software Livre</span>.\n' +
+            '→ Veja a ficha completa em <a href="' + routes.bio + '">~/bio</a>.'
+          );
+          break;
+
+        case "projects":
+        case "projetos":
+          appendHtml(
+            '<span class="cli-gold">[01] dataJequié</span> — Portal aberto de ciência de dados cívicos de Jequié-BA.\n' +
+            '     → <a href="' + routes.datajequie + '">README.md</a> | <a href="https://www.datajequie.com.br" target="_blank" rel="noopener">datajequie.com.br ↗</a>\n' +
+            '<span class="cli-gold">[02] Reservatório da Pedra</span> — Painel hidrológico, previsão e alertas no Telegram.\n' +
+            '     → <a href="' + routes["res-pedra"] + '">README.md</a> | <a href="https://paulobarros.github.io/res_pedra/" target="_blank" rel="noopener">res_pedra ↗</a>\n' +
+            '<span class="cli-gold">[03] amphiBR (Pacote R)</span> — Lista Oficial de Anfíbios do Brasil (SBH + MMA).\n' +
+            '     → <a href="' + routes.amphibr + '">README.md</a> | <a href="https://paulobarros.github.io/amphiBR/" target="_blank" rel="noopener">Docs ↗</a>\n' +
+            '<span class="cli-gold">[04] BRlist (Pacote R)</span> — Lista Brasileira de Espécies Ameaçadas (MMA 300/2022).\n' +
+            '     → <a href="' + routes.brlist + '">README.md</a> | <a href="https://paulobarros.github.io/BRlist/" target="_blank" rel="noopener">Docs ↗</a>'
+          );
+          break;
+
+        case "skills":
+        case "stack":
+          appendHtml(
+            '<span class="cli-gold">SKILL TREE — 8-BIT STATS:</span>\n' +
+            '  R / tidyverse / Quarto   <span class="cli-green">[██████████]</span> 98%\n' +
+            '  Genética Quantitativa    <span class="cli-green">[█████████░]</span> 92%\n' +
+            '  Linux / Bash / Git       <span class="cli-gold">[█████████░]</span> 90%\n' +
+            '  Ciência de Dados & Viz   <span class="cli-gold">[█████████░]</span> 92%\n' +
+            '  GIS & Análises Espaciais <span class="cli-purple">[████████░░]</span> 85%\n' +
+            '  Bioinformática & Python  <span class="cli-purple">[████████░░]</span> 80%'
+          );
+          break;
+
+        case "pubs":
+        case "research":
+          appendHtml(
+            '<span class="cli-gold">PUBLICAÇÕES RECENTES (2025):</span>\n' +
+            '  <span class="cli-green">•</span> Comunidade de rotíferos em reservatório do Nordeste (Rev. Bras. Meio Ambiente)\n' +
+            '  <span class="cli-green">•</span> Genotype-environment interaction in Nellore cattle (Trop. Anim. Health Prod.)\n' +
+            '  <span class="cli-green">•</span> Complex courtship of <em>Bokermannohyla capra</em> (Phyllomedusa)\n' +
+            '→ Lista completa com 8 artigos e DOIs em <a href="' + routes.research + '">~/research</a>.'
+          );
+          break;
+
+        case "social":
+        case "contact":
+          appendHtml(
+            '<span class="cli-gold">CANAIS & REDES:</span>\n' +
+            '  GitHub    → <a href="https://github.com/paulobarros" target="_blank" rel="noopener">github.com/paulobarros</a>\n' +
+            '  Instagram → <a href="https://www.instagram.com/pbarros.dados" target="_blank" rel="noopener">@pbarros.dados</a>\n' +
+            '  YouTube   → <a href="https://www.youtube.com/@paulobarrosbio" target="_blank" rel="noopener">@paulobarrosbio</a>\n' +
+            '  Email     → <a href="mailto:pbarrosbio@gmail.com">pbarrosbio@gmail.com</a>'
+          );
+          break;
+
+        case "crt":
+          const nextState = !document.body.classList.contains("crt-on");
+          setCrt(nextState);
+          appendHtml('<span class="cli-green">Monitor CRT scanlines: ' + (nextState ? "ATIVADO [CRT: ON]" : "DESATIVADO [CRT: OFF]") + '</span>');
+          break;
+
+        case "clear":
+        case "cls":
+          outputEl.innerHTML = "";
+          break;
+
+        default:
+          if (routes[cmd]) {
+            appendHtml('<span class="cli-green">→ Abrindo ~/' + escapeHtml(cmd) + '...</span>');
+            setTimeout(function () { window.location.href = routes[cmd]; }, 220);
+          } else {
+            appendHtml(
+              '<span class="cli-err">bash: ' + escapeHtml(cmd) + ': comando não encontrado.</span> ' +
+              'Digite <span class="cli-gold">help</span> para ver os comandos disponíveis.'
+            );
+          }
+      }
+    }
+
+    formEl.addEventListener("submit", function (e) {
+      e.preventDefault();
+      const val = inputEl.value;
+      inputEl.value = "";
+      runCommand(val);
+    });
+
+    inputEl.addEventListener("keydown", function (e) {
+      if (e.key === "ArrowUp") {
+        if (history.length > 0 && historyIdx > 0) {
+          e.preventDefault();
+          historyIdx--;
+          inputEl.value = history[historyIdx];
+        }
+      } else if (e.key === "ArrowDown") {
+        if (historyIdx < history.length - 1) {
+          e.preventDefault();
+          historyIdx++;
+          inputEl.value = history[historyIdx];
+        } else {
+          historyIdx = history.length;
+          inputEl.value = "";
+        }
+      } else if (e.key === "Tab") {
+        e.preventDefault();
+        const val = inputEl.value.trim().toLowerCase();
+        if (!val) return;
+        if (val.startsWith("cd ")) {
+          const sub = val.slice(3);
+          const match = Object.keys(routes).find(function (k) { return k.startsWith(sub); });
+          if (match) inputEl.value = "cd " + match;
+        } else {
+          const match = commandList.find(function (c) { return c.startsWith(val); });
+          if (match) inputEl.value = match;
+        }
+      }
+    });
+
+    document.querySelectorAll("[data-cli-cmd]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        const cmd = btn.getAttribute("data-cli-cmd");
+        if (cmd) runCommand(cmd);
+      });
+    });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", initSiteTerminal);
+  } else {
+    initSiteTerminal();
+  }
+})();
+</script>
 <script id="quarto-html-after-body" type="application/javascript">
   window.document.addEventListener("DOMContentLoaded", function (event) {
     const icon = "";
@@ -324,13 +737,14 @@ Paulo Barros
       e.clearSelection();
     }
     const getTextToCopy = function(trigger) {
-        const codeEl = trigger.previousElementSibling.cloneNode(true);
-        for (const childEl of codeEl.children) {
-          if (isCodeAnnotation(childEl)) {
-            childEl.remove();
-          }
+      const outerScaffold = trigger.parentElement.cloneNode(true);
+      const codeEl = outerScaffold.querySelector('code');
+      for (const childEl of codeEl.children) {
+        if (isCodeAnnotation(childEl)) {
+          childEl.remove();
         }
-        return codeEl.innerText;
+      }
+      return codeEl.innerText;
     }
     const clipboard = new window.ClipboardJS('.code-copy-button:not([data-in-quarto-modal])', {
       text: getTextToCopy
@@ -676,28 +1090,36 @@ Paulo Barros
 <footer class="footer">
   <div class="nav-footer">
     <div class="nav-footer-left">
-<p>Blog made with <a href="https://quarto.org/">Quarto</a>. License: <a href="https://creativecommons.org/licenses/by-sa/2.0/">CC BY-SA 2.0</a>.</p>
+<p><span class="tmux-mode">NORMAL</span> <span class="tmux-sep">│</span> Quarto + FOSS · <a href="https://creativecommons.org/licenses/by-sa/2.0/" target="_blank" rel="noopener">CC BY-SA 2.0</a></p>
 </div>   
     <div class="nav-footer-center">
-      &nbsp;
-    </div>
+<button type="button" id="crt-toggle-btn" class="crt-toggle-btn" aria-pressed="false" title="Alternar efeito CRT scanlines">
+[CRT: OFF]
+</button>
+</div>
     <div class="nav-footer-right">
       <ul class="footer-items list-unstyled">
     <li class="nav-item compact">
-    <a class="nav-link" href="https://github.com/">
-      <i class="bi bi-github" role="img">
+    <a class="nav-link" href="https://github.com/paulobarros">
+      <i class="bi bi-github" role="img" aria-label="GitHub">
 </i> 
     </a>
   </li>  
     <li class="nav-item compact">
-    <a class="nav-link" href="https://twitter.com">
-      <i class="bi bi-twitter" role="img">
+    <a class="nav-link" href="https://www.instagram.com/pbarros.dados">
+      <i class="bi bi-instagram" role="img" aria-label="Instagram">
+</i> 
+    </a>
+  </li>  
+    <li class="nav-item compact">
+    <a class="nav-link" href="https://www.youtube.com/@paulobarrosbio">
+      <i class="bi bi-youtube" role="img" aria-label="YouTube">
 </i> 
     </a>
   </li>  
     <li class="nav-item compact">
     <a class="nav-link" href="mailto:pbarrosbio@gmail.com">
-      <i class="bi bi-envelope" role="img">
+      <i class="bi bi-envelope" role="img" aria-label="Email">
 </i> 
     </a>
   </li>  

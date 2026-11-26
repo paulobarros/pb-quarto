@@ -1,88 +1,73 @@
 ---
-title: "Serviços Acadêmicos"
-title-block-style: default
-page-layout: full
+pagetitle: "Serviços Acadêmicos & Consultoria — ~/services"
+toc: false
+page-layout: custom
 ---
 
-::: {.grid}
+```{=html}
+<div class="pb-container">
 
-:::{.g-col-12 .g-col-md-6}
-:::
+  <section class="term-window term-window--accent">
+    <div class="term-titlebar">
+      <div class="term-dots" aria-hidden="true">
+        <span class="dot-purple"></span>
+        <span class="dot-gold"></span>
+        <span class="dot-green"></span>
+      </div>
+      <div class="term-title">pb@paulobarros:~/services — systemctl list-units</div>
+      <div class="term-meta">CONSULTORIA &amp; EDUCAÇÃO</div>
+    </div>
 
-:::{.g-col-12 }
-Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas mollis dapibus ante, ac finibus odio lacinia id. Etiam faucibus, turpis in auctor malesuada, sapien sapien tristique erat, vitae dignissim risus lectus aliquam ipsum. Nam erat magna, eleifend vestibulum odio ac, faucibus suscipit ex. Nulla egestas dapibus fringilla. Nam lobortis orci in elit dapibus eleifend. Morbi congue ex nec lobortis egestas. Praesent odio turpis, condimentum quis vestibulum vitae, maximus eget libero. Nulla quis ipsum nec ex venenatis malesuada. Cras pulvinar enim quis dui feugiat suscipit quis nec neque. Etiam non ante sed odio pulvinar pulvinar. Suspendisse eu nisi mollis, tincidunt odio sagittis, gravida elit. Integer id est feugiat, luctus ipsum vel, commodo ipsum. Vestibulum nibh ligula, commodo vel leo id, condimentum ornare massa. Nunc eget malesuada libero. Cras pretium ullamcorper ipsum. Curabitur pellentesque velit ligula, vel facilisis lacus luctus tempus.
-:::
+    <div class="term-body">
+      <h1 class="ff-header" style="margin-bottom:0.5rem;">Serviços Acadêmicos &amp; Dados</h1>
+      <p>
+        Apoio técnico e científico para pesquisadores, estudantes de pós-graduação, grupos de pesquisa e projetos que precisam transformar dados em análises reprodutíveis, mapas, relatórios e publicações de qualidade.
+      </p>
 
-:::{.g-col-5 .herocon}
-:::{.grid .centergrid}
-:::{.g-col-12 }
-### {{< fa laptop-code >}} Consultoria Estatística
-:::
-:::
-:::
+      <div class="services-grid">
+        <div class="service-card">
+          <h3>01 // Consultoria Estatística</h3>
+          <ul>
+            <li>Análise de dados com fluxos reprodutíveis em R</li>
+            <li>Visualização de dados para publicações científicas</li>
+            <li>Curadoria, limpeza e processamento de dados</li>
+          </ul>
+        </div>
 
+        <div class="service-card">
+          <h3>02 // Redação Científica</h3>
+          <ul>
+            <li>Revisão de relatórios, dissertações e projetos</li>
+            <li>Tradução de artigos científicos</li>
+            <li>Consultoria em projetos para processos seletivos</li>
+          </ul>
+        </div>
 
-:::{.g-col-2}
-:::
+        <div class="service-card">
+          <h3>03 // Análises Espaciais (GIS)</h3>
+          <ul>
+            <li>Criação de mapas georreferenciados para artigos</li>
+            <li>Curadoria e processamento de dados espaciais</li>
+            <li>Análise de dados geoespaciais</li>
+          </ul>
+        </div>
 
-:::{.g-col-5  .herocon}
-:::{.grid .centergrid}
-:::{.g-col-12  }
-### {{< fa pen-nib >}} Redação Científica
-:::
-:::
-:::
+        <div class="service-card">
+          <h3>04 // Educação &amp; Formação</h3>
+          <ul>
+            <li>Cursos e oficinas em Ciência de Dados, R e GIS</li>
+            <li>Ferramentas digitais na produção acadêmica (Quarto/RMarkdown)</li>
+            <li>Palestras de divulgação científica e software livre</li>
+          </ul>
+        </div>
+      </div>
 
-:::{.g-col-7 .servs}
-{{< fa play >}} Análise de dados <br>
-{{< fa play >}} Visualização de dados para publicações <br>
-{{< fa play >}} Curadoria e Processamento de dados 
-:::
+      <div class="ff-actions">
+        <a href="https://wa.link/kk455x" target="_blank" rel="noopener" class="pixel-btn pixel-btn--green">&gt; Solicite um orçamento (WhatsApp) ↗</a>
+        <a href="mailto:pbarrosbio@gmail.com" class="pixel-btn pixel-btn--purple">&gt; Enviar Email</a>
+      </div>
+    </div>
+  </section>
 
-:::{.g-col-5 .servs}
-{{< fa play >}} Revisão de relatórios e projetos <br>
-{{< fa play >}} Tradução de Artigos <br>
-{{< fa play >}} Consultoria em Projetos para processos seletivos
-:::
-
-:::{.g-col-5 .herocon}
-:::{.grid .centergrid}
-:::{.g-col-12 }
-### {{< fa map-location-dot >}} Análises Espaciais (GIS)
-:::
-:::
-:::
-
-
-:::{.g-col-2}
-:::
-
-:::{.g-col-5  .herocon}
-:::{.grid .centergrid}
-:::{.g-col-12  }
-### {{< fa chalkboard-user >}} Educação
-:::
-:::
-:::
-
-:::{.g-col-7 .servs}
-{{< fa play >}} Criação de Mapas Georeferenciados <br>
-{{< fa play >}} Curadoria e Processamento de dados espaciais <br>
-{{< fa play >}} Análise de dados Geoespaciais 
-:::
-
-:::{.g-col-5 .servs}
-{{< fa play >}} Cursos em Ciência de Dados e GIS <br>
-{{< fa play >}} Ferramentas Digitais na produção acadêmica <br>
-{{< fa play >}} Palestras de Divulgação Científica
-:::
-
-
-:::{.g-col-4 .btncall}
-
-[<button type="button" class="btn btn-dark d-flex align-items-center">{{< fa brands whatsapp size=2x >}}&nbsp;&nbsp;&nbsp;Solicite um orçamento!</button>](https://wa.link/kk455x){target="_blank"}
-:::
-
-
-:::
-
+</div>
+```
